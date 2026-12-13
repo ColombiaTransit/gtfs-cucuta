@@ -39,7 +39,7 @@ cid, secret = os.getenv("CF_ACCESS_CLIENT_ID"), os.getenv("CF_ACCESS_CLIENT_SECR
 if cid and secret:
     headers.update({"CF-Access-Client-Id": cid, "CF-Access-Client-Secret": secret})
 queries = {
-    "roads": f'[out:json][timeout:180];way["highway"~"^(motorway|trunk|primary|secondary|tertiary|motorway_link|trunk_link|primary_link|secondary_link|tertiary_link|residential|unclassified|living_street|service)$"]({bbox});out tags geom;',
+    "roads": f'[out:json][timeout:180];way["highway"~"^(motorway|trunk|primary|secondary|tertiary|motorway_link|trunk_link|primary_link|secondary_link|tertiary_link|residential|unclassified|living_street|service)$"]({bbox});out body geom;',
     "stops": f'[out:json][timeout:120];(nwr["highway"="bus_stop"]({bbox});nwr["public_transport"~"^(platform|stop_position|station)$"]({bbox});nwr["amenity"="bus_station"]({bbox}););out center;',
     "routes": f'[out:json][timeout:120];relation["type"="route"]["route"="bus"]({bbox});out geom;',
 }
