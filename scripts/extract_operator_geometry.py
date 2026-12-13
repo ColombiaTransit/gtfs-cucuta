@@ -21,6 +21,8 @@ KMLS = [
     "RUTA-HORIZONTE-PATIOS.kml",
     "RINCON-DEL-RODEO-SAN-MARTIN-NUEVA.kml",
 ]
+LOCAL_KML = Path(__file__).resolve().parents[1] / "data/coomicro/kml"
+COORD_HASHES = ["807b261feec9deb6effed0558080c650924c45fdffd52e0208906003e39c34e9","de860ff66a44d2e599b8a8413a053bc6860e3e8aabf104f2efe7fc858c6d98c4","797857c8ef881a74caf8bb87843591e71d9bfd6bd4fb20dd0252c07a20165b16","b0e52175730e12c7d6e38efee33a7ab21a04b04aa953760c8a73d70aae27fdc6","2771a61434b771295a4f08b115e24828fd8b467ef10c17ad07aa313e55694f1c","701e55d006fd362b3c36ceec02b728c2521a7c299d95d4e5290886adb606c2f1","08e432c49c18988e956c3190afd9ed92c37aae91a47ac0b366021dfcff65aa54"]
 NS = {"k": "http://www.opengis.net/kml/2.2"}
 features = []
 sources = []
@@ -52,8 +54,17 @@ for i, filename in enumerate(KMLS, 1):
     before = len(features)
     try:
         url = CM + filename
-        body = get(url)
+        local = LOCAL_KML / filename
+        body = local.read_bytes()
         root = ET.fromstring(body)
+        lines = root.findall(".//k:LineString/k:coordinates", NS)
+        if len(lines) != 1:
+            raise ValueError(f"Expected one line in {filename}")
+        normalized = " ".join(lines[0].text.split()).encode()
+        digest = hashlib.sha256(normalized).hexdigest()
+        if digest != COORD_HASHES[i - 1]:
+            raise ValueError(f"Coordinate checksum mismatch: {filename}")
+        sources.append({"url": url, "local_file": str(local.relative_to(LOCAL_KML.parents[2])), "acquisition": "user_supplied_public_kml", "sha256": hashlib.sha256(body).hexdigest(), "coordinate_sha256": digest, "bytes": len(body)})
         entry = f"CM-WEB-{i:02}"
         before = len(features)
         for p in root.findall(".//k:Placemark", NS):
@@ -66,7 +77,7 @@ for i, filename in enumerate(KMLS, 1):
         if not any(f["geometry"]["type"] == "LineString" for f in features[before:]):
             raise ValueError(f"No route line: {entry}")
         print(entry, filename, "features", count, "lines", sum(f["geometry"]["type"] == "LineString" for f in features[before:]), flush=True)
-    except (requests.RequestException, ET.ParseError, ValueError, IndexError) as error:
+    except (OSError, requests.RequestException, ET.ParseError, ValueError, IndexError) as error:
         del features[before:]
         failures.append({"entry": entry, "url": CM + filename, "error": str(error)})
         print("UNAVAILABLE", entry, error, flush=True)
@@ -91,5 +102,7 @@ for t in array("TERMINALES"):
 (OUT / "sources.json").write_text(json.dumps(sources, indent=2), encoding="utf-8")
 (OUT / "coverage.json").write_text(json.dumps({"complete": not failures, "failed_sources": failures}, indent=2), encoding="utf-8")
 print("Unavailable Coomicro sources:", len(failures), flush=True)
+if failures:
+    raise SystemExit("Local Coomicro geometry validation failed")
 print("Total lines:", sum(f["geometry"]["type"] == "LineString" for f in features))
 print("Total points:", sum(f["geometry"]["type"] == "Point" for f in features))
