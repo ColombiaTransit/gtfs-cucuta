@@ -30,10 +30,7 @@ def main():
     rows=[]
     for rid in sorted(service):
         fset=[]
-        for f in src[rid]:
-            fset.append({"type":"Feature","properties":f["properties"]|{"archive_class":"raster_corridor_reference"},"geometry":f["geometry"]})
-        for f in refs[rid]:
-            fset.append({"type":"Feature","properties":f["properties"]|{"archive_class":"ordered_raster_hypothesis"},"geometry":f["geometry"]})
+        # Full raster and alternative traces stay in the research artifact.\n        # Persist only selected router results and their original map provenance.
         for f in current[rid]:
             fset.append(f)
             p=f["properties"]
