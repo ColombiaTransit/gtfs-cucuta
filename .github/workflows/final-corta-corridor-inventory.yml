@@ -1,0 +1,38 @@
+name: Final Corta Distancia corridor inventory
+on:
+  pull_request:
+    paths:
+      - 'scripts/final_corta_corridor_inventory.py'
+      - '.github/workflows/final-corta-corridor-inventory.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests numpy scipy shapely opencv-python-headless scikit-image networkx
+      - uses: actions/download-artifact@v4
+        with:
+          name: corta-acacios-review
+          run-id: 49163021842
+          github-token: ${{ github.token }}
+          path: corta-research/
+      - name: Audit every corridor and classify route candidates
+        env:
+          GRAPHHOPPER_URL: ${{ vars.GRAPHHOPPER_URL }}
+          CF_ACCESS_CLIENT_ID: ${{ secrets.CF_ACCESS_CLIENT_ID }}
+          CF_ACCESS_CLIENT_SECRET: ${{ secrets.CF_ACCESS_CLIENT_SECRET }}
+        run: python scripts/final_corta_corridor_inventory.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: corta-final-corridor-inventory
+          path: corta-research/
+          retention-days: 90
