@@ -46,22 +46,30 @@ def add(operator, entry, label, url, kind, coords, **props):
             raise ValueError(f"Out-of-region coordinate: {entry}")
     features.append({"type": "Feature", "properties": {"operator": operator, "source_entry_id": entry, "label": label, "source_url": url, **props}, "geometry": {"type": kind, "coordinates": coords}})
 
+failures = []
 for i, filename in enumerate(KMLS, 1):
-    url = CM + filename
-    body = get(url)
-    root = ET.fromstring(body)
     entry = f"CM-WEB-{i:02}"
     before = len(features)
-    for p in root.findall(".//k:Placemark", NS):
-        label = p.findtext("k:name", default="", namespaces=NS)
-        for g in p.findall(".//k:LineString", NS) + p.findall(".//k:Point", NS):
-            coords = [[float(v) for v in x.split(",")[:2]] for x in (g.findtext("k:coordinates", default="", namespaces=NS)).split()]
-            kind = g.tag.rsplit("}", 1)[-1]
-            add("Coomicro", entry, label, url, kind, coords[0] if kind == "Point" else coords, direction_status="unreviewed")
-    count = len(features) - before
-    if not any(f["geometry"]["type"] == "LineString" for f in features[before:]):
-        raise ValueError(f"No route line: {entry}")
-    print(entry, filename, "features", count, "lines", sum(f["geometry"]["type"] == "LineString" for f in features[before:]), flush=True)
+    try:
+        url = CM + filename
+        body = get(url)
+        root = ET.fromstring(body)
+        entry = f"CM-WEB-{i:02}"
+        before = len(features)
+        for p in root.findall(".//k:Placemark", NS):
+            label = p.findtext("k:name", default="", namespaces=NS)
+            for g in p.findall(".//k:LineString", NS) + p.findall(".//k:Point", NS):
+                coords = [[float(v) for v in x.split(",")[:2]] for x in (g.findtext("k:coordinates", default="", namespaces=NS)).split()]
+                kind = g.tag.rsplit("}", 1)[-1]
+                add("Coomicro", entry, label, url, kind, coords[0] if kind == "Point" else coords, direction_status="unreviewed")
+        count = len(features) - before
+        if not any(f["geometry"]["type"] == "LineString" for f in features[before:]):
+            raise ValueError(f"No route line: {entry}")
+        print(entry, filename, "features", count, "lines", sum(f["geometry"]["type"] == "LineString" for f in features[before:]), flush=True)
+    except (requests.RequestException, ET.ParseError, ValueError, IndexError) as error:
+        del features[before:]
+        failures.append({"entry": entry, "url": CM + filename, "error": str(error)})
+        print("UNAVAILABLE", entry, error, flush=True)
 
 js = get(TO).decode("utf-8-sig")
 def array(name):
@@ -81,5 +89,7 @@ for t in array("TERMINALES"):
 
 (OUT / "operator-maps.geojson").write_text(json.dumps({"type": "FeatureCollection", "features": features}, ensure_ascii=False), encoding="utf-8")
 (OUT / "sources.json").write_text(json.dumps(sources, indent=2), encoding="utf-8")
+(OUT / "coverage.json").write_text(json.dumps({"complete": not failures, "failed_sources": failures}, indent=2), encoding="utf-8")
+print("Unavailable Coomicro sources:", len(failures), flush=True)
 print("Total lines:", sum(f["geometry"]["type"] == "LineString" for f in features))
 print("Total points:", sum(f["geometry"]["type"] == "Point" for f in features))
