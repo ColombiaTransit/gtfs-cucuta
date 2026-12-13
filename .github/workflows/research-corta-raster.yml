@@ -4,6 +4,7 @@ on:
     paths:
       - 'scripts/fetch_corta_distancia.py'
       - 'scripts/reconstruct_corta_distancia.py'
+      - 'scripts/recover_corta_osm_corridors.py'
       - 'data/corta_distancia/**'
       - '.github/workflows/research-corta-raster.yml'
   workflow_dispatch:
@@ -34,6 +35,7 @@ jobs:
         run: |
           if [ -f scripts/reconstruct_corta_distancia.py ]; then
             python scripts/reconstruct_corta_distancia.py
+            python scripts/recover_corta_osm_corridors.py
           fi
       - uses: actions/upload-artifact@v4
         if: always()
