@@ -1,0 +1,58 @@
+name: Research Corta Distancia raster maps
+on:
+  pull_request:
+    paths:
+      - 'scripts/fetch_corta_distancia.py'
+      - 'scripts/reconstruct_corta_distancia.py'
+      - 'scripts/recover_corta_osm_corridors.py'
+      - 'data/corta_distancia/**'
+      - '.github/workflows/research-corta-raster.yml'
+  workflow_dispatch:
+concurrency:
+  group: corta-raster-${{ github.ref }}
+  cancel-in-progress: true
+permissions:
+  contents: read
+  actions: read
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests pillow numpy scipy opencv-python-headless shapely scikit-image
+      - name: Reuse reviewed raster snapshot when available
+        uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: corta-raster-research
+          run-id: 49153213496
+          github-token: ${{ github.token }}
+          path: corta-research/
+      - name: Fetch operator maps and private OSM
+        env:
+          REUSE_OSM_SNAPSHOT: '1'
+          API_OVERPASS: ${{ vars.API_OVERPASS }}
+          OVERPASS_URL: ${{ secrets.OVERPASS_URL || vars.OVERPASS_URL }}
+          CF_ACCESS_CLIENT_ID: ${{ secrets.CF_ACCESS_CLIENT_ID }}
+          CF_ACCESS_CLIENT_SECRET: ${{ secrets.CF_ACCESS_CLIENT_SECRET }}
+        run: python scripts/fetch_corta_distancia.py
+      - name: Reconstruct candidates when script available
+        env:
+          GRAPHHOPPER_URL: ${{ vars.GRAPHHOPPER_URL }}
+          CF_ACCESS_CLIENT_ID: ${{ secrets.CF_ACCESS_CLIENT_ID }}
+          CF_ACCESS_CLIENT_SECRET: ${{ secrets.CF_ACCESS_CLIENT_SECRET }}
+        run: |
+          if [ ! -s corta-research/corridor-qa.json ] || [ ! -s corta-research/raster-corridors.geojson ] || [ ! -s corta-research/graphhopper-corridors.geojson ]; then
+            python scripts/reconstruct_corta_distancia.py
+          fi
+          python scripts/recover_corta_osm_corridors.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: corta-raster-research
+          path: corta-research/
+          retention-days: 30
