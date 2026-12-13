@@ -27,6 +27,8 @@ if not URL:
     raise SystemExit("Private GraphHopper URL missing")
 if not URL.endswith("/route"):
     URL+="/route"
+MATCH_URL=URL.removesuffix("/route")+"/match"
+MATCH_ENABLED=False
 HEADERS={"User-Agent":"Mozilla/5.0","Accept":"application/json","Content-Type":"application/json"}
 cid,secret=os.getenv("CF_ACCESS_CLIENT_ID"),os.getenv("CF_ACCESS_CLIENT_SECRET")
 if cid and secret:
@@ -126,6 +128,47 @@ def get_anchors(src):
     keep.append(src.length)
     return inverse([src.interpolate(d).coords[0] for d in keep])
 
+def map_match(src, reverse=False):
+    points=inverse(line_samples(src,35))
+    if reverse:
+        points=points[::-1]
+    # The GPX represents digitized raster observations, NOT measured GPS.
+    gpx='<?xml version="1.0" encoding="UTF-8"?><gpx version="1.1" creator="ColombiaTransit raster digitization" xmlns="http://www.topografix.com/GPX/1/1"><trk><trkseg>'+''.join(
+        f'<trkpt lat="{lat:.7f}" lon="{lon:.7f}"/>' for lon,lat in points)+'</trkseg></trk></gpx>'
+    headers=HEADERS|{"Content-Type":"application/gpx+xml"}
+    r=requests.post(MATCH_URL,params={"profile":"bus","type":"json","gps_accuracy":30,
+        "points_encoded":"false","instructions":"false"},headers=headers,data=gpx.encode(),
+        timeout=(10,45),allow_redirects=False)
+    if r.status_code!=200:
+        return r.status_code,None
+    return 200,r.json()["paths"][0]
+
+def match_candidate(src,props):
+    a=line_samples(src)
+    for reverse in (False,True):
+        try:
+            status,path=map_match(src,reverse)
+            if status!=200:
+                continue
+            line=path["points"]["coordinates"]
+            if len(line)<2:
+                continue
+            target=LineString(metric(line))
+            b=line_samples(target)
+            ab=cKDTree(b).query(a)[0]; ba=cKDTree(a).query(b)[0]
+            p95=float(max(np.percentile(ab,95),np.percentile(ba,95)))
+            maxdev=float(max(ab.max(),ba.max()))
+            end=float(max(np.linalg.norm(a[0]-b[-1 if reverse else 0]),np.linalg.norm(a[-1]-b[0 if reverse else -1])))
+            ratio=target.length/src.length
+            if end<=50 and p95<=50 and maxdev<=100 and .72<=ratio<=1.30:
+                m=props|{"result":"accepted_corridor","method":"graphhopper_map_match","reversed_request":reverse,
+                    "snap_max_m":round(end,1),"p95_m":round(p95,1),"max_m":round(maxdev,1),
+                    "length_ratio":round(ratio,3),"distance_m":round(float(path["distance"]),1),"time_ms":int(path["time"])}
+                return m,feature(line,m)
+        except (requests.RequestException,ValueError,KeyError,IndexError,TypeError):
+            continue
+    return None
+
 def route_chunk(task):
     entry,chain,chunk,coords=task
     props={"id":entry,"chain":chain,"chunk":chunk,"source":"operator raster / OSM",
@@ -175,9 +218,14 @@ def route_chunk(task):
         except (requests.RequestException,ValueError,KeyError,IndexError,TypeError) as exc:
             if best is None:
                 best={"result":type(exc).__name__}
+    if MATCH_ENABLED:
+        matched=match_candidate(src,props)
+        if matched:
+            return matched
     return props|(best or {"result":"unknown_failure"}),None
 
 def main():
+    global MATCH_ENABLED
     source=[];tasks=[];summary={};accepted=[];metrics=[]
     for c in csv.DictReader((ROOT/"data/corta_distancia/raster_calibration.csv").open()):
         entry=c["id"]
@@ -190,6 +238,13 @@ def main():
                 tasks.append((entry,j,k,chunk))
     save_geo("raster-corridors.geojson",source)
     print("Raster corridor chunks",len(tasks),flush=True)
+    probe=next(LineString(metric(t[3])) for t in tasks if LineString(metric(t[3])).length>1000)
+    try:
+        status,path=map_match(probe)
+        MATCH_ENABLED=status==200
+        print("Private map matching probe:",status,"enabled",MATCH_ENABLED,flush=True)
+    except (requests.RequestException,ValueError,KeyError,IndexError,TypeError) as exc:
+        print("Private map matching probe failed",type(exc).__name__,flush=True)
     # Limited concurrency; no public fallback and no credentials in logs.
     with ThreadPoolExecutor(max_workers=4) as executor:
         for m,f in executor.map(route_chunk,tasks):
