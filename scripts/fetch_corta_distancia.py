@@ -51,6 +51,13 @@ queries = {
 }
 for name, query in queries.items():
     try:
+        snapshot=OUT/("osm-"+name+".json")
+        if os.getenv("REUSE_OSM_SNAPSHOT")=="1" and snapshot.exists():
+            cached=json.loads(snapshot.read_text())
+            if cached.get("remark") or not cached.get("elements"):
+                raise ValueError("Invalid cached OSM snapshot")
+            print("OSM",name,len(cached["elements"]),"reused private snapshot",flush=True)
+            continue
         res = requests.post(url, data={"data": query}, headers=headers, timeout=(15, 240), allow_redirects=False)
         if res.status_code != 200:
             raise ValueError(f"HTTP {res.status_code}")
