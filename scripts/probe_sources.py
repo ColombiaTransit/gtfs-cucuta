@@ -20,6 +20,7 @@ SOURCES = {
     "guasimales047": "https://amc.gov.co/amc/download/resolucion-047-se-deja-sin-efecto-res-149-2023-transguasimales/?wpdmdl=13911",
     "cross_border": "https://amc.gov.co/amc/download/17301/",
     "findeter": "https://www.findeter.gov.co/convocatorias/paf-amc-c-024-2021",
+    "technical_annex": "https://www.findeter.gov.co/system/files/convocatorias/PAF-AMC-C-024-2021/anexo_tecnico.pdf",
     "catalogue": "https://issuu.com/mittcucuta/docs/catalogo_rtp_mitt_cucuta",
 }
 SESSION = requests.Session()
@@ -44,7 +45,7 @@ def fetch(key, url):
             (OUT / (key + ".pdf")).write_bytes(body)
             record["kind"] = "pdf"
         elif "text/html" in record["content_type"]:
-            soup = BeautifulSoup(body, "html.parser")
+            soup = BeautifulSoup(bytes(body), "html.parser")
             record["kind"] = "html"
             record["title"] = soup.title.get_text(strip=True) if soup.title else ""
             links = []
