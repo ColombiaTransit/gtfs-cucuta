@@ -17,3 +17,7 @@
 12 additional route labels recorded in operator_web_routes.csv, not matched automatically to historical codes. Trans Oriental's office/workshop hours are not bus timetables. Facebook was inaccessible via search; absence of a verified site is not proof no site exists. Public map acquisition only; no authenticated tracking or corporate systems accessed.
 
 Other app lead: https://www.fesc.edu.co/Revistas/OJS/index.php/mundofesc/article/view/81 (STOPBUS 2016, research prototype; no production dataset verified).
+
+## Public geometry breakthrough
+
+Source HTML retrieved in [run 49149745380](https://github.com/ColombiaTransit/gtfs-cucuta/actions/runs/49149745380). Coomicro's seven Leaflet elements expose KML URLs in data-kme attributes; URLs in scripts/extract_operator_geometry.py. The public Trans Oriental JavaScript contains eight lines and three named terminals. Its comment dates the source KML update to 17 September 2026. Antonia Santos (Centro, Las Américas) and Chaparral (Centro, Guaimaral) have two separate loop variants each; Acacías and Ureña have labelled outward/return lines. Both Acacías arrays start near the same terminal, so orientation must be reviewed before GTFS use. Source coordinates are not automatically stops. The extractor preserves map features, source URLs and SHA-256 hashes; output is an Action artifact, not a released feed. Do not equate group IDs to individual GTFS routes or use historic frequencies without a reviewed crosswalk.
