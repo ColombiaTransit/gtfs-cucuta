@@ -1,0 +1,38 @@
+name: Repair Corta Distancia directed roads
+on:
+  pull_request:
+    paths:
+      - 'scripts/repair_corta_directed_roads.py'
+      - '.github/workflows/repair-corta-directed-roads.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests numpy scipy shapely opencv-python-headless scikit-image networkx
+      - uses: actions/download-artifact@v4
+        with:
+          name: corta-carriageway-repair
+          run-id: 49157152317
+          github-token: ${{ github.token }}
+          path: corta-research/
+      - name: Repair directed roads with organization GraphHopper
+        env:
+          GRAPHHOPPER_URL: ${{ vars.GRAPHHOPPER_URL }}
+          CF_ACCESS_CLIENT_ID: ${{ secrets.CF_ACCESS_CLIENT_ID }}
+          CF_ACCESS_CLIENT_SECRET: ${{ secrets.CF_ACCESS_CLIENT_SECRET }}
+        run: python scripts/repair_corta_directed_roads.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: corta-directed-roads
+          path: corta-research/
+          retention-days: 30
