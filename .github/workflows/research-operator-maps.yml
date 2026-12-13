@@ -1,0 +1,26 @@
+name: Research operator maps
+on:
+  pull_request:
+    paths:
+      - 'scripts/probe_operator_maps.py'
+      - '.github/workflows/research-operator-maps.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests beautifulsoup4
+      - run: python scripts/probe_operator_maps.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: operator-research
+          path: operator-research/
+          retention-days: 14
