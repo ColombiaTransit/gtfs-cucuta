@@ -16,6 +16,7 @@ class Matcher:
     def __init__(self, roads):
         self.edges=[]
         self.lines=[]
+        self.coordinate_only=False
         for w in roads:
             t=w["tags"]
             access=next((t[k] for k in ("bus","psv","motor_vehicle","vehicle","access") if k in t),"yes")
@@ -28,7 +29,9 @@ class Matcher:
             coords=base.metric([[p["lon"],p["lat"]] for p in w["geometry"]])
             ids=w.get("nodes")
             if not ids or len(ids)!=len(coords):
-                raise ValueError("OSM snapshot must include original node IDs")
+                ids=None
+                self.coordinate_only=True
+            layer=t.get("layer","0")
             for j,(aa,bb) in enumerate(zip(coords,coords[1:])):
                 length=np.linalg.norm(bb-aa)
                 if length<.01:
@@ -37,8 +40,8 @@ class Matcher:
                 for k in range(count):
                     a=tuple(aa if k==0 else aa+(bb-aa)*k/count)
                     b=tuple(bb if k==count-1 else aa+(bb-aa)*(k+1)/count)
-                    u=("n",ids[j]) if k==0 else ("w",w["id"],j,k)
-                    v=("n",ids[j+1]) if k==count-1 else ("w",w["id"],j,k+1)
+                    u=(("n",ids[j]) if ids else ("c",layer,*a)) if k==0 else ("w",w["id"],j,k)
+                    v=(("n",ids[j+1]) if ids else ("c",layer,*b)) if k==count-1 else ("w",w["id"],j,k+1)
                     self.edges.append((u,v,a,b,w["id"],one))
                     self.lines.append(LineString([a,b]))
         self.tree=STRtree(self.lines)
@@ -127,7 +130,7 @@ def key(p):
 def main():
     roads=json.loads((OUT/"osm-roads.json").read_text())["elements"]
     matcher=Matcher(roads)
-    print("OSM directed matching edges",len(matcher.edges),flush=True)
+    print("OSM directed matching edges",len(matcher.edges),"coordinate-only topology",matcher.coordinate_only,flush=True)
     source=json.loads((OUT/"raster-corridors.geojson").read_text())["features"]
     original={key(m):m for m in json.loads((OUT/"corridor-qa.json").read_text())}
     accepted=json.loads((OUT/"graphhopper-corridors.geojson").read_text())["features"]
@@ -152,7 +155,7 @@ def main():
                 continue
             ll=base.inverse(target.coords)
             props=p|check|{"status":"osm_corridor_candidate_not_gh_verified","reversed":reverse,
-                            "way_ids":list(dict.fromkeys(ways))}
+                            "way_ids":list(dict.fromkeys(ways)),"coordinate_only_topology":matcher.coordinate_only}
             candidate=base.feature(ll,props)
             osm_candidates.append(candidate)
             retries.append((p,coords,ll))
