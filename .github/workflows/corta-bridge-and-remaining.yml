@@ -1,0 +1,43 @@
+name: Corta Distancia bridge and remaining maps
+on:
+  pull_request:
+    paths:
+      - 'scripts/repair_corta_bridge.py'
+      - 'scripts/test_corta_remaining_maps.py'
+      - '.github/workflows/corta-bridge-and-remaining.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  route:
+    strategy:
+      fail-fast: false
+      matrix:
+        task: [repair_corta_bridge, test_corta_remaining_maps]
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests numpy scipy shapely opencv-python-headless scikit-image networkx
+      - uses: actions/download-artifact@v4
+        with:
+          name: corta-directed-roads
+          run-id: 49162216402
+          github-token: ${{ github.token }}
+          path: corta-research/
+      - name: Run bounded routing checks
+        env:
+          GRAPHHOPPER_URL: ${{ vars.GRAPHHOPPER_URL }}
+          CF_ACCESS_CLIENT_ID: ${{ secrets.CF_ACCESS_CLIENT_ID }}
+          CF_ACCESS_CLIENT_SECRET: ${{ secrets.CF_ACCESS_CLIENT_SECRET }}
+        run: python scripts/${{ matrix.task }}.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: corta-${{ matrix.task }}
+          path: corta-research/
+          retention-days: 30
