@@ -11,18 +11,24 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "corta-research"
 OUT.mkdir(exist_ok=True)
 manifest = []
+calibration_path=ROOT / 'data/corta_distancia/raster_calibration.csv'
+expected={r['id']:r['sha256'] for r in csv.DictReader(calibration_path.open())} if calibration_path.exists() else {}
 for r in csv.DictReader((ROOT / "data/corta_distancia_map_index.csv").open()):
     entry = r["source_entry_id"]
     try:
-        res = requests.get(r["image_url"], timeout=30)
-        res.raise_for_status()
         path = OUT / (entry + ".png")
-        path.write_bytes(res.content)
+        if path.exists() and expected.get(entry)==hashlib.sha256(path.read_bytes()).hexdigest():
+            body=path.read_bytes()
+        else:
+            res = requests.get(r["image_url"], timeout=30)
+            res.raise_for_status()
+            body=res.content
+            path.write_bytes(body)
         with Image.open(path) as im:
             im.verify()
         with Image.open(path) as im:
             size = im.size
-        manifest.append({"id": entry, "url": r["image_url"], "size": size, "sha256": hashlib.sha256(res.content).hexdigest()})
+        manifest.append({"id": entry, "url": r["image_url"], "size": size, "sha256": hashlib.sha256(body).hexdigest()})
         print(entry, size, flush=True)
     except (requests.RequestException, OSError) as exc:
         manifest.append({"id": entry, "error": type(exc).__name__})
