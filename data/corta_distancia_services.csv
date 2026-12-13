@@ -1,0 +1,17 @@
+source_entry_id,origin_label,destination_label,first_departure,last_departure,headway_min_minutes,headway_max_minutes,direction_status
+CD-WEB-01,La Palmita,Sevilla Cenabastos,03:45,17:00,8,10,unspecified
+CD-WEB-02,La Palmita,Modelo,04:30,17:50,6,10,unspecified
+CD-WEB-03,La Palmita,Turbay,05:30,17:40,15,20,unspecified
+CD-WEB-04,La Palmita,Cenabastos,04:42,17:57,18,22,unspecified
+CD-WEB-05,La Palmita,Juan Frío,05:00,18:00,14,20,unspecified
+CD-WEB-06,La Palmita,Terminal,04:55,21:00,8,15,unspecified
+CD-WEB-07,La Parada,Acacios,04:50,16:50,15,20,unspecified
+CD-WEB-08,La Parada,Boconó,05:15,17:50,15,20,unspecified
+CD-WEB-09,La Parada,Cenabastos,05:00,16:55,15,20,unspecified
+CD-WEB-10,La Parada,Estoraques,04:58,17:38,20,30,unspecified
+CD-WEB-11,La Parada,Directo Cúcuta,05:30,17:38,6,10,unspecified
+CD-WEB-12,La Parada,Campo Verde,05:15,18:40,15,20,unspecified
+CD-WEB-13,La Parada,Natura - Vista Hermosa,05:30,18:35,15,20,unspecified
+CD-WEB-14,San Antonio,Cúcuta,05:05,17:50,5,10,stated
+CD-WEB-15,Cúcuta,San Antonio,05:10,18:50,5,10,stated
+CD-WEB-16,Boconó,San Antonio,06:05,17:10,20,30,stated
