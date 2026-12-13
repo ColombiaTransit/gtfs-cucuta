@@ -35,7 +35,7 @@ for name, url in PAGES.items():
         for i, link in enumerate(links):
             u = link["url"]
             same_host = urlsplit(u).netloc.removeprefix("www.") == urlsplit(r.url).netloc.removeprefix("www.")
-            geographic = bool(re.search(r"\\.(kml|kmz|geojson|gpx|json)(?:\\?|$)|maps/d/|mymaps|mapserver|featureserver", u, re.I))
+            geographic = bool(re.search(r"\.(kml|kmz|geojson|gpx|json)(?:\?|$)|maps/d/|mymaps|mapserver|featureserver", u, re.I))
             script = link["tag"] == "script" and same_host
             if geographic or script or link["tag"] == "iframe":
                 print(name, link["tag"], u, flush=True)
