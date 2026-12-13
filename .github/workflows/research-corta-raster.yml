@@ -34,6 +34,7 @@ jobs:
           path: corta-research/
       - name: Fetch operator maps and private OSM
         env:
+          REUSE_OSM_SNAPSHOT: '1'
           API_OVERPASS: ${{ vars.API_OVERPASS }}
           OVERPASS_URL: ${{ secrets.OVERPASS_URL || vars.OVERPASS_URL }}
           CF_ACCESS_CLIENT_ID: ${{ secrets.CF_ACCESS_CLIENT_ID }}
@@ -45,10 +46,10 @@ jobs:
           CF_ACCESS_CLIENT_ID: ${{ secrets.CF_ACCESS_CLIENT_ID }}
           CF_ACCESS_CLIENT_SECRET: ${{ secrets.CF_ACCESS_CLIENT_SECRET }}
         run: |
-          if [ -f scripts/reconstruct_corta_distancia.py ]; then
+          if [ ! -s corta-research/corridor-qa.json ] || [ ! -s corta-research/raster-corridors.geojson ] || [ ! -s corta-research/graphhopper-corridors.geojson ]; then
             python scripts/reconstruct_corta_distancia.py
-            python scripts/recover_corta_osm_corridors.py
           fi
+          python scripts/recover_corta_osm_corridors.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
