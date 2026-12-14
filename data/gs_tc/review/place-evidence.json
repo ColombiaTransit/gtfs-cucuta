@@ -1,0 +1,31 @@
+[
+  {
+    "type": "node",
+    "id": 359102548,
+    "lat": 7.9312397,
+    "lon": -72.6011003,
+    "tags": {
+      "description": "Municipio colombiano del departamento de Norte de Santander",
+      "divipola": "54261",
+      "ele": "220",
+      "is_in": "Norte de Santander, Colombia",
+      "name": "El Zulia",
+      "place": "town",
+      "population": "26700",
+      "population:date": "2018",
+      "source:population": "DANE",
+      "website": "https://www.elzulia-nortedesantander.gov.co/",
+      "wikipedia": "es:El Zulia"
+    }
+  },
+  {
+    "type": "node",
+    "id": 833655481,
+    "lat": 7.9337664,
+    "lon": -72.5204316,
+    "tags": {
+      "name": "Barrio La Ermita",
+      "place": "neighbourhood"
+    }
+  }
+]

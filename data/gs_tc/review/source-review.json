@@ -1,0 +1,1287 @@
+[
+  {
+    "id": "GS-2004-01",
+    "operator": "Guasimales",
+    "source_url": "https://repositoriocdim.esap.edu.co/server/api/core/bitstreams/e66e1437-1a3f-426a-880a-1118fc6fbcec/content",
+    "kind": "outbound_description",
+    "unresolved": "Avenida 4 / Calle 38 source order; current road route to Guaimaral is inferred",
+    "service_verified": false,
+    "anchors": [
+      "c19av4",
+      "av4_mid1",
+      "av4_mid2",
+      "c38av4",
+      "sabana10",
+      "patios_n",
+      "gua_n",
+      "gua_area"
+    ],
+    "distance_m": 12931.3,
+    "time_ms": 1128390,
+    "max_snap_m": 0.1,
+    "max_anchor_deviation_m": 0.1,
+    "anchor_snaps_m": {
+      "c19av4": 0.0,
+      "av4_mid1": 0.0,
+      "av4_mid2": 0.1,
+      "c38av4": 0.1,
+      "sabana10": 0.1,
+      "patios_n": 0.1,
+      "gua_n": 0.0,
+      "gua_area": 0.0
+    },
+    "max_input_projection_m": 4.2,
+    "passed_anchor_checks": true,
+    "av4_source_check": {
+      "source_km": 2.023,
+      "within_50m_pct": 49.5
+    },
+    "required_street_check": false,
+    "anchor_order_ok": true,
+    "source_screen_pass": false,
+    "status": "review_required",
+    "osm_overlap": [
+      {
+        "relation_id": 5643061,
+        "ref": "GS-M9",
+        "name": "Sabana Terminal",
+        "source_km": 0.398,
+        "within_50m_pct": 100.0
+      },
+      {
+        "relation_id": 5643062,
+        "ref": "GS-M9",
+        "name": "SABANA- TERMINAL",
+        "source_km": 0.398,
+        "within_50m_pct": 100.0
+      },
+      {
+        "relation_id": 4270321,
+        "ref": "",
+        "name": "MONTEBELLO- CALLE 25 (MOTILONES)",
+        "source_km": 1.351,
+        "within_50m_pct": 51.8
+      },
+      {
+        "relation_id": 4270332,
+        "ref": "",
+        "name": "TRIGAL- SAN LUIS",
+        "source_km": 1.351,
+        "within_50m_pct": 51.8
+      },
+      {
+        "relation_id": 4270333,
+        "ref": "",
+        "name": "MONTE BELLO - TRIGAL",
+        "source_km": 1.351,
+        "within_50m_pct": 51.8
+      },
+      {
+        "relation_id": 4270340,
+        "ref": "",
+        "name": "MOTILONES- GAITAN",
+        "source_km": 1.351,
+        "within_50m_pct": 51.8
+      },
+      {
+        "relation_id": 4270344,
+        "ref": "",
+        "name": "TRIGAL - RUDENSINDO SOTO",
+        "source_km": 1.351,
+        "within_50m_pct": 51.8
+      },
+      {
+        "relation_id": 5642073,
+        "ref": "GS-M11V2",
+        "name": "MOTE BELLO/ SEVILLA/SENABASTOS/GUAIMARAL",
+        "source_km": 7.306,
+        "within_50m_pct": 27.3
+      },
+      {
+        "relation_id": 5642090,
+        "ref": "GS-M5",
+        "name": "TIERRA LINDA / GARCIA HERREROS",
+        "source_km": 18.564,
+        "within_50m_pct": 26.0
+      },
+      {
+        "relation_id": 2336402,
+        "ref": "",
+        "name": "MONTEBELLO - CALLE 30",
+        "source_km": 8.475,
+        "within_50m_pct": 19.3
+      },
+      {
+        "relation_id": 5642150,
+        "ref": "GS-M4",
+        "name": "MONTE BELLO / NOGAL / MOTILONES / CALLE 30",
+        "source_km": 11.168,
+        "within_50m_pct": 17.8
+      },
+      {
+        "relation_id": 5641959,
+        "ref": "GS-M6",
+        "name": "MONTE BELLO-NOGAL",
+        "source_km": 14.658,
+        "within_50m_pct": 14.3
+      },
+      {
+        "relation_id": 5641986,
+        "ref": "GS-M3",
+        "name": "MONTE BELLO/ NOGAL / NIDIA",
+        "source_km": 16.109,
+        "within_50m_pct": 12.4
+      },
+      {
+        "relation_id": 5641955,
+        "ref": "GS-M6",
+        "name": "monte bello/nogal",
+        "source_km": 0.593,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 5639599,
+        "ref": "",
+        "name": "Montebello El Nogal Siglo Xxi",
+        "source_km": 0.198,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 5639600,
+        "ref": "",
+        "name": "Montebello El Nogal",
+        "source_km": 0.198,
+        "within_50m_pct": 0.0
+      }
+    ]
+  },
+  {
+    "id": "GS-2004-01-MODERN",
+    "operator": "Guasimales",
+    "source_url": "https://repositoriocdim.esap.edu.co/server/api/core/bitstreams/e66e1437-1a3f-426a-880a-1118fc6fbcec/content",
+    "kind": "modern_detour_review",
+    "unresolved": "Historical Av4 northbound is now one-way southbound on way 39195298; alternative via Av5 is not the historical path",
+    "service_verified": false,
+    "anchors": [
+      "c19av4",
+      "av4_mid1",
+      "av4_south_end",
+      "av5_parallel",
+      "av5_c38",
+      "patios_n",
+      "gua_n",
+      "gua_area"
+    ],
+    "distance_m": 11055.3,
+    "time_ms": 930583,
+    "max_snap_m": 0.1,
+    "max_anchor_deviation_m": 0.1,
+    "anchor_snaps_m": {
+      "c19av4": 0.0,
+      "av4_mid1": 0.0,
+      "av4_south_end": 0.0,
+      "av5_parallel": 0.1,
+      "av5_c38": 0.0,
+      "patios_n": 0.1,
+      "gua_n": 0.0,
+      "gua_area": 0.0
+    },
+    "max_input_projection_m": 4.2,
+    "passed_anchor_checks": true,
+    "anchor_order_ok": true,
+    "source_screen_pass": false,
+    "modern_anchor_checks": true,
+    "status": "review_required",
+    "osm_overlap": [
+      {
+        "relation_id": 4270321,
+        "ref": "",
+        "name": "MONTEBELLO- CALLE 25 (MOTILONES)",
+        "source_km": 1.351,
+        "within_50m_pct": 51.8
+      },
+      {
+        "relation_id": 4270332,
+        "ref": "",
+        "name": "TRIGAL- SAN LUIS",
+        "source_km": 1.351,
+        "within_50m_pct": 51.8
+      },
+      {
+        "relation_id": 4270333,
+        "ref": "",
+        "name": "MONTE BELLO - TRIGAL",
+        "source_km": 1.351,
+        "within_50m_pct": 51.8
+      },
+      {
+        "relation_id": 4270340,
+        "ref": "",
+        "name": "MOTILONES- GAITAN",
+        "source_km": 1.351,
+        "within_50m_pct": 51.8
+      },
+      {
+        "relation_id": 4270344,
+        "ref": "",
+        "name": "TRIGAL - RUDENSINDO SOTO",
+        "source_km": 1.351,
+        "within_50m_pct": 51.8
+      },
+      {
+        "relation_id": 5643061,
+        "ref": "GS-M9",
+        "name": "Sabana Terminal",
+        "source_km": 0.398,
+        "within_50m_pct": 28.3
+      },
+      {
+        "relation_id": 5643062,
+        "ref": "GS-M9",
+        "name": "SABANA- TERMINAL",
+        "source_km": 0.398,
+        "within_50m_pct": 28.3
+      },
+      {
+        "relation_id": 5642073,
+        "ref": "GS-M11V2",
+        "name": "MOTE BELLO/ SEVILLA/SENABASTOS/GUAIMARAL",
+        "source_km": 7.306,
+        "within_50m_pct": 27.3
+      },
+      {
+        "relation_id": 5642090,
+        "ref": "GS-M5",
+        "name": "TIERRA LINDA / GARCIA HERREROS",
+        "source_km": 18.564,
+        "within_50m_pct": 22.3
+      },
+      {
+        "relation_id": 2336402,
+        "ref": "",
+        "name": "MONTEBELLO - CALLE 30",
+        "source_km": 8.475,
+        "within_50m_pct": 19.3
+      },
+      {
+        "relation_id": 5642150,
+        "ref": "GS-M4",
+        "name": "MONTE BELLO / NOGAL / MOTILONES / CALLE 30",
+        "source_km": 11.168,
+        "within_50m_pct": 17.8
+      },
+      {
+        "relation_id": 5641959,
+        "ref": "GS-M6",
+        "name": "MONTE BELLO-NOGAL",
+        "source_km": 14.658,
+        "within_50m_pct": 14.3
+      },
+      {
+        "relation_id": 5641986,
+        "ref": "GS-M3",
+        "name": "MONTE BELLO/ NOGAL / NIDIA",
+        "source_km": 16.109,
+        "within_50m_pct": 12.4
+      },
+      {
+        "relation_id": 5641955,
+        "ref": "GS-M6",
+        "name": "monte bello/nogal",
+        "source_km": 0.593,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 5639599,
+        "ref": "",
+        "name": "Montebello El Nogal Siglo Xxi",
+        "source_km": 0.198,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 5639600,
+        "ref": "",
+        "name": "Montebello El Nogal",
+        "source_km": 0.198,
+        "within_50m_pct": 0.0
+      }
+    ]
+  },
+  {
+    "id": "GS-2004-02",
+    "operator": "Guasimales",
+    "source_url": "https://repositoriocdim.esap.edu.co/server/api/core/bitstreams/e66e1437-1a3f-426a-880a-1118fc6fbcec/content",
+    "kind": "unresolved_circuit",
+    "unresolved": "Avenida 10, Avenida 4 and Calle 38 named; no precise start/end or traversal order for complete Juan Atalaya circuit",
+    "service_verified": false,
+    "anchors": [],
+    "status": "insufficient_source_anchors",
+    "missing": []
+  },
+  {
+    "id": "GS-2004-03",
+    "operator": "Guasimales",
+    "source_url": "https://repositoriocdim.esap.edu.co/server/api/core/bitstreams/e66e1437-1a3f-426a-880a-1118fc6fbcec/content",
+    "kind": "outbound_description",
+    "unresolved": "Montebello I/II area access and terminal inferred; exact parking point unknown",
+    "service_verified": false,
+    "anchors": [
+      "monte",
+      "monte2",
+      "patios_n",
+      "terminal"
+    ],
+    "distance_m": 15858.5,
+    "time_ms": 1010423,
+    "max_snap_m": 0.1,
+    "max_anchor_deviation_m": 0.1,
+    "anchor_snaps_m": {
+      "monte": 0.1,
+      "monte2": 0.0,
+      "patios_n": 0.1,
+      "terminal": 0.0
+    },
+    "max_input_projection_m": 79.6,
+    "passed_anchor_checks": true,
+    "anchor_order_ok": true,
+    "source_screen_pass": true,
+    "status": "source_screen_candidate",
+    "osm_overlap": [
+      {
+        "relation_id": 5642073,
+        "ref": "GS-M11V2",
+        "name": "MOTE BELLO/ SEVILLA/SENABASTOS/GUAIMARAL",
+        "source_km": 7.306,
+        "within_50m_pct": 52.9
+      },
+      {
+        "relation_id": 5642090,
+        "ref": "GS-M5",
+        "name": "TIERRA LINDA / GARCIA HERREROS",
+        "source_km": 18.564,
+        "within_50m_pct": 49.4
+      },
+      {
+        "relation_id": 5642150,
+        "ref": "GS-M4",
+        "name": "MONTE BELLO / NOGAL / MOTILONES / CALLE 30",
+        "source_km": 11.168,
+        "within_50m_pct": 36.8
+      },
+      {
+        "relation_id": 5641959,
+        "ref": "GS-M6",
+        "name": "MONTE BELLO-NOGAL",
+        "source_km": 14.658,
+        "within_50m_pct": 28.5
+      },
+      {
+        "relation_id": 5641986,
+        "ref": "GS-M3",
+        "name": "MONTE BELLO/ NOGAL / NIDIA",
+        "source_km": 16.109,
+        "within_50m_pct": 26.8
+      },
+      {
+        "relation_id": 2336402,
+        "ref": "",
+        "name": "MONTEBELLO - CALLE 30",
+        "source_km": 8.475,
+        "within_50m_pct": 3.8
+      },
+      {
+        "relation_id": 4270321,
+        "ref": "",
+        "name": "MONTEBELLO- CALLE 25 (MOTILONES)",
+        "source_km": 1.351,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 4270332,
+        "ref": "",
+        "name": "TRIGAL- SAN LUIS",
+        "source_km": 1.351,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 4270333,
+        "ref": "",
+        "name": "MONTE BELLO - TRIGAL",
+        "source_km": 1.351,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 4270340,
+        "ref": "",
+        "name": "MOTILONES- GAITAN",
+        "source_km": 1.351,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 4270344,
+        "ref": "",
+        "name": "TRIGAL - RUDENSINDO SOTO",
+        "source_km": 1.351,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 5641955,
+        "ref": "GS-M6",
+        "name": "monte bello/nogal",
+        "source_km": 0.593,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 5643061,
+        "ref": "GS-M9",
+        "name": "Sabana Terminal",
+        "source_km": 0.398,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 5643062,
+        "ref": "GS-M9",
+        "name": "SABANA- TERMINAL",
+        "source_km": 0.398,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 5639599,
+        "ref": "",
+        "name": "Montebello El Nogal Siglo Xxi",
+        "source_km": 0.198,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 5639600,
+        "ref": "",
+        "name": "Montebello El Nogal",
+        "source_km": 0.198,
+        "within_50m_pct": 0.0
+      }
+    ]
+  },
+  {
+    "id": "GS-2004-04",
+    "operator": "Guasimales",
+    "source_url": "https://repositoriocdim.esap.edu.co/server/api/core/bitstreams/e66e1437-1a3f-426a-880a-1118fc6fbcec/content",
+    "kind": "outbound_description",
+    "unresolved": "Avenida 10 named; precise Tierra Linda / Cenabastos access and city streets inferred",
+    "service_verified": false,
+    "anchors": [
+      "tierra",
+      "patios_n",
+      "market"
+    ],
+    "distance_m": 13942.6,
+    "time_ms": 901192,
+    "max_snap_m": 0.1,
+    "max_anchor_deviation_m": 0.0,
+    "anchor_snaps_m": {
+      "tierra": 0.0,
+      "patios_n": 0.1,
+      "market": 0.0
+    },
+    "max_input_projection_m": 7.8,
+    "passed_anchor_checks": true,
+    "anchor_order_ok": true,
+    "source_screen_pass": true,
+    "status": "source_screen_candidate",
+    "osm_overlap": [
+      {
+        "relation_id": 5642090,
+        "ref": "GS-M5",
+        "name": "TIERRA LINDA / GARCIA HERREROS",
+        "source_km": 18.564,
+        "within_50m_pct": 38.4
+      },
+      {
+        "relation_id": 5642073,
+        "ref": "GS-M11V2",
+        "name": "MOTE BELLO/ SEVILLA/SENABASTOS/GUAIMARAL",
+        "source_km": 7.306,
+        "within_50m_pct": 27.3
+      },
+      {
+        "relation_id": 5642150,
+        "ref": "GS-M4",
+        "name": "MONTE BELLO / NOGAL / MOTILONES / CALLE 30",
+        "source_km": 11.168,
+        "within_50m_pct": 17.8
+      },
+      {
+        "relation_id": 5641959,
+        "ref": "GS-M6",
+        "name": "MONTE BELLO-NOGAL",
+        "source_km": 14.658,
+        "within_50m_pct": 14.3
+      },
+      {
+        "relation_id": 5641986,
+        "ref": "GS-M3",
+        "name": "MONTE BELLO/ NOGAL / NIDIA",
+        "source_km": 16.109,
+        "within_50m_pct": 12.4
+      },
+      {
+        "relation_id": 2336402,
+        "ref": "",
+        "name": "MONTEBELLO - CALLE 30",
+        "source_km": 8.475,
+        "within_50m_pct": 8.8
+      },
+      {
+        "relation_id": 4270321,
+        "ref": "",
+        "name": "MONTEBELLO- CALLE 25 (MOTILONES)",
+        "source_km": 1.351,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 4270332,
+        "ref": "",
+        "name": "TRIGAL- SAN LUIS",
+        "source_km": 1.351,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 4270333,
+        "ref": "",
+        "name": "MONTE BELLO - TRIGAL",
+        "source_km": 1.351,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 4270340,
+        "ref": "",
+        "name": "MOTILONES- GAITAN",
+        "source_km": 1.351,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 4270344,
+        "ref": "",
+        "name": "TRIGAL - RUDENSINDO SOTO",
+        "source_km": 1.351,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 5641955,
+        "ref": "GS-M6",
+        "name": "monte bello/nogal",
+        "source_km": 0.593,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 5643061,
+        "ref": "GS-M9",
+        "name": "Sabana Terminal",
+        "source_km": 0.398,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 5643062,
+        "ref": "GS-M9",
+        "name": "SABANA- TERMINAL",
+        "source_km": 0.398,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 5639599,
+        "ref": "",
+        "name": "Montebello El Nogal Siglo Xxi",
+        "source_km": 0.198,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 5639600,
+        "ref": "",
+        "name": "Montebello El Nogal",
+        "source_km": 0.198,
+        "within_50m_pct": 0.0
+      }
+    ]
+  },
+  {
+    "id": "TC-2018-OBS",
+    "operator": "Tonchala",
+    "source_url": "https://laopinion.co/cucuta/como-es-viajar-en-una-buseta-de-cucuta",
+    "kind": "observed_direction_hypothesis",
+    "unresolved": "Partial ordered list from observed 2018 trip; all twelve neighbourhoods and exact streets not specified",
+    "service_verified": false,
+    "anchors": [
+      "siglo",
+      "sanluis",
+      "sanmateo",
+      "ventura",
+      "claret",
+      "motilones",
+      "ospina",
+      "ermita",
+      "buenos",
+      "camilo"
+    ],
+    "distance_m": 17797.6,
+    "time_ms": 1522489,
+    "max_snap_m": 0.1,
+    "max_anchor_deviation_m": 0.1,
+    "anchor_snaps_m": {
+      "siglo": 0.1,
+      "sanluis": 0.0,
+      "sanmateo": 0.0,
+      "ventura": 0.0,
+      "claret": 0.0,
+      "motilones": 0.0,
+      "ospina": 0.0,
+      "ermita": 0.1,
+      "buenos": 0.0,
+      "camilo": 0.0
+    },
+    "max_input_projection_m": 72.7,
+    "passed_anchor_checks": true,
+    "anchor_order_ok": false,
+    "source_screen_pass": false,
+    "status": "review_required",
+    "osm_overlap": [
+      {
+        "relation_id": 5641106,
+        "ref": "TC-M8",
+        "name": "BELLAVISTA-CERROPICO-EL ZULIA",
+        "source_km": 16.05,
+        "within_50m_pct": 27.8
+      },
+      {
+        "relation_id": 5627728,
+        "ref": "TC-U9",
+        "name": "MOLINOS-SEVILLA-CENTRO",
+        "source_km": 15.607,
+        "within_50m_pct": 17.9
+      },
+      {
+        "relation_id": 5639035,
+        "ref": "TSU-10",
+        "name": "Molinos - Bellavista",
+        "source_km": 16.933,
+        "within_50m_pct": 17.8
+      },
+      {
+        "relation_id": 5626277,
+        "ref": "TC-M4",
+        "name": "MONTEBELLO-ESCOBAL",
+        "source_km": 23.318,
+        "within_50m_pct": 14.4
+      },
+      {
+        "relation_id": 5641469,
+        "ref": "TC-M8",
+        "name": "BELLAVISTA-CERROPICO-EL ZULIA",
+        "source_km": 7.616,
+        "within_50m_pct": 6.0
+      },
+      {
+        "relation_id": 5626261,
+        "ref": "TC-M4",
+        "name": "MONTEBELLO-ESCOBAL",
+        "source_km": 12.261,
+        "within_50m_pct": 1.3
+      },
+      {
+        "relation_id": 5639090,
+        "ref": "tcm-1",
+        "name": "Molinos - Montebello",
+        "source_km": 10.897,
+        "within_50m_pct": 1.0
+      },
+      {
+        "relation_id": 5626243,
+        "ref": "TC-M1",
+        "name": "MONTEBELLO-MOLINOS",
+        "source_km": 6.711,
+        "within_50m_pct": 0.8
+      },
+      {
+        "relation_id": 5641530,
+        "ref": "TC-M5",
+        "name": "MONTEBELLO-ZULIMACENABASTOS",
+        "source_km": 4.427,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 5640992,
+        "ref": "tcu-11",
+        "name": "molinos-zulima-centro",
+        "source_km": 2.149,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 4270319,
+        "ref": "",
+        "name": "MONTEBELLO- UNICENTRO",
+        "source_km": 1.351,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 4270324,
+        "ref": "TONCHALA",
+        "name": "MONTEBELLO- MOLINOS",
+        "source_km": 1.351,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 4270331,
+        "ref": "",
+        "name": "MONTEBELLO- BELLA VISTA",
+        "source_km": 1.351,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 4270335,
+        "ref": "",
+        "name": "AGUA LINDA- TRIGAL",
+        "source_km": 1.351,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 4270336,
+        "ref": "",
+        "name": "AGUA LINDA- MOLINOS",
+        "source_km": 1.351,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 4270343,
+        "ref": "",
+        "name": "CENABASTOS- EL RODEO",
+        "source_km": 1.351,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 5641896,
+        "ref": "TC-M5",
+        "name": "MONTEBELLO-ZULIMACENABASTOS TC-M5",
+        "source_km": 0.955,
+        "within_50m_pct": 0.0
+      }
+    ]
+  },
+  {
+    "id": "TC-2024-OBS",
+    "operator": "Tonchala",
+    "source_url": "https://laopinion.co/cucuta/en-el-barrio-motilones-tienen-nueva-ruta-de-transporte",
+    "kind": "observed_direction_hypothesis",
+    "unresolved": "Named neighbourhood order; downtown street/landmark order is an inference, no confirmed turnaround",
+    "service_verified": false,
+    "anchors": [
+      "camilo",
+      "buenos",
+      "ospina",
+      "laguna",
+      "motilones_av1",
+      "diag",
+      "terminal_av8",
+      "terminal",
+      "av8",
+      "colon"
+    ],
+    "distance_m": 14746.3,
+    "time_ms": 1319512,
+    "max_snap_m": 0.1,
+    "max_anchor_deviation_m": 0.0,
+    "anchor_snaps_m": {
+      "camilo": 0.0,
+      "buenos": 0.0,
+      "ospina": 0.0,
+      "laguna": 0.1,
+      "motilones_av1": 0.0,
+      "diag": 0.0,
+      "terminal_av8": 0.0,
+      "terminal": 0.0,
+      "av8": 0.1,
+      "colon": 0.0
+    },
+    "max_input_projection_m": 53.3,
+    "passed_anchor_checks": true,
+    "motilones_av1_check": {
+      "source_km": 0.783,
+      "within_50m_pct": 20.8
+    },
+    "anchor_order_ok": true,
+    "source_screen_pass": true,
+    "status": "source_screen_candidate",
+    "osm_overlap": [
+      {
+        "relation_id": 5639035,
+        "ref": "TSU-10",
+        "name": "Molinos - Bellavista",
+        "source_km": 16.933,
+        "within_50m_pct": 28.5
+      },
+      {
+        "relation_id": 5627728,
+        "ref": "TC-U9",
+        "name": "MOLINOS-SEVILLA-CENTRO",
+        "source_km": 15.607,
+        "within_50m_pct": 22.4
+      },
+      {
+        "relation_id": 5626277,
+        "ref": "TC-M4",
+        "name": "MONTEBELLO-ESCOBAL",
+        "source_km": 23.318,
+        "within_50m_pct": 18.7
+      },
+      {
+        "relation_id": 5641106,
+        "ref": "TC-M8",
+        "name": "BELLAVISTA-CERROPICO-EL ZULIA",
+        "source_km": 16.05,
+        "within_50m_pct": 17.9
+      },
+      {
+        "relation_id": 5639090,
+        "ref": "tcm-1",
+        "name": "Molinos - Montebello",
+        "source_km": 10.897,
+        "within_50m_pct": 9.1
+      },
+      {
+        "relation_id": 5626261,
+        "ref": "TC-M4",
+        "name": "MONTEBELLO-ESCOBAL",
+        "source_km": 12.261,
+        "within_50m_pct": 8.1
+      },
+      {
+        "relation_id": 5640992,
+        "ref": "tcu-11",
+        "name": "molinos-zulima-centro",
+        "source_km": 2.149,
+        "within_50m_pct": 5.3
+      },
+      {
+        "relation_id": 5626243,
+        "ref": "TC-M1",
+        "name": "MONTEBELLO-MOLINOS",
+        "source_km": 6.711,
+        "within_50m_pct": 3.1
+      },
+      {
+        "relation_id": 5641469,
+        "ref": "TC-M8",
+        "name": "BELLAVISTA-CERROPICO-EL ZULIA",
+        "source_km": 7.616,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 5641530,
+        "ref": "TC-M5",
+        "name": "MONTEBELLO-ZULIMACENABASTOS",
+        "source_km": 4.427,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 4270319,
+        "ref": "",
+        "name": "MONTEBELLO- UNICENTRO",
+        "source_km": 1.351,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 4270324,
+        "ref": "TONCHALA",
+        "name": "MONTEBELLO- MOLINOS",
+        "source_km": 1.351,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 4270331,
+        "ref": "",
+        "name": "MONTEBELLO- BELLA VISTA",
+        "source_km": 1.351,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 4270335,
+        "ref": "",
+        "name": "AGUA LINDA- TRIGAL",
+        "source_km": 1.351,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 4270336,
+        "ref": "",
+        "name": "AGUA LINDA- MOLINOS",
+        "source_km": 1.351,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 4270343,
+        "ref": "",
+        "name": "CENABASTOS- EL RODEO",
+        "source_km": 1.351,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 5641896,
+        "ref": "TC-M5",
+        "name": "MONTEBELLO-ZULIMACENABASTOS TC-M5",
+        "source_km": 0.955,
+        "within_50m_pct": 0.0
+      }
+    ]
+  },
+  {
+    "id": "TC-M8-CORE",
+    "operator": "Tonchala",
+    "source_url": "https://es.scribd.com/document/414498856/ontiveros",
+    "kind": "osm_and_historical_corridor",
+    "unresolved": "OSM TC-M8 core only; 2011 route 7 included La Alejandra, not established here; no old collaboration schedule assigned",
+    "service_verified": false,
+    "anchors": [
+      "bellavista",
+      "tc8_member_0",
+      "tc8_member_1",
+      "tc8_member_2",
+      "tc8_member_3",
+      "tc8_member_4",
+      "tc8_member_5",
+      "tc8_member_6",
+      "tc8_member_7",
+      "tc8_member_8",
+      "tc8_member_9",
+      "tc8_member_10",
+      "tc8_member_11",
+      "tc8_member_12",
+      "zulia"
+    ],
+    "distance_m": 18160.5,
+    "time_ms": 1230655,
+    "max_snap_m": 6.2,
+    "max_anchor_deviation_m": 0.3,
+    "anchor_snaps_m": {
+      "bellavista": 0.0,
+      "tc8_member_0": 0.0,
+      "tc8_member_1": 0.1,
+      "tc8_member_2": 0.3,
+      "tc8_member_3": 0.1,
+      "tc8_member_4": 0.3,
+      "tc8_member_5": 6.2,
+      "tc8_member_6": 0.0,
+      "tc8_member_7": 0.1,
+      "tc8_member_8": 0.1,
+      "tc8_member_9": 0.0,
+      "tc8_member_10": 0.1,
+      "tc8_member_11": 0.2,
+      "tc8_member_12": 0.0,
+      "zulia": 0.1
+    },
+    "max_input_projection_m": 24.1,
+    "passed_anchor_checks": true,
+    "relation_5641469_check": {
+      "source_km": 8.387,
+      "within_50m_pct": 98.9
+    },
+    "required_street_check": true,
+    "anchor_order_ok": true,
+    "source_screen_pass": true,
+    "status": "source_screen_candidate",
+    "osm_overlap": [
+      {
+        "relation_id": 5641469,
+        "ref": "TC-M8",
+        "name": "BELLAVISTA-CERROPICO-EL ZULIA",
+        "source_km": 7.616,
+        "within_50m_pct": 98.6
+      },
+      {
+        "relation_id": 5641106,
+        "ref": "TC-M8",
+        "name": "BELLAVISTA-CERROPICO-EL ZULIA",
+        "source_km": 16.05,
+        "within_50m_pct": 26.5
+      },
+      {
+        "relation_id": 5627728,
+        "ref": "TC-U9",
+        "name": "MOLINOS-SEVILLA-CENTRO",
+        "source_km": 15.607,
+        "within_50m_pct": 17.9
+      },
+      {
+        "relation_id": 5639035,
+        "ref": "TSU-10",
+        "name": "Molinos - Bellavista",
+        "source_km": 16.933,
+        "within_50m_pct": 17.8
+      },
+      {
+        "relation_id": 5626277,
+        "ref": "TC-M4",
+        "name": "MONTEBELLO-ESCOBAL",
+        "source_km": 23.318,
+        "within_50m_pct": 13.7
+      },
+      {
+        "relation_id": 5626261,
+        "ref": "TC-M4",
+        "name": "MONTEBELLO-ESCOBAL",
+        "source_km": 12.261,
+        "within_50m_pct": 1.3
+      },
+      {
+        "relation_id": 5639090,
+        "ref": "tcm-1",
+        "name": "Molinos - Montebello",
+        "source_km": 10.897,
+        "within_50m_pct": 1.0
+      },
+      {
+        "relation_id": 5626243,
+        "ref": "TC-M1",
+        "name": "MONTEBELLO-MOLINOS",
+        "source_km": 6.711,
+        "within_50m_pct": 0.8
+      },
+      {
+        "relation_id": 5641530,
+        "ref": "TC-M5",
+        "name": "MONTEBELLO-ZULIMACENABASTOS",
+        "source_km": 4.427,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 5640992,
+        "ref": "tcu-11",
+        "name": "molinos-zulima-centro",
+        "source_km": 2.149,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 4270319,
+        "ref": "",
+        "name": "MONTEBELLO- UNICENTRO",
+        "source_km": 1.351,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 4270324,
+        "ref": "TONCHALA",
+        "name": "MONTEBELLO- MOLINOS",
+        "source_km": 1.351,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 4270331,
+        "ref": "",
+        "name": "MONTEBELLO- BELLA VISTA",
+        "source_km": 1.351,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 4270335,
+        "ref": "",
+        "name": "AGUA LINDA- TRIGAL",
+        "source_km": 1.351,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 4270336,
+        "ref": "",
+        "name": "AGUA LINDA- MOLINOS",
+        "source_km": 1.351,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 4270343,
+        "ref": "",
+        "name": "CENABASTOS- EL RODEO",
+        "source_km": 1.351,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 5641896,
+        "ref": "TC-M5",
+        "name": "MONTEBELLO-ZULIMACENABASTOS TC-M5",
+        "source_km": 0.955,
+        "within_50m_pct": 0.0
+      }
+    ]
+  },
+  {
+    "id": "TC-M8-CORE-RETURN",
+    "operator": "Tonchala",
+    "source_url": "https://es.scribd.com/document/414498856/ontiveros",
+    "kind": "return_corridor_hypothesis",
+    "unresolved": "2011 authorization states vice versa; reversed source observations are a hypothesis, actual directional route unconfirmed",
+    "service_verified": false,
+    "anchors": [
+      "zulia",
+      "tc8_member_12",
+      "tc8_member_11",
+      "tc8_member_10",
+      "tc8_member_9",
+      "tc8_member_8",
+      "tc8_member_7",
+      "tc8_member_6",
+      "tc8_member_5",
+      "tc8_member_4",
+      "tc8_member_3",
+      "tc8_member_2",
+      "tc8_member_1",
+      "tc8_member_0",
+      "bellavista"
+    ],
+    "distance_m": 18201.3,
+    "time_ms": 1236697,
+    "max_snap_m": 6.2,
+    "max_anchor_deviation_m": 6.2,
+    "anchor_snaps_m": {
+      "zulia": 0.1,
+      "tc8_member_12": 0.0,
+      "tc8_member_11": 0.2,
+      "tc8_member_10": 0.1,
+      "tc8_member_9": 0.0,
+      "tc8_member_8": 0.1,
+      "tc8_member_7": 0.1,
+      "tc8_member_6": 0.0,
+      "tc8_member_5": 6.2,
+      "tc8_member_4": 0.3,
+      "tc8_member_3": 0.1,
+      "tc8_member_2": 0.3,
+      "tc8_member_1": 0.1,
+      "tc8_member_0": 0.0,
+      "bellavista": 0.0
+    },
+    "max_input_projection_m": 24.1,
+    "passed_anchor_checks": true,
+    "relation_5641469_check": {
+      "source_km": 8.387,
+      "within_50m_pct": 98.6
+    },
+    "required_street_check": true,
+    "anchor_order_ok": true,
+    "source_screen_pass": true,
+    "status": "source_screen_candidate",
+    "osm_overlap": [
+      {
+        "relation_id": 5641469,
+        "ref": "TC-M8",
+        "name": "BELLAVISTA-CERROPICO-EL ZULIA",
+        "source_km": 7.616,
+        "within_50m_pct": 98.4
+      },
+      {
+        "relation_id": 5641106,
+        "ref": "TC-M8",
+        "name": "BELLAVISTA-CERROPICO-EL ZULIA",
+        "source_km": 16.05,
+        "within_50m_pct": 26.7
+      },
+      {
+        "relation_id": 5627728,
+        "ref": "TC-U9",
+        "name": "MOLINOS-SEVILLA-CENTRO",
+        "source_km": 15.607,
+        "within_50m_pct": 18.1
+      },
+      {
+        "relation_id": 5639035,
+        "ref": "TSU-10",
+        "name": "Molinos - Bellavista",
+        "source_km": 16.933,
+        "within_50m_pct": 18.0
+      },
+      {
+        "relation_id": 5626277,
+        "ref": "TC-M4",
+        "name": "MONTEBELLO-ESCOBAL",
+        "source_km": 23.318,
+        "within_50m_pct": 13.1
+      },
+      {
+        "relation_id": 5626261,
+        "ref": "TC-M4",
+        "name": "MONTEBELLO-ESCOBAL",
+        "source_km": 12.261,
+        "within_50m_pct": 1.4
+      },
+      {
+        "relation_id": 5626243,
+        "ref": "TC-M1",
+        "name": "MONTEBELLO-MOLINOS",
+        "source_km": 6.711,
+        "within_50m_pct": 1.1
+      },
+      {
+        "relation_id": 5639090,
+        "ref": "tcm-1",
+        "name": "Molinos - Montebello",
+        "source_km": 10.897,
+        "within_50m_pct": 1.0
+      },
+      {
+        "relation_id": 5641530,
+        "ref": "TC-M5",
+        "name": "MONTEBELLO-ZULIMACENABASTOS",
+        "source_km": 4.427,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 5640992,
+        "ref": "tcu-11",
+        "name": "molinos-zulima-centro",
+        "source_km": 2.149,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 4270319,
+        "ref": "",
+        "name": "MONTEBELLO- UNICENTRO",
+        "source_km": 1.351,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 4270324,
+        "ref": "TONCHALA",
+        "name": "MONTEBELLO- MOLINOS",
+        "source_km": 1.351,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 4270331,
+        "ref": "",
+        "name": "MONTEBELLO- BELLA VISTA",
+        "source_km": 1.351,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 4270335,
+        "ref": "",
+        "name": "AGUA LINDA- TRIGAL",
+        "source_km": 1.351,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 4270336,
+        "ref": "",
+        "name": "AGUA LINDA- MOLINOS",
+        "source_km": 1.351,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 4270343,
+        "ref": "",
+        "name": "CENABASTOS- EL RODEO",
+        "source_km": 1.351,
+        "within_50m_pct": 0.0
+      },
+      {
+        "relation_id": 5641896,
+        "ref": "TC-M5",
+        "name": "MONTEBELLO-ZULIMACENABASTOS TC-M5",
+        "source_km": 0.955,
+        "within_50m_pct": 0.0
+      }
+    ]
+  }
+]
