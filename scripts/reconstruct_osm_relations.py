@@ -9,7 +9,7 @@ from concurrent.futures import ThreadPoolExecutor
 import networkx as nx
 import numpy as np
 import requests
-from shapely.geometry import LineString
+from shapely.geometry import LineString, Point
 from shapely.ops import substring
 from scipy.spatial import cKDTree
 import reconstruct_corta_distancia as base
@@ -63,7 +63,8 @@ def recover_ways(elements,index):
     return verified
 
 def directions(w):
-    t=w["tags"]
+    t=w.get("tags",{})
+    if not t.get("highway"):return set()
     access=next((t[k] for k in ("bus","psv","motor_vehicle","vehicle","access") if k in t),"yes")
     if access in ("no","private"):return set()
     val=next((t[k] for k in ("oneway:bus","oneway:psv","oneway") if k in t),
@@ -130,7 +131,7 @@ def anchors(line,spacing):
     ds={0.0,line.length,*np.arange(spacing,line.length,spacing)}
     # Projection ambiguous on repeated roads; use only regular samples on loops.
     if line.is_simple:
-        ds.update(line.project(__import__("shapely").geometry.Point(p)) for p in simple.coords)
+        ds.update(line.project(Point(p)) for p in simple.coords)
     keep=[0.0]
     for d in sorted(ds)[1:-1]:
         if d-keep[-1]>=20 and line.length-d>=20:keep.append(float(d))
