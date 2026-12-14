@@ -22,21 +22,27 @@ ROADS_SHA="fef847b8ac188fdb99dfb06685be798a8bbb3ce9269c511a8ed7af6530cd0c7f"
 # junctions were resolved in the urban grid, not merely by street number.
 # Each value: source label, source OSM way id, approximate location [lon,lat].
 A={
-"monte":("Montebello access (fuel station not confirmed)",377730155,[-72.517346,7.808629]),
+"monte":("Montebello access (fuel station not confirmed)",39819263,[-72.5172576,7.8086158]),
+"monte_s":("Montebello opposite carriageway",377730155,[-72.517346,7.808629]),
 "tierra":("Tierra Linda neighbourhood access",506241913,[-72.513771,7.816080]),
 "daniel":("Daniel Jordan / Calle 9",70931007,[-72.510884,7.820392]),
 "daniel2":("Calle 9 / Avenida 2, Daniel Jordan",810875104,[-72.5096811,7.8200308]),
 "sabana":("Avenida 1 / Calle 28, Los Patios",31540015,[-72.5012167,7.8349084]),
-"sabana5":("Calle 28 / Avenida 5",39195295,[-72.5051562,7.8360559]),
+"sabana5":("Calle 28 / Avenida 5",1008418802,[-72.5051562,7.8360559]),
 "sabana38":("Avenida 5 / Calle 38",39583395,[-72.5022858,7.8458186]),
-"sabana10":("Calle 38 / Avenida 10",None,[-72.5057095,7.8466833]),
+"sabana10":("Calle 38 / Avenida 10",70995047,[-72.5057095,7.8466833]),
+"sabana10_s":("Avenida 10 southbound near Calle 38",1049143316,[-72.5058078,7.8467136]),
 "patios_n":("Avenida 10 northbound",378690805,[-72.4995945,7.8651451]),
 "patios_s":("Avenida 10 southbound",379231440,[-72.4996651,7.8652466]),
-"bridge_n":("Puente San Rafael outbound",100184217,[-72.5007,7.8686]),
-"bridge_s":("Puente San Rafael return",379231447,[-72.5007,7.8686]),
+"bridge_n":("Puente San Rafael outbound",100184217,[-72.5010595,7.8682829]),
+"bridge_s":("Puente San Rafael return",379231447,[-72.5011802,7.8681815]),
 "av1":("Avenida 1 northbound",378328331,[-72.4994,7.8860]),
 "diag":("Diagonal Santander north-westbound",145575939,[-72.5055,7.8952]),
 "terminal":("Terminal area street access (not a confirmed stop)",986824242,[-72.5078562,7.8956608]),
+"terminal_ring":("Diagonal Santander / Avenida Aeropuerto junction outbound",1044801588,[-72.5075,7.8978]),
+"terminal_av8":("Avenida 8 near Terminal",988353359,[-72.508709,7.895799]),
+"c1":("Calle 1 towards Avenida 10",765541110,[-72.508997,7.895383]),
+"c3":("Calle 3 near Avenida 10 (modern one-way)",33045786,[-72.5090138,7.893273]),
 "air_n":("Avenida Aeropuerto (Camilo Daza), towards airport",377731512,[-72.5078463,7.9250325]),
 "air_s":("Avenida Aeropuerto return",28228564,[-72.5079167,7.9249837]),
 "rot_air":("Rotonda Aeropuerto",100180393,[-72.5080776,7.9260352]),
@@ -128,16 +134,18 @@ def plans(n):
     out=[start]
     if n in (3,4):out+=["sabana5","sabana38","sabana10"]
     if n==7:out+=["daniel"]
-    out+=["patios_n","bridge_n","av1","diag","terminal"]
+    out+=["patios_n","bridge_n","av1","diag"]
     # For Cenabastos the terminal area is an intermediate landmark, not a stop.
     market=n in (1,3,5,8)
-    if market:out+=["air_n","rot_air","lib","market"]
+    if market:out+=["terminal_ring","air_n","rot_air","lib","market"]
+    else:out+=["terminal"]
     ret=["market","lib_back","rot_air","air_s","terminal"] if market else ["terminal"]
-    ret+=["c3av10" if n==8 else "c1av10",*CENTRAL,"bridge_s","patios_s"]
+    if n==7:ret+=["terminal_av8"]
+    ret+=(["c3av10","c3"] if n==8 else ["c1","c1av10"])+[*CENTRAL,"bridge_s","patios_s"]
     if n in (3,4):
-        ret+=["sabana10","sabana38"]
+        ret+=["sabana10_s","sabana38"]
         # Exact return inside the neighbourhood unspecified (route 4 names Calle 38).
-    ret+=[start]
+    ret+=["monte_s" if n in (1,2) else start]
     return out,ret
 
 def route(keys,anchors):
