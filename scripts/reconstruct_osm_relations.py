@@ -284,7 +284,7 @@ def main():
         "ordered_candidates":len(ordered),"ordered_status":dict(Counter(r["ordered_status"] for r in rows))}),flush=True)
     # Compact ordered candidates and inventory persisted separately after review.
     import base64
-    for name in ("topology.json","ordered-relation-candidates.geojson","relation-reconstruction.json","relation-reconstruction.csv"):
+    for name in ("topology.json","ordered-relation-candidates.geojson","bus-verified-corridors.geojson","relation-reconstruction.json","relation-reconstruction.csv"):
         raw=(OUT/name).read_bytes();enc=base64.b64encode(raw).decode()
         parts=[enc[i:i+6000] for i in range(0,len(enc),6000)]
         print("RELATION-MANIFEST",json.dumps({"file":name,"sha256":hashlib.sha256(raw).hexdigest(),"bytes":len(raw),"parts":len(parts)}))
