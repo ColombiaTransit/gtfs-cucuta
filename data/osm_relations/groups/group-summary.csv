@@ -1,0 +1,21 @@
+operator,osm_ref,historical_ref,names,relation_ids,service_verified,unique_ways,verified_ways,source_km,shared_source_pct,source_components,source_endpoint_count,local_link_attempts,accepted_directed_links,components_after_candidate_links,path_attempts,ordered_corridor_hypotheses,best_source_coverage_pct,terminal_identity,pmss_link_status
+Coomicro,CMU1,CM-U1,Camilo Daza | Camilo Daza- Bella vista | Camilo Daza- Bellavista | Camilo Daza-Bella vista | Camilo daza- bella vista | Camilo-Daza,5626246;5641855;5641944;5641946;5641963;5642632,False,67,67,17.828,53.7,16,36,12,7,11,2,2,15.3,not_established,not_established
+Coomicro,CMU1V2,CM-U1V2,Camilo Daza- Colsag- Bellavista,5642633;5642634,False,26,26,5.066,51.9,4,10,4,2,3,1,1,60.2,not_established,not_established
+Guasimales,GSM11V2,GS-M11V2,MOTE BELLO/ SEVILLA/SENABASTOS/GUAIMARAL,5642073,False,29,29,7.306,100.0,5,13,4,2,3,2,2,31.1,not_established,not_established
+Guasimales,GSM3,GS-M3,MONTE BELLO/ NOGAL / NIDIA,5641986,False,72,72,16.109,93.4,7,18,10,2,5,3,2,19.4,not_established,not_established
+Guasimales,GSM4,GS-M4,MONTE BELLO / NOGAL / MOTILONES / CALLE 30,5642150,False,53,53,11.168,100.0,7,16,8,3,4,2,2,28.2,not_established,not_established
+Guasimales,GSM5,GS-M5,TIERRA LINDA / GARCIA HERREROS,5642090,False,78,78,18.564,81.2,10,24,12,6,6,2,2,17.2,not_established,not_established
+Guasimales,GSM6,GS-M6,MONTE BELLO-NOGAL | monte bello/nogal,5641955;5641959,False,79,79,15.251,79.2,13,30,14,4,9,3,2,20.5,not_established,not_established
+Guasimales,GSM9,GS-M9,SABANA- TERMINAL | Sabana Terminal,5643061;5643062,False,1,1,0.398,0.0,1,2,0,0,1,0,0,0,not_established,not_established
+Tonchala,TCM1,TC-M1,MONTEBELLO-MOLINOS | Molinos - Montebello,5626243;5639090,False,45,45,11.465,100.0,7,15,8,4,3,8,0,0,not_established,not_established
+Tonchala,TCM4,TC-M4,MONTEBELLO-ESCOBAL,5626261;5626277,False,135,135,24.23,71.9,13,36,30,10,7,8,0,0,not_established,not_established
+Tonchala,TCM5,TC-M5,MONTEBELLO-ZULIMACENABASTOS | MONTEBELLO-ZULIMACENABASTOS TC-M5,5641530;5641896,False,26,26,5.381,17.7,5,11,6,3,3,2,2,51.5,not_established,not_established
+Tonchala,TCM8,TC-M8,BELLAVISTA-CERROPICO-EL ZULIA,5641106;5641469,False,136,136,23.666,62.0,8,24,8,2,6,2,2,29.6,not_established,not_established
+Tonchala,TCU11,TC-U11,molinos-zulima-centro,5640992,False,13,13,2.149,93.4,4,8,2,1,3,0,0,0,not_established,not_established
+Tonchala,TCU9,TC-U9,MOLINOS-SEVILLA-CENTRO,5627728,False,70,70,15.607,100.0,7,19,14,3,4,7,2,20.6,not_established,not_established
+Tonchala,TSU10,TC-U10,Molinos - Bellavista,5639035,False,76,76,16.933,97.9,7,22,12,5,3,8,1,29.4,not_established,not_established
+Trasan,TSM1,TS-M1,ruta tierralinda - terminal,5642427,False,16,16,5.835,94.5,2,4,0,0,2,1,1,91.3,not_established,not_established
+Trasan,TSM1V1,TS-M1V1,ruta betania - terminal,5642460,False,1,1,0.506,100.0,1,2,0,0,1,0,0,0,not_established,not_established
+Trasan,TSM4,TS-M4,ruta montebello - cenabastos,5642484,False,1,1,0.506,100.0,1,2,0,0,1,0,0,0,not_established,not_established
+Trasan,TSM6,TS-M6,ruta betania- cenabastos,5642464,False,1,1,0.506,100.0,1,2,0,0,1,0,0,0,not_established,not_established
+Trasan,TSM7,TS-M7,ruta betania - trigal del norte,5642488,False,1,1,0.506,100.0,1,2,0,0,1,0,0,0,not_established,not_established
