@@ -45,6 +45,14 @@ def query():
         except (requests.RequestException,ValueError):
             if attempt==2:raise
             time.sleep(2**attempt)
+# Explicitly inspected physical landmarks; exclude bus route relations and
+# same-name shops or transit stops elsewhere in the metropolitan area.
+OBJECTS={"templo":{("node",598789678),("node",1632756090)},
+ "ventura":{("way",646357565)},
+ "hospital":{("way",133294411)},
+ "casd":{("node",588594178),("node",3097529021)},
+ "unicentro":{("way",69311608)},
+ "market":{("way",69314107)}}
 def pois(es):
     out={}
     for key,pattern in LANDMARKS.items():
@@ -52,7 +60,7 @@ def pois(es):
         for e in es:
             name=e.get("tags",{}).get("name","")
             xy=e.get("center",e)
-            if re.search(pattern,name,re.I) and "lon" in xy and "lat" in xy:
+            if (e["type"],e["id"]) in OBJECTS[key] and re.search(pattern,name,re.I) and "lon" in xy and "lat" in xy:
                 ff.append({"name":name,"osm_type":e["type"],"osm_id":e["id"],"ll":[xy["lon"],xy["lat"]]})
         out[key]=ff
     return out
