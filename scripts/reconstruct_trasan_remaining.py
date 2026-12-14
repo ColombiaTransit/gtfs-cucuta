@@ -2,9 +2,9 @@
 The source is https://es.scribd.com/document/452598556/trasan-pdf (2006).
 Every omitted historic landmark is explicit. Modern roads are hypotheses.
 """
-import base64,csv,hashlib,json
+import base64,csv,hashlib,json,os,time
 import numpy as np
-from shapely.geometry import LineString,Point
+from shapely.geometry import LineString,Point,Polygon
 import reconstruct_corta_distancia as base
 import reconstruct_ontiveros_2006 as ont
 import reconstruct_trasan_2006 as first
@@ -32,7 +32,7 @@ NEW={
  "atalaya_w":(378931070,None,"Autopista Atalaya westbound"),
  "atalaya_e":(1042978995,None,"Autopista Atalaya eastbound"),
  "cerro":(69963126,None,"Cerro Pico area, Avenida 66; turnaround uncertain"),
- "progreso":(None,[-72.53642,7.90534],"Ciudadela El Progreso area; distinguish old El Progreso"),
+ "progreso":(None,[-72.54527,7.92099],"El Progreso neighbourhood node 835999357, not Ciudadela El Progreso"),
  "c18av5":(792707876,[-72.5023118,7.8788414],"Calle 18 / Avenida 5 (printed OCR reading)"),
  "c15av5":(45396276,[-72.5028778,7.8818121],"Calle 15 / Avenida 5"),
  "c15av1":(378328331,[-72.4988373,7.8825985],"Calle 15 / Avenida 1"),
@@ -43,7 +43,7 @@ NEW={
  "c6av7":(378324943,[-72.5067157,7.8905501],"Calle 6 / Avenida 7"),
  "c7av4":(381997195,[-72.5033557,7.8901423],"Calle 7 / Avenida 4"),
  "diag_vivero_e":(39822184,None,"Diagonal Santander toward San Mateo"),
- "diag_vivero_w":(39822199,None,"Diagonal Santander toward centre"),
+ "diag_vivero_w":(1051294319,None,"Diagonal Santander toward centre"),
  "dem_n":(1049396519,None,"Demetrio Mendoza toward Escobal"),
  "dem_s":(568595710,None,"Demetrio Mendoza toward San Luis"),
  "anillo_s":(1049973537,None,"Anillo Vial Oriental southbound"),
@@ -52,7 +52,7 @@ NEW={
  "margaritas":(39821940,[-72.46367,7.88593],"Las Margaritas approach on Via Bocono"),
  "silvania":(39821940,[-72.46492,7.8781],"Villa Silvania approach on Via Bocono"),
  "bocono_s":(39821593,[-72.46569,7.85699],"Via Bocono south"),
- "lomitas":(630003379,[-72.47622,7.85828],"Autopista Internacional at Lomitas"),
+ "lomitas":(1049338878,None,"Autopista Internacional southbound at Lomitas; verified named corridor"),
  "parada_n":(1049424458,[-72.4536719,7.8188418],"La Parada Colombian road approach outbound"),
  "parada_s":(39821636,[-72.4537458,7.8187195],"La Parada Colombian road approach return"),
  "templo_n":(39820017,[-72.4626,7.8289],"Templo Historico northbound"),
@@ -91,6 +91,32 @@ def build(roads):
             ll=base.inverse([line.interpolate(.5,normalized=True).coords[0]])[0]
         p=ont.project(public if wid is None else roads,ll,wid)
         aa[k]={"label":label,"input":ll,**p,"status":"street_or_area_hypothesis_not_stop"}
+    # A campus centre is not an entrance. Verify the public-road candidate
+    # against the actual OSM campus boundary, not a larger distance threshold.
+    url=(os.getenv("API_OVERPASS") or "").rstrip("/")
+    if url:
+        if not url.endswith("/interpreter"):url+="/interpreter"
+        headers={k:v for k,v in base.HEADERS.items() if k.lower()!="content-type"}
+        headers["Content-Type"]="application/x-www-form-urlencoded"
+        for attempt in range(3):
+            try:
+                r=rec.requests.post(url,headers=headers,data={"data":"[out:json][timeout:30];way(69255371);out geom;"},timeout=(10,60),allow_redirects=False)
+                r.raise_for_status()
+                e=next(w for w in r.json()["elements"] if w["id"]==69255371)
+                polygon=Polygon(base.metric([[p["lon"],p["lat"]] for p in e["geometry"]]))
+                if not polygon.is_valid:raise ValueError("Invalid campus polygon")
+                p=Point(base.metric([aa["libre"]["coordinates"]])[0])
+                # Keep the original legal public road point and centre offset.
+                aa["libre"]["centre_projection_m"]=aa["libre"]["projection_m"]
+                aa["libre"]["campus_osm_way"]=69255371
+                aa["libre"]["projection_m"]=round(p.distance(polygon),1)
+                aa["libre"]["projection_basis"]="distance to verified campus polygon, not centre; no entrance confirmed"
+                (OUT/"campus-evidence.json").write_text(json.dumps(e,ensure_ascii=False,indent=2)+"\n")
+                break
+            except (rec.requests.RequestException,ValueError,TypeError,KeyError,IndexError,StopIteration):
+                if attempt<2:time.sleep(2**attempt)
+    aa["lomitas"]["neighbourhood_centre"]=[-72.47622,7.85828]
+    aa["lomitas"]["neighbourhood_centre_distance_m"]=round(rec.distance(aa["lomitas"]["neighbourhood_centre"],aa["lomitas"]["coordinates"]),1)
     return aa
 
 SOUTH=["patios_n","av1"]
@@ -116,13 +142,13 @@ PLANS={
      ["trigal","aeropuerto_av2","sevilla_s",*CENTRAL,"betania"])],
  8:[([*ROS_OUT,"c6av7","terminal","atalaya_w","cerro"],
      ["cerro","atalaya_e","terminal","c7av4",*ROS_BACK])],
- 9:[(["parada_n","templo_n","rosario6","intern_n","diag_vivero_w","diag_e","av9e_n","inem","casd_n","lib_n","amer_w","atalaya_w","cerro"],
-     ["cerro","atalaya_e","amer_e","lib_s","casd_s","inem","av9e_s","gran_w",*ROS_BACK])],
+ 9:[(["parada_n","templo_n","rosario6","intern_n","diag_vivero_w","diag_e","av9e_n","inem","lib_n","amer_w","atalaya_w","cerro"],
+     ["cerro","atalaya_e","amer_e","lib_s","inem","av9e_s","gran_w",*ROS_BACK])],
  10:[(["parada_n","templo_n","rosario6","intern_n","diag_vivero_w","c6av7","terminal","atalaya_w","claret","av5c25","camilo"],
       ["camilo","av5c25","claret","atalaya_e","terminal","diag_vivero_e","dem_n","anillo_s","silvania","bocono_s","lomitas","rosario8","rosario6","templo_s","parada_s"])],
 }
 GAPS={
- 2:["Exact old El Progreso turnaround (Ciudadela is a candidate, not proven identical)","Cerro Pico boarding position","Pinar del Rio","Calle 1 to Calle 18 transcription and local loop"],
+ 2:["Exact old El Progreso turnaround; neighbourhood node 835999357 identified","Cerro Pico boarding position","Pinar del Rio","Calle 1 to Calle 18 transcription and local loop"],
  3:["Montebello II boarding position","Vivero and San Mateo interchange details","Postobon factory access, El Cuji and local Villa Silvania turnaround","San Luis historical local streets"],
  5:["Banco de la Republica, Seguros Social, Ciudad Jardin, Zona Franca exact passage","Old Redoma Aeropuerto / Las Americas connection","Historic Av 3 / Calle 25 / Av 5 / IDEMA turnaround"],
  6:["Title Cenabastos disagrees with described Prados Norte loop; no market added","Historical La Merced SENA entrance","El Bosque local streets and Prados Norte lower turnaround","DAS passage"],
