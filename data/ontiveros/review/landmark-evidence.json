@@ -1,0 +1,3247 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62 7c32a7d5",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T21:20:11Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 846109511,
+      "lat": 7.8443726,
+      "lon": -72.5023514,
+      "tags": {
+        "name": "La Sabana",
+        "place": "neighbourhood"
+      }
+    },
+    {
+      "type": "node",
+      "id": 846155254,
+      "lat": 7.8205005,
+      "lon": -72.5108486,
+      "tags": {
+        "name": "Daniel Jordan",
+        "place": "neighbourhood"
+      }
+    },
+    {
+      "type": "node",
+      "id": 846272000,
+      "lat": 7.802909,
+      "lon": -72.5212663,
+      "tags": {
+        "name": "Montebello 2",
+        "place": "neighbourhood"
+      }
+    },
+    {
+      "type": "node",
+      "id": 846272001,
+      "lat": 7.8088828,
+      "lon": -72.5196248,
+      "tags": {
+        "name": "Montebello 1",
+        "place": "neighbourhood"
+      }
+    },
+    {
+      "type": "node",
+      "id": 846279580,
+      "lat": 7.8161107,
+      "lon": -72.5138634,
+      "tags": {
+        "name": "Tierralinda",
+        "place": "neighbourhood"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5507147375,
+      "lat": 7.8045012,
+      "lon": -72.5202446,
+      "tags": {
+        "leisure": "park",
+        "name": "Parque Montebello"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12480806148,
+      "lat": 7.8441733,
+      "lon": -72.5015893,
+      "tags": {
+        "addr:city": "Los Patios",
+        "addr:state": "Norte de Santander",
+        "amenity": "school",
+        "name": "Escuela Urbano Integd La Sabana",
+        "operator:type": "public",
+        "phone": "+57 607 5807373",
+        "source": "DANE"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12480809062,
+      "lat": 7.8384048,
+      "lon": -72.5101177,
+      "tags": {
+        "addr:city": "Los Patios",
+        "addr:state": "Norte de Santander",
+        "amenity": "school",
+        "name": "Escuela Mix Montebello I",
+        "operator:type": "public",
+        "source": "DANE"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12480809166,
+      "lat": 7.8860656,
+      "lon": -72.5034178,
+      "tags": {
+        "addr:city": "San José de Cúcuta",
+        "addr:state": "Norte de Santander",
+        "amenity": "school",
+        "name": "Colegio Presbítero Daniel Jordán",
+        "operator:type": "public",
+        "phone": "+57 607 5812948",
+        "source": "DANE"
+      }
+    },
+    {
+      "type": "way",
+      "id": 69314107,
+      "center": {
+        "lat": 7.9252403,
+        "lon": -72.4923384
+      },
+      "nodes": [
+        830570468,
+        7522474134,
+        830570472,
+        830570474,
+        830570475,
+        830570477,
+        9121621949,
+        9121621950,
+        7117017914,
+        830570481,
+        1776255922,
+        830570485,
+        1776255963,
+        830570490,
+        830570493,
+        830570495,
+        830570498,
+        830570499,
+        830570500,
+        830570468
+      ],
+      "tags": {
+        "amenity": "marketplace",
+        "name": "Central de Abastos"
+      }
+    },
+    {
+      "type": "way",
+      "id": 71033982,
+      "center": {
+        "lat": 7.8087711,
+        "lon": -72.5200003
+      },
+      "nodes": [
+        846272980,
+        846272981,
+        5507124880,
+        846272983,
+        3094706968,
+        846272984,
+        846272985,
+        846272986,
+        846272987,
+        846272988,
+        846272989,
+        3094751563,
+        846272990,
+        846272992,
+        846272993,
+        846272995,
+        846272996,
+        846272998,
+        846272999,
+        846273000,
+        846273002,
+        846273003,
+        846273004,
+        846273006,
+        3094706979,
+        846273008,
+        846273012,
+        846273013,
+        846273014,
+        846273015,
+        3094706950,
+        846273017,
+        846272980
+      ],
+      "tags": {
+        "landuse": "residential",
+        "name": "montebello1",
+        "residential": "urban"
+      }
+    },
+    {
+      "type": "way",
+      "id": 304892519,
+      "center": {
+        "lat": 7.8053365,
+        "lon": -72.5206369
+      },
+      "nodes": [
+        846272983,
+        3094706968,
+        3094706969,
+        846273135,
+        7580448686,
+        846272981,
+        5507124880,
+        846272983
+      ],
+      "tags": {
+        "landuse": "residential",
+        "name": "Conjunto cerrado montebello 1"
+      }
+    },
+    {
+      "type": "way",
+      "id": 304905211,
+      "center": {
+        "lat": 7.8101137,
+        "lon": -72.5182092
+      },
+      "nodes": [
+        3094772623,
+        3094772624,
+        3094772625,
+        3094772626,
+        3094772627,
+        3094772628,
+        3094785229,
+        3094785230,
+        3094785231,
+        3094785232,
+        3094785233,
+        3094785234,
+        3094772623
+      ],
+      "tags": {
+        "name": "Aguas servidas Montebello 1",
+        "natural": "water",
+        "water": "reservoir"
+      }
+    },
+    {
+      "type": "way",
+      "id": 310860706,
+      "center": {
+        "lat": 7.8941268,
+        "lon": -72.5053927
+      },
+      "nodes": [
+        3163587012,
+        3163587014,
+        3163587015,
+        3163587019,
+        3163587016,
+        3163587012
+      ],
+      "tags": {
+        "building": "industrial",
+        "name": "Hielos la Sabana"
+      }
+    },
+    {
+      "type": "way",
+      "id": 574128297,
+      "center": {
+        "lat": 7.8045582,
+        "lon": -72.5201775
+      },
+      "nodes": [
+        846272981,
+        5511884041,
+        5511884042,
+        5511884043,
+        5511884044,
+        5507124880,
+        846272981
+      ],
+      "tags": {
+        "leisure": "park",
+        "name": "Parque Montebellos"
+      }
+    },
+    {
+      "type": "way",
+      "id": 574149401,
+      "center": {
+        "lat": 7.8070106,
+        "lon": -72.5195266
+      },
+      "nodes": [
+        5512053464,
+        5512053465,
+        5512053466,
+        5512053467,
+        5512053464
+      ],
+      "tags": {
+        "amenity": "school",
+        "name": "escuela montebello 1"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1045971094,
+      "center": {
+        "lat": 7.8002359,
+        "lon": -72.521118
+      },
+      "nodes": [
+        9619260961,
+        9619260958,
+        9320042897,
+        9619260959,
+        9619260960,
+        9320042896,
+        9619260961
+      ],
+      "tags": {
+        "addr:street": "Vía Pamplona-Cucuta",
+        "amenity": "fuel",
+        "building": "roof",
+        "name": "Terpel"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1046935668,
+      "center": {
+        "lat": 7.801349,
+        "lon": -72.5208846
+      },
+      "nodes": [
+        9627299395,
+        9627299391,
+        9627299394,
+        9627299393,
+        9627299390,
+        9627299392,
+        9627299395
+      ],
+      "tags": {
+        "amenity": "fuel",
+        "brand": "Petromil",
+        "building": "roof",
+        "layer": "1"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 2336402,
+      "center": {
+        "lat": 7.9029398,
+        "lon": -72.5003104
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": 377730156,
+          "role": "forward"
+        },
+        {
+          "type": "way",
+          "ref": 812644527,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 133433708,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1024289213,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1066214904,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 176719607,
+          "role": "forward"
+        },
+        {
+          "type": "way",
+          "ref": 385928646,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 176719624,
+          "role": "forward"
+        },
+        {
+          "type": "way",
+          "ref": 1051367449,
+          "role": "forward"
+        },
+        {
+          "type": "way",
+          "ref": 1051367451,
+          "role": "forward"
+        },
+        {
+          "type": "way",
+          "ref": 1051367450,
+          "role": "forward"
+        },
+        {
+          "type": "way",
+          "ref": 308242790,
+          "role": "forward"
+        },
+        {
+          "type": "way",
+          "ref": 1051354476,
+          "role": "forward"
+        },
+        {
+          "type": "way",
+          "ref": 1051354475,
+          "role": "forward"
+        },
+        {
+          "type": "way",
+          "ref": 308244808,
+          "role": "forward"
+        },
+        {
+          "type": "way",
+          "ref": 315992920,
+          "role": "Montebello - Calle 30 "
+        },
+        {
+          "type": "way",
+          "ref": 385928646,
+          "role": "forward"
+        },
+        {
+          "type": "way",
+          "ref": 1062941645,
+          "role": "forward"
+        },
+        {
+          "type": "way",
+          "ref": 133287498,
+          "role": "forward"
+        },
+        {
+          "type": "way",
+          "ref": 628642724,
+          "role": "forward"
+        },
+        {
+          "type": "way",
+          "ref": 80761810,
+          "role": "forward"
+        },
+        {
+          "type": "way",
+          "ref": 1062205678,
+          "role": "forward"
+        },
+        {
+          "type": "way",
+          "ref": 1168154455,
+          "role": "forward"
+        },
+        {
+          "type": "way",
+          "ref": 176719611,
+          "role": "forward"
+        },
+        {
+          "type": "way",
+          "ref": 1049128052,
+          "role": "forward"
+        },
+        {
+          "type": "way",
+          "ref": 313637384,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 377731512,
+          "role": "forward"
+        },
+        {
+          "type": "way",
+          "ref": 1049153863,
+          "role": "forward"
+        },
+        {
+          "type": "way",
+          "ref": 378490416,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 378580643,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 38755761,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 69312175,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049135685,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049135687,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049135688,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 986824239,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 69314544,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 378576675,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 381997186,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 381997184,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1050706248,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1008049253,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 378936001,
+          "role": ""
+        }
+      ],
+      "tags": {
+        "name": "MONTEBELLO - CALLE 30",
+        "operator": "GUASIMALES",
+        "route": "bus",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 4163284,
+      "center": {
+        "lat": 7.842047,
+        "lon": -72.5100404
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": 809596597,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1046691672,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1046691673,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 377655767,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 809349453,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 809349452,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 377730155,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1046641872,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1046641873,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 100184217,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 765825368,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1051040435,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 986824233,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 315843030,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 379231447,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 765825367,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049128176,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049128175,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049128174,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 379231440,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 378935999,
+          "role": ""
+        }
+      ],
+      "tags": {
+        "name": "CASD - Cenabastos, IDEMA, AEROPURTO, ZULIMA, LA PARADA, GAITAN, BELEN",
+        "operator": "Trans Guasimales, Trasan, Trans Tonchala, Trans Petrolea, Trans Oriental",
+        "route": "bus",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 4163286,
+      "center": {
+        "lat": 7.8643022,
+        "lon": -72.5080771
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": 1049153862,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049153861,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049153859,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049153860,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 378493042,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1045113786,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049153856,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 628645717,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049153855,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1045113785,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1044810130,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 378493043,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049377650,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049377653,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 988353353,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 765541110,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 381937399,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 381937398,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1008049252,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 627244205,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 627244204,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1008049253,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 378478848,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 378579902,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1046641873,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1046641872,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 377730155,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 809349452,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 809349453,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 379231447,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 765825367,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049128176,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 378935999,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049128175,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049128174,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 379231440,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 911374884,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 911374881,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1410971272,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1392182434,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1008820768,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 378727508,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1050706249,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 931632276,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 381997200,
+          "role": ""
+        }
+      ],
+      "tags": {
+        "name": "Patios - Montebello",
+        "operator": "Trasan",
+        "route": "bus",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 4270317,
+      "center": {
+        "lat": 7.9088679,
+        "lon": -72.492537
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": 315992920,
+          "role": ""
+        }
+      ],
+      "tags": {
+        "name": "MONTEBELLO - CENABASTOS",
+        "operator": "TRASAN",
+        "route": "bus",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 4270318,
+      "center": {
+        "lat": 7.9088679,
+        "lon": -72.492537
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": 315992920,
+          "role": ""
+        }
+      ],
+      "tags": {
+        "name": "MONTEBELLO- NIZA",
+        "operator": "ORIENTAL",
+        "route": "bus",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 4270319,
+      "center": {
+        "lat": 7.9088679,
+        "lon": -72.492537
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": 315992920,
+          "role": ""
+        }
+      ],
+      "tags": {
+        "name": "MONTEBELLO- UNICENTRO",
+        "operator": "TONCHALA",
+        "route": "bus",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 4270321,
+      "center": {
+        "lat": 7.9088679,
+        "lon": -72.492537
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": 315992920,
+          "role": ""
+        }
+      ],
+      "tags": {
+        "name": "MONTEBELLO- CALLE 25 (MOTILONES)",
+        "operator": "GUASIMALES",
+        "route": "bus",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 4270322,
+      "center": {
+        "lat": 7.9088679,
+        "lon": -72.492537
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": 315992920,
+          "role": ""
+        }
+      ],
+      "tags": {
+        "name": "TIERRA LINDA- PRADOS DEL ESTE",
+        "operator": "TRASAN",
+        "route": "bus",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 4270323,
+      "center": {
+        "lat": 7.9088679,
+        "lon": -72.492537
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": 315992920,
+          "role": ""
+        }
+      ],
+      "tags": {
+        "name": "CENABASTOS - SIGLO XXI",
+        "operator": "TRASAN",
+        "route": "bus",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 4270324,
+      "center": {
+        "lat": 7.9088679,
+        "lon": -72.492537
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": 315992920,
+          "role": ""
+        }
+      ],
+      "tags": {
+        "name": "MONTEBELLO- MOLINOS",
+        "ref": "TONCHALA",
+        "route": "bus",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 4270325,
+      "center": {
+        "lat": 7.9088679,
+        "lon": -72.492537
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": 315992920,
+          "role": ""
+        }
+      ],
+      "tags": {
+        "name": "CENABASTOS- BETANIA",
+        "operator": "ORIENTAL",
+        "route": "bus",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 4270327,
+      "center": {
+        "lat": 7.9088679,
+        "lon": -72.492537
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": 315992920,
+          "role": ""
+        }
+      ],
+      "tags": {
+        "name": "MOTILONES - TIERRA LINDA",
+        "operator": "TRASAN",
+        "route": "bus",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 4270329,
+      "center": {
+        "lat": 7.9088679,
+        "lon": -72.492537
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": 315992920,
+          "role": ""
+        }
+      ],
+      "tags": {
+        "name": "MONTEBELLO- MOTILONES",
+        "operator": "TRASAN",
+        "route": "bus",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 4270331,
+      "center": {
+        "lat": 7.9088679,
+        "lon": -72.492537
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": 315992920,
+          "role": ""
+        }
+      ],
+      "tags": {
+        "name": "MONTEBELLO- BELLA VISTA",
+        "operator": "TONCHALA",
+        "route": "bus",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 4270337,
+      "center": {
+        "lat": 7.9088679,
+        "lon": -72.492537
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": 315992920,
+          "role": ""
+        }
+      ],
+      "tags": {
+        "name": "CENABASTOS - TERMINAL",
+        "operator": "TRASAN",
+        "route": "bus",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 4270338,
+      "center": {
+        "lat": 7.9088679,
+        "lon": -72.492537
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": 315992920,
+          "role": ""
+        }
+      ],
+      "tags": {
+        "name": "TIERRA LINDA - PRADOS NORTE",
+        "operator": "TRASAN",
+        "route": "bus",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 4270339,
+      "center": {
+        "lat": 7.9088679,
+        "lon": -72.492537
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": 315992920,
+          "role": ""
+        }
+      ],
+      "tags": {
+        "name": "CENABASTOS - TIERRA LINDA",
+        "operator": "TRASAN",
+        "route": "bus",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 4270343,
+      "center": {
+        "lat": 7.9088679,
+        "lon": -72.492537
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": 315992920,
+          "role": ""
+        }
+      ],
+      "tags": {
+        "name": "CENABASTOS- EL RODEO",
+        "operator": "TONCHALA",
+        "route": "bus",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 5626243,
+      "center": {
+        "lat": 7.8469853,
+        "lon": -72.5080771
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": 1046641873,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1046641872,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 377730155,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 809349452,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 809349453,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 379231447,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 765825367,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049128176,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 378935999,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049128175,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049128174,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 379231440,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 911374884,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 378727508,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1050706249,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 931632276,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 381997200,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1008820768,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1392182434,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1410971272,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 911374881,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 378579902,
+          "role": ""
+        }
+      ],
+      "tags": {
+        "name": "MONTEBELLO-MOLINOS",
+        "operator": "TONCHALÁ",
+        "ref": "TC-M1",
+        "route": "bus",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 5626261,
+      "center": {
+        "lat": 7.8643022,
+        "lon": -72.5065819
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": 1049153862,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049153861,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049153859,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049153860,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 378493042,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1045113786,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049153856,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 628645717,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049153855,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1045113785,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1044810130,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 378493043,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049377650,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049377653,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 988353353,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 765541110,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 381937399,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 381937398,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1008049252,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 627244205,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 627244204,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 378478848,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 378579902,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1046641873,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1046641872,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 377730155,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 809349452,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 809349453,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 379231447,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 765825367,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049128176,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 378935999,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 379231440,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049128174,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049128175,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 986083897,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 986083896,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 986083895,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 986083894,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 69341825,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049128183,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 911374884,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 911374881,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1410971272,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1392182434,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1008820768,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 378727508,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1050706249,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 931632276,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 381997200,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1050077896,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1051319035,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 37678478,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049128182,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049441624,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049441623,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 69341827,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1050077898,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1050077897,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 986083893,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 986083892,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 986083891,
+          "role": ""
+        }
+      ],
+      "tags": {
+        "name": "MONTEBELLO-ESCOBAL",
+        "operator": "TONCHALÁ",
+        "ref": "TC-M4",
+        "route": "bus",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 5626277,
+      "center": {
+        "lat": 7.8643022,
+        "lon": -72.4913623
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": 176716971,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049153862,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049153861,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049153859,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049153860,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 378493042,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1045113786,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049153856,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 628645717,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049153855,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1045113785,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1044810130,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 378493043,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049377650,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049377653,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 988353353,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 765541110,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 381937399,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 381937398,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1008049252,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1043822635,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1043822634,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1043834992,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 988353368,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 145575939,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 391658265,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 381997202,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1051128613,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1051128614,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 378478848,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 378579902,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1046641873,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1046641872,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 377730155,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 809349452,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 809349453,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 379231447,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 765825367,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049128176,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 378935999,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 378480109,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049128175,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049128174,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 379231440,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 911374884,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 911374881,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1410971272,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1392182434,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1008820768,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 378727508,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1050706249,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 931632276,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 381997200,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 378328331,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049681261,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049681257,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 378325624,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1046990786,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 986083889,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 378326081,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049446773,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 81111274,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049397973,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1051049391,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1051049380,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 410102343,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1051049393,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1051097079,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1051049394,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 39821462,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 39821360,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1046357646,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1046357645,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1043834995,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1043834994,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 378587810,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1043835001,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1043835002,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 988733569,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 627263504,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 69312175,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049135685,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049135687,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049135688,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 986824239,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 39821749,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1489600470,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049681262,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1489600469,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049748441,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049748440,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049681263,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 627244205,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 627244204,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049983978,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1309142722,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 568595708,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1309142723,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1051097080,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049396526,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049396525,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049396524,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049396522,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049396519,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049396517,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 568595712,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049397976,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049397974,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1050321906,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1050321905,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1050321904,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1050321903,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1050321902,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1050321900,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 568595710,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 568787591,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 568787592,
+          "role": ""
+        }
+      ],
+      "tags": {
+        "name": "MONTEBELLO-ESCOBAL",
+        "operator": "TONCHALÁ",
+        "ref": "TC-M4",
+        "route": "bus",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 5639090,
+      "center": {
+        "lat": 7.8643022,
+        "lon": -72.5089737
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": 1049153862,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049153861,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049153859,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049153860,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 378493042,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1045113786,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049153856,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 628645717,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049153855,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1045113785,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1044810130,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 378493043,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049377650,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049377653,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 988353353,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 765541110,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 381937399,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 381937398,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1008049252,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 627244205,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 627244204,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1008049253,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 378478848,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 378579902,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1046641873,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1046641872,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 377730155,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 809349452,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 809349453,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 379231447,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 765825367,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049128176,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 378935999,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049128175,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049128174,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 379231440,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 911374884,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 911374881,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1410971272,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1392182434,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1008820768,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 378727508,
+          "role": ""
+        }
+      ],
+      "tags": {
+        "name": "Molinos - Montebello",
+        "operator": "tonchala",
+        "ref": "tcm-1",
+        "route": "bus",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 5639599,
+      "center": {
+        "lat": 7.8884661,
+        "lon": -72.4688159
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": 39369748,
+          "role": ""
+        }
+      ],
+      "tags": {
+        "name": "Montebello El Nogal Siglo Xxi",
+        "operator": "trasnguasimales",
+        "route": "bus",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 5639600,
+      "center": {
+        "lat": 7.8884661,
+        "lon": -72.4688159
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": 39369748,
+          "role": ""
+        }
+      ],
+      "tags": {
+        "name": "Montebello El Nogal",
+        "operator": "trans guasimales",
+        "route": "bus",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 5641530,
+      "center": {
+        "lat": 7.8991819,
+        "lon": -72.4891215
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": 1049128053,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 132980397,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1062205679,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 628920735,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 80761806,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1062941646,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1008024755,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1592407361,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1592407362,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 304831008,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 44809013,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 806928400,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1046618386,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1008033923,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1046618387,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 630061123,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 81100510,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 69201195,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 178257443,
+          "role": ""
+        }
+      ],
+      "tags": {
+        "name": "MONTEBELLO-ZULIMACENABASTOS",
+        "operator": "Transtonchalá",
+        "ref": "TC-M5",
+        "route": "bus",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 5641896,
+      "center": {
+        "lat": 7.8658375,
+        "lon": -72.4831987
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": 39821749,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1489600470,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049681262,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1489600469,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049748441,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049748440,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049681263,
+          "role": ""
+        }
+      ],
+      "tags": {
+        "name": "MONTEBELLO-ZULIMACENABASTOS TC-M5",
+        "operator": "Transtonchalá",
+        "ref": "TC-M5",
+        "route": "bus",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 5642090,
+      "center": {
+        "lat": 7.8721283,
+        "lon": -72.5058907
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": 1123128372,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1123128368,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 70995041,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1010536450,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1046641873,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1046641872,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 377730155,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 379231447,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 765825367,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049128176,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 378935999,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049128175,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049128174,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 379231440,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 911374884,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 378727508,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1050706249,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 931632276,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 381997200,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1008820768,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1392182434,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1410971272,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 911374881,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 809349452,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 809349453,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 378580645,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 393079601,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1073886249,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 382202498,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1073886250,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1051294310,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1051294311,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1051128614,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1051128613,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 381997202,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 391658265,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 145575939,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 988353368,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1043834992,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1043822634,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1043822635,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1046357646,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1046357645,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1043834995,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1043834994,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 378587810,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1043835001,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1043835002,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 988733569,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 627263504,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 378587350,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 69312175,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049135685,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049135687,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049135688,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 986824239,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049135686,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 44809739,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1593302595,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1592408859,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1046872431,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049090255,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1592388284,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 79963213,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1592388285,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1045533727,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1046695757,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1046695759,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1045533726,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1045533735,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1045533734,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049143272,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049143271,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 70995047,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1009486063,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 378690805,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049128172,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 1049128171,
+          "role": ""
+        }
+      ],
+      "tags": {
+        "name": "TIERRA LINDA / GARCIA HERREROS",
+        "operator": "TRANSGUASIMALES",
+        "ref": "GS-M5",
+        "route": "bus",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 5642427,
+      "center": {
+        "lat": 7.8746696,
+        "lon": -72.5001129
+      },
+      "members": [
+        {
+          "type": "relation",
+          "ref": 5642426,
+          "role": ""
+        },
+        {
+          "type": "way",
+          "ref": 378623673,
+          "role": ""
+        }
+      ],
+      "tags": {
+        "name": "ruta tierralinda - terminal",
+        "operator": "trasan",
+        "ref": "TS-M1",
+        "route": "bus",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 5642464,
+      "center": {
+        "lat": 7.8746696,
+        "lon": -72.5001129
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": 378623673,
+          "role": ""
+        }
+      ],
+      "tags": {
+        "name": "ruta betania- cenabastos",
+        "operator": "trasan",
+        "ref": "TS-M6",
+        "route": "bus",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 5642484,
+      "center": {
+        "lat": 7.8746696,
+        "lon": -72.5001129
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": 378623673,
+          "role": ""
+        }
+      ],
+      "tags": {
+        "name": "ruta montebello - cenabastos",
+        "operator": "trasan",
+        "ref": "TS-M4",
+        "route": "bus",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 5643471,
+      "center": {
+        "lat": 7.8079204,
+        "lon": -72.516338
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": 378745758,
+          "role": ""
+        }
+      ],
+      "tags": {
+        "name": "ruta tierralinda - terminal",
+        "route": "bus",
+        "type": "route"
+      }
+    }
+  ]
+}
