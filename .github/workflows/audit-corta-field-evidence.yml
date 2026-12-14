@@ -15,17 +15,25 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+      - name: Verify permanent archived results
+        if: github.event_name == 'pull_request'
+        working-directory: data/corta_distancia/field-review
+        run: sha256sum -c SHA256SUMS
       - uses: actions/setup-python@v5
+        if: github.event_name == 'workflow_dispatch'
         with:
           python-version: '3.12'
-      - run: pip install requests numpy scipy shapely opencv-python-headless scikit-image networkx
+      - if: github.event_name == 'workflow_dispatch'
+        run: pip install requests numpy scipy shapely opencv-python-headless scikit-image networkx
       - uses: actions/download-artifact@v4
+        if: github.event_name == 'workflow_dispatch'
         with:
           name: corta-exact-topology-review
           run-id: 49164965220
           github-token: ${{ github.token }}
           path: corta-research/
       - name: Compare observed historical landmarks and test strict alternatives
+        if: github.event_name == 'workflow_dispatch'
         env:
           API_OVERPASS: ${{ vars.API_OVERPASS }}
           GRAPHHOPPER_URL: ${{ vars.GRAPHHOPPER_URL }}
@@ -33,7 +41,7 @@ jobs:
           CF_ACCESS_CLIENT_SECRET: ${{ secrets.CF_ACCESS_CLIENT_SECRET }}
         run: python scripts/audit_corta_field_evidence.py
       - uses: actions/upload-artifact@v4
-        if: always()
+        if: always() && github.event_name == 'workflow_dispatch'
         with:
           name: corta-field-review
           path: corta-field-review/
