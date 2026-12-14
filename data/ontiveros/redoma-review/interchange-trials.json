@@ -1,0 +1,424 @@
+[
+  {
+    "route": 1,
+    "direction": "outbound",
+    "distance_m": 16790.2,
+    "time_ms": 1133571,
+    "max_snap_m": 0.2,
+    "max_anchor_deviation_m": 0.2,
+    "anchor_snaps_m": {
+      "monte": 0.1,
+      "patios_n": 0.1,
+      "av1": 0.1,
+      "diag": 0.0,
+      "terminal_ring": 0.2,
+      "redoma_out": 0.0,
+      "market": 0.0
+    },
+    "max_input_projection_m": 7.8,
+    "passed_anchor_checks": true,
+    "bridge_osm_way": 100184217,
+    "bridge_max_deviation_m": 0.2,
+    "bridge_forward_progress": true,
+    "bridge_coverage_ok": true,
+    "anchors": [
+      "monte",
+      "patios_n",
+      "av1",
+      "diag",
+      "terminal_ring",
+      "redoma_out",
+      "market"
+    ],
+    "explicit_bridge_via": false,
+    "interchange_checks": [
+      {
+        "osm_way": 69314544,
+        "max_deviation_m": 0.1,
+        "forward": true
+      }
+    ],
+    "interchange_ok": true
+  },
+  {
+    "route": 1,
+    "direction": "return",
+    "distance_m": 17929.2,
+    "time_ms": 1485127,
+    "max_snap_m": 0.2,
+    "max_anchor_deviation_m": 0.2,
+    "anchor_snaps_m": {
+      "market": 0.0,
+      "redoma_return": 0.1,
+      "redoma_return_south": 0.1,
+      "terminal": 0.0,
+      "c1": 0.0,
+      "c1av10": 0.0,
+      "av10": 0.0,
+      "c9": 0.1,
+      "av8": 0.1,
+      "c13": 0.0,
+      "av6": 0.0,
+      "c15": 0.1,
+      "av4": 0.1,
+      "patios_s": 0.0,
+      "monte_s": 0.2
+    },
+    "max_input_projection_m": 7.8,
+    "passed_anchor_checks": true,
+    "bridge_osm_way": 379231447,
+    "bridge_max_deviation_m": 0.5,
+    "bridge_forward_progress": true,
+    "bridge_coverage_ok": true,
+    "anchors": [
+      "market",
+      "redoma_return",
+      "redoma_return_south",
+      "terminal",
+      "c1",
+      "c1av10",
+      "av10",
+      "c9",
+      "av8",
+      "c13",
+      "av6",
+      "c15",
+      "av4",
+      "patios_s",
+      "monte_s"
+    ],
+    "explicit_bridge_via": false,
+    "interchange_checks": [
+      {
+        "osm_way": 69314545,
+        "max_deviation_m": 0.0,
+        "forward": true
+      },
+      {
+        "osm_way": 1045113785,
+        "max_deviation_m": 0.3,
+        "forward": true
+      }
+    ],
+    "interchange_ok": true
+  },
+  {
+    "route": 3,
+    "direction": "outbound",
+    "distance_m": 15678.6,
+    "time_ms": 1290837,
+    "max_snap_m": 0.2,
+    "max_anchor_deviation_m": 0.2,
+    "anchor_snaps_m": {
+      "sabana": 0.1,
+      "sabana5": 0.0,
+      "sabana38": 0.0,
+      "sabana10": 0.1,
+      "patios_n": 0.1,
+      "av1": 0.1,
+      "diag": 0.0,
+      "terminal_ring": 0.2,
+      "redoma_out": 0.0,
+      "market": 0.0
+    },
+    "max_input_projection_m": 7.8,
+    "passed_anchor_checks": true,
+    "bridge_osm_way": 100184217,
+    "bridge_max_deviation_m": 0.2,
+    "bridge_forward_progress": true,
+    "bridge_coverage_ok": true,
+    "anchors": [
+      "sabana",
+      "sabana5",
+      "sabana38",
+      "sabana10",
+      "patios_n",
+      "av1",
+      "diag",
+      "terminal_ring",
+      "redoma_out",
+      "market"
+    ],
+    "explicit_bridge_via": false,
+    "interchange_checks": [
+      {
+        "osm_way": 69314544,
+        "max_deviation_m": 0.1,
+        "forward": true
+      }
+    ],
+    "interchange_ok": true
+  },
+  {
+    "route": 3,
+    "direction": "return",
+    "distance_m": 15655.4,
+    "time_ms": 1521742,
+    "max_snap_m": 0.1,
+    "max_anchor_deviation_m": 0.1,
+    "anchor_snaps_m": {
+      "market": 0.0,
+      "redoma_return": 0.1,
+      "redoma_return_south": 0.1,
+      "terminal": 0.0,
+      "c1": 0.0,
+      "c1av10": 0.0,
+      "av10": 0.0,
+      "c9": 0.1,
+      "av8": 0.1,
+      "c13": 0.0,
+      "av6": 0.0,
+      "c15": 0.1,
+      "av4": 0.1,
+      "patios_s": 0.0,
+      "sabana10_s": 0.1,
+      "sabana38": 0.0,
+      "sabana": 0.1
+    },
+    "max_input_projection_m": 7.8,
+    "passed_anchor_checks": true,
+    "bridge_osm_way": 379231447,
+    "bridge_max_deviation_m": 0.5,
+    "bridge_forward_progress": true,
+    "bridge_coverage_ok": true,
+    "anchors": [
+      "market",
+      "redoma_return",
+      "redoma_return_south",
+      "terminal",
+      "c1",
+      "c1av10",
+      "av10",
+      "c9",
+      "av8",
+      "c13",
+      "av6",
+      "c15",
+      "av4",
+      "patios_s",
+      "sabana10_s",
+      "sabana38",
+      "sabana"
+    ],
+    "explicit_bridge_via": false,
+    "interchange_checks": [
+      {
+        "osm_way": 69314545,
+        "max_deviation_m": 0.0,
+        "forward": true
+      },
+      {
+        "osm_way": 1045113785,
+        "max_deviation_m": 0.3,
+        "forward": true
+      }
+    ],
+    "interchange_ok": true
+  },
+  {
+    "route": 5,
+    "direction": "outbound",
+    "distance_m": 16086.6,
+    "time_ms": 1127245,
+    "max_snap_m": 0.2,
+    "max_anchor_deviation_m": 0.2,
+    "anchor_snaps_m": {
+      "tierra": 0.0,
+      "patios_n": 0.1,
+      "av1": 0.1,
+      "diag": 0.0,
+      "terminal_ring": 0.2,
+      "redoma_out": 0.0,
+      "market": 0.0
+    },
+    "max_input_projection_m": 7.8,
+    "passed_anchor_checks": true,
+    "bridge_osm_way": 100184217,
+    "bridge_max_deviation_m": 0.2,
+    "bridge_forward_progress": true,
+    "bridge_coverage_ok": true,
+    "anchors": [
+      "tierra",
+      "patios_n",
+      "av1",
+      "diag",
+      "terminal_ring",
+      "redoma_out",
+      "market"
+    ],
+    "explicit_bridge_via": false,
+    "interchange_checks": [
+      {
+        "osm_way": 69314544,
+        "max_deviation_m": 0.1,
+        "forward": true
+      }
+    ],
+    "interchange_ok": true
+  },
+  {
+    "route": 5,
+    "direction": "return",
+    "distance_m": 17507.2,
+    "time_ms": 1542353,
+    "max_snap_m": 0.1,
+    "max_anchor_deviation_m": 0.1,
+    "anchor_snaps_m": {
+      "market": 0.0,
+      "redoma_return": 0.1,
+      "redoma_return_south": 0.1,
+      "terminal": 0.0,
+      "c1": 0.0,
+      "c1av10": 0.0,
+      "av10": 0.0,
+      "c9": 0.1,
+      "av8": 0.1,
+      "c13": 0.0,
+      "av6": 0.0,
+      "c15": 0.1,
+      "av4": 0.1,
+      "patios_s": 0.0,
+      "tierra": 0.0
+    },
+    "max_input_projection_m": 7.8,
+    "passed_anchor_checks": true,
+    "bridge_osm_way": 379231447,
+    "bridge_max_deviation_m": 0.5,
+    "bridge_forward_progress": true,
+    "bridge_coverage_ok": true,
+    "anchors": [
+      "market",
+      "redoma_return",
+      "redoma_return_south",
+      "terminal",
+      "c1",
+      "c1av10",
+      "av10",
+      "c9",
+      "av8",
+      "c13",
+      "av6",
+      "c15",
+      "av4",
+      "patios_s",
+      "tierra"
+    ],
+    "explicit_bridge_via": false,
+    "interchange_checks": [
+      {
+        "osm_way": 69314545,
+        "max_deviation_m": 0.0,
+        "forward": true
+      },
+      {
+        "osm_way": 1045113785,
+        "max_deviation_m": 0.3,
+        "forward": true
+      }
+    ],
+    "interchange_ok": true
+  },
+  {
+    "route": 8,
+    "direction": "outbound",
+    "distance_m": 15975.9,
+    "time_ms": 1149388,
+    "max_snap_m": 0.2,
+    "max_anchor_deviation_m": 0.2,
+    "anchor_snaps_m": {
+      "daniel": 0.0,
+      "patios_n": 0.1,
+      "av1": 0.1,
+      "diag": 0.0,
+      "terminal_ring": 0.2,
+      "redoma_out": 0.0,
+      "market": 0.0
+    },
+    "max_input_projection_m": 7.8,
+    "passed_anchor_checks": true,
+    "bridge_osm_way": 100184217,
+    "bridge_max_deviation_m": 0.2,
+    "bridge_forward_progress": true,
+    "bridge_coverage_ok": true,
+    "anchors": [
+      "daniel",
+      "patios_n",
+      "av1",
+      "diag",
+      "terminal_ring",
+      "redoma_out",
+      "market"
+    ],
+    "explicit_bridge_via": false,
+    "interchange_checks": [
+      {
+        "osm_way": 69314544,
+        "max_deviation_m": 0.1,
+        "forward": true
+      }
+    ],
+    "interchange_ok": true
+  },
+  {
+    "route": 8,
+    "direction": "return",
+    "distance_m": 16555.0,
+    "time_ms": 1415462,
+    "max_snap_m": 0.1,
+    "max_anchor_deviation_m": 0.1,
+    "anchor_snaps_m": {
+      "market": 0.0,
+      "redoma_return": 0.1,
+      "redoma_return_south": 0.1,
+      "terminal": 0.0,
+      "c3": 0.0,
+      "c3av10": 0.1,
+      "av10": 0.0,
+      "c9": 0.1,
+      "av8": 0.1,
+      "c13": 0.0,
+      "av6": 0.0,
+      "c15": 0.1,
+      "av4": 0.1,
+      "patios_s": 0.0,
+      "daniel": 0.0
+    },
+    "max_input_projection_m": 7.8,
+    "passed_anchor_checks": true,
+    "bridge_osm_way": 379231447,
+    "bridge_max_deviation_m": 0.5,
+    "bridge_forward_progress": true,
+    "bridge_coverage_ok": true,
+    "anchors": [
+      "market",
+      "redoma_return",
+      "redoma_return_south",
+      "terminal",
+      "c3",
+      "c3av10",
+      "av10",
+      "c9",
+      "av8",
+      "c13",
+      "av6",
+      "c15",
+      "av4",
+      "patios_s",
+      "daniel"
+    ],
+    "explicit_bridge_via": false,
+    "interchange_checks": [
+      {
+        "osm_way": 69314545,
+        "max_deviation_m": 0.0,
+        "forward": true
+      },
+      {
+        "osm_way": 1045113785,
+        "max_deviation_m": 0.3,
+        "forward": true
+      }
+    ],
+    "interchange_ok": true
+  }
+]
