@@ -42,7 +42,7 @@ A={
 "terminal_ring":("Diagonal Santander / Avenida Aeropuerto junction outbound",1044801588,[-72.5075,7.8978]),
 "terminal_av8":("Avenida 8 near Terminal",988353359,[-72.508709,7.895799]),
 "c1":("Calle 1 towards Avenida 10",765541110,[-72.508997,7.895383]),
-"c3":("Calle 3 near Avenida 10 (modern one-way)",33045786,[-72.5090138,7.893273]),
+"c3":("Calle 3 near Avenida 10 (modern one-way)",33045786,[-72.5108,7.89293]),
 "air_n":("Avenida Aeropuerto (Camilo Daza), towards airport",377731512,[-72.5078463,7.9250325]),
 "air_s":("Avenida Aeropuerto return",28228564,[-72.5079167,7.9249837]),
 "rot_air":("Rotonda Aeropuerto",100180393,[-72.5080776,7.9260352]),
@@ -141,7 +141,7 @@ def plans(n):
     else:out+=["terminal"]
     ret=["market","lib_back","rot_air","air_s","terminal"] if market else ["terminal"]
     if n==7:ret+=["terminal_av8"]
-    ret+=(["c3av10","c3"] if n==8 else ["c1","c1av10"])+[*CENTRAL,"bridge_s","patios_s"]
+    ret+=(["c3","c3av10"] if n==8 else ["c1","c1av10"])+[*CENTRAL,"bridge_s","patios_s"]
     if n in (3,4):
         ret+=["sabana10_s","sabana38"]
         # Exact return inside the neighbourhood unspecified (route 4 names Calle 38).
@@ -167,6 +167,34 @@ def route(keys,anchors):
         "anchor_snaps_m":dict(zip(keys,delta.round(1).tolist())),
         "max_input_projection_m":max(anchors[k]["projection_m"] for k in keys),
         "passed_anchor_checks":bool(delta.max()<=40 and max(near)<=40 and max(anchors[k]["projection_m"] for k in keys)<=150)}
+def verify_bridge(ll,roads,label):
+    wid=100184217 if label=="outbound" else 379231447
+    w=next(w for w in roads if w["id"]==wid)
+    ref=LineString(base.metric([[p["lon"],p["lat"]] for p in w["geometry"]]))
+    target=LineString(base.metric(ll))
+    samples=[ref.interpolate(d) for d in np.linspace(0,ref.length,20)]
+    dev=[p.distance(target) for p in samples]
+    progress=[target.project(p) for p in samples]
+    return {"bridge_osm_way":wid,"bridge_max_deviation_m":round(max(dev),1),
+            "bridge_forward_progress":bool(progress[-1]>progress[0] and all(b>=a-2 for a,b in zip(progress,progress[1:]))),
+            "bridge_coverage_ok":bool(max(dev)<=20 and progress[-1]>progress[0] and all(b>=a-2 for a,b in zip(progress,progress[1:])))}
+def route_direction(keys,anchors,roads,label):
+    bridge_key="bridge_n" if label=="outbound" else "bridge_s"
+    # Test the natural crossing between source landmarks first, with independent
+    # directed bridge geometry verification. Keep explicit via as fallback.
+    best=None
+    for use_bridge in (False,True):
+        kk=keys if use_bridge else [k for k in keys if k!=bridge_key]
+        ll,metrics=route(kk,anchors)
+        if ll:
+            check=verify_bridge(ll,roads,label)
+            metrics.update(check,anchors=kk,explicit_bridge_via=use_bridge)
+            metrics["passed_anchor_checks"]=bool(metrics["passed_anchor_checks"] and check["bridge_coverage_ok"])
+            if metrics["passed_anchor_checks"]:return ll,metrics
+            score=(not check["bridge_coverage_ok"],metrics["max_snap_m"])
+            if best is None or score<best[0]:best=(score,ll,metrics)
+        elif best is None:best=((True,99999),None,metrics|{"anchors":kk})
+    return (best[1],best[2]) if best else (None,{"error":"no route","anchors":keys})
 def main():
     roads=load_roads()
     pois=landmarks()
@@ -180,10 +208,10 @@ def main():
              "source_km":float(r["reported_roundtrip_km"]),"historical_headway_min":int(r["headway_min"]),
              "source_url":HISTORICAL_URL,"service_verified":False,"status":"historical_route_hypothesis"}
         for label,keys in zip(("outbound","return"),paths):
-            try:ll,metrics=route(keys,anchors)
+            try:ll,metrics=route_direction(keys,anchors,roads,label)
             except (requests.RequestException,ValueError,TypeError,KeyError,IndexError) as e:
                 ll=None;metrics={"error":type(e).__name__}
-            metrics["anchors"]=keys
+            metrics.setdefault("anchors",keys)
             row[label]=metrics
             if ll:
                 features.append({"type":"Feature","properties":{"route":n,"direction":label,"origin":r["origin"],"destination":r["destination"],**metrics,
@@ -194,6 +222,8 @@ def main():
             row["computed_roundtrip_km"]=round(total,3)
             row["length_ratio"]=round(total/row["source_km"],3)
             row["both_anchor_checks"]=all(row[d]["passed_anchor_checks"] for d in ("outbound","return"))
+            row["roundtrip_length_within_20pct"]=bool(.80<=row["length_ratio"]<=1.20)
+            row["geometry_review_required"]=not (row["both_anchor_checks"] and row["roundtrip_length_within_20pct"])
         rows.append(row)
         print("ONTIVEROS-ROUTE",json.dumps(row,ensure_ascii=False),flush=True)
     (OUT/"historical-route-candidates.geojson").write_text(json.dumps({"type":"FeatureCollection","attribution":"© OpenStreetMap contributors (ODbL); AMC Resolution 128 (2006)","features":features},ensure_ascii=False,separators=(",",":"))+"\n")
