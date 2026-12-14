@@ -1,0 +1,41 @@
+name: Reconstruct Ontiveros 2006 routes
+on:
+  pull_request:
+    paths:
+      - 'scripts/reconstruct_ontiveros_2006.py'
+      - '.github/workflows/reconstruct-ontiveros-2006.yml'
+      - 'data/ontiveros_2006_routes.csv'
+      - 'data/ontiveros/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  routes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests numpy scipy shapely opencv-python-headless scikit-image networkx
+      - uses: actions/download-artifact@v4
+        with:
+          name: corta-exact-topology-review
+          run-id: 49164965220
+          github-token: ${{ github.token }}
+          path: corta-research/
+      - name: Route historical street sequences
+        env:
+          API_OVERPASS: ${{ vars.API_OVERPASS }}
+          GRAPHHOPPER_URL: ${{ vars.GRAPHHOPPER_URL }}
+          CF_ACCESS_CLIENT_ID: ${{ secrets.CF_ACCESS_CLIENT_ID }}
+          CF_ACCESS_CLIENT_SECRET: ${{ secrets.CF_ACCESS_CLIENT_SECRET }}
+        run: python scripts/reconstruct_ontiveros_2006.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ontiveros-2006-review
+          path: ontiveros-review/
+          retention-days: 90
