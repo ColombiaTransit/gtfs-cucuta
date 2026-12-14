@@ -1,0 +1,9 @@
+map_id,roster_service,roster_pattern,first_listed_sample_time,min_sample_gap_min,max_sample_gap_min,feb_2026_web_lines,dec_2025_web_lines,map_match_status
+CM-WEB-01,Rincon del Rodeo - Villasilvania,main,04:47,9,9,282-290,276-284,named_variant
+CM-WEB-02,Escalabrini - Bellavista,main,04:57,12,14,180-196,178-194,named_variant
+CM-WEB-03,Valles del Rodeo - Escobal,main,04:43,7,7,351-359,343-351,candidate_corridor_match
+CM-WEB-05,Escalabrini - Portico,main,04:50,12,14,178-194,177-192,named_variant
+CM-WEB-06,Horizonte - Patios,outbound,04:45,6,8,408-412,400-404,named_variant
+CM-WEB-06,Patios - Horizonte,return,05:00,10,11,442-448,434-440,named_variant
+CM-WEB-07,Rincon del Rodeo - San Martin,main,04:51,9,9,283-291,277-285,named_variant
+CM-WEB-07,Villa Silvania - San Martin,reinforcement,04:48,8,9,324-330,318-324,candidate_separate_pattern

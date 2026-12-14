@@ -9,6 +9,7 @@ Research only; no GTFS feed published yet. Do not mix the proposed SETP network 
 - [PMSS historical intervals (2022)](data/pmss_2022_intervals.csv): observed directional intervals, not a current timetable.
 - [Corta Distancia published service windows](data/corta_distancia_services.csv): source timetable entries, day types and direction coverage not established.
 - [Sources and gaps](docs/sources.md)
+- [First GTFS candidates and operating evidence](docs/first-gtfs-candidates.md)
 
 ## Approach
 
