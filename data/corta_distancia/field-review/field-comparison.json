@@ -1,0 +1,1251 @@
+[
+  {
+    "id": "CD-WEB-01",
+    "pattern": "A",
+    "raster": {
+      "templo": {
+        "name": "Templo Histórico",
+        "osm_type": "node",
+        "osm_id": 598789678,
+        "ll": [
+          -72.462606,
+          7.8294929
+        ],
+        "matches": 2,
+        "distance_m": 552.9
+      },
+      "ventura": {
+        "name": "Fuente del Ventura Plaza",
+        "osm_type": "way",
+        "osm_id": 469345857,
+        "ll": [
+          -72.4966038,
+          7.8879961
+        ],
+        "matches": 4,
+        "distance_m": 91.1
+      },
+      "hospital": {
+        "name": "Hospital Universitario Erasmo Meoz",
+        "osm_type": "node",
+        "osm_id": 2926272096,
+        "ll": [
+          -72.4907005,
+          7.904239
+        ],
+        "matches": 2,
+        "distance_m": 1595.8
+      },
+      "casd": {
+        "name": "Semáforo CASD",
+        "osm_type": "node",
+        "osm_id": 588594178,
+        "ll": [
+          -72.4869575,
+          7.9083444
+        ],
+        "matches": 3,
+        "distance_m": 1377.8
+      },
+      "unicentro": {
+        "name": "Centro Comercial Unicentro Cúcuta",
+        "osm_type": "way",
+        "osm_id": 69311608,
+        "ll": [
+          -72.4936541,
+          7.9168015
+        ],
+        "matches": 5,
+        "distance_m": 198.0
+      },
+      "market": {
+        "name": "MONTEBELLO-ZULIMACENABASTOS TC-M5",
+        "osm_type": "relation",
+        "osm_id": 5641896,
+        "ll": [
+          -72.4831987,
+          7.8658375
+        ],
+        "matches": 12,
+        "distance_m": 5.1
+      }
+    },
+    "candidate": {
+      "templo": {
+        "name": "Templo Histórico",
+        "osm_type": "node",
+        "osm_id": 598789678,
+        "ll": [
+          -72.462606,
+          7.8294929
+        ],
+        "matches": 2,
+        "distance_m": 1032.1,
+        "along_m": 2535.7
+      },
+      "ventura": {
+        "name": "Fuente del Ventura Plaza",
+        "osm_type": "way",
+        "osm_id": 469345857,
+        "ll": [
+          -72.4966038,
+          7.8879961
+        ],
+        "matches": 4,
+        "distance_m": 110.6,
+        "along_m": 10044.1
+      },
+      "hospital": {
+        "name": "Hospital Universitario Erasmo Meoz",
+        "osm_type": "node",
+        "osm_id": 2926272096,
+        "ll": [
+          -72.4907005,
+          7.904239
+        ],
+        "matches": 2,
+        "distance_m": 1586.9,
+        "along_m": 16490.3
+      },
+      "casd": {
+        "name": "Semáforo CASD",
+        "osm_type": "node",
+        "osm_id": 588594178,
+        "ll": [
+          -72.4869575,
+          7.9083444
+        ],
+        "matches": 3,
+        "distance_m": 1349.4,
+        "along_m": 18900.4
+      },
+      "unicentro": {
+        "name": "Centro Comercial Unicentro Cúcuta",
+        "osm_type": "way",
+        "osm_id": 69311608,
+        "ll": [
+          -72.4936541,
+          7.9168015
+        ],
+        "matches": 5,
+        "distance_m": 175.6,
+        "along_m": 18900.4
+      },
+      "market": {
+        "name": "MONTEBELLO-ZULIMACENABASTOS TC-M5",
+        "osm_type": "relation",
+        "osm_id": 5641896,
+        "ll": [
+          -72.4831987,
+          7.8658375
+        ],
+        "matches": 12,
+        "distance_m": 19.4,
+        "along_m": 6670.3
+      }
+    },
+    "near_landmarks": 3,
+    "near_keys": [
+      "ventura",
+      "unicentro",
+      "market"
+    ],
+    "order": "mixed",
+    "source": "https://es.scribd.com/document/475204434/Ruta-La-Palmita-Hospital-Cenabastos-docx",
+    "interpretation": "historical landmark proximity screening, not stop or service confirmation"
+  },
+  {
+    "id": "CD-WEB-01",
+    "pattern": "B",
+    "raster": {
+      "templo": {
+        "name": "Templo Histórico",
+        "osm_type": "node",
+        "osm_id": 598789678,
+        "ll": [
+          -72.462606,
+          7.8294929
+        ],
+        "matches": 2,
+        "distance_m": 552.9
+      },
+      "ventura": {
+        "name": "Fuente del Ventura Plaza",
+        "osm_type": "way",
+        "osm_id": 469345857,
+        "ll": [
+          -72.4966038,
+          7.8879961
+        ],
+        "matches": 4,
+        "distance_m": 91.1
+      },
+      "hospital": {
+        "name": "Hospital Universitario Erasmo Meoz",
+        "osm_type": "node",
+        "osm_id": 2926272096,
+        "ll": [
+          -72.4907005,
+          7.904239
+        ],
+        "matches": 2,
+        "distance_m": 1595.8
+      },
+      "casd": {
+        "name": "Semáforo CASD",
+        "osm_type": "node",
+        "osm_id": 588594178,
+        "ll": [
+          -72.4869575,
+          7.9083444
+        ],
+        "matches": 3,
+        "distance_m": 1377.8
+      },
+      "unicentro": {
+        "name": "Centro Comercial Unicentro Cúcuta",
+        "osm_type": "way",
+        "osm_id": 69311608,
+        "ll": [
+          -72.4936541,
+          7.9168015
+        ],
+        "matches": 5,
+        "distance_m": 198.0
+      },
+      "market": {
+        "name": "MONTEBELLO-ZULIMACENABASTOS TC-M5",
+        "osm_type": "relation",
+        "osm_id": 5641896,
+        "ll": [
+          -72.4831987,
+          7.8658375
+        ],
+        "matches": 12,
+        "distance_m": 5.1
+      }
+    },
+    "candidate": {
+      "templo": {
+        "name": "Templo Histórico",
+        "osm_type": "node",
+        "osm_id": 598789678,
+        "ll": [
+          -72.462606,
+          7.8294929
+        ],
+        "matches": 2,
+        "distance_m": 552.0,
+        "along_m": 14700.6
+      },
+      "ventura": {
+        "name": "Fuente del Ventura Plaza",
+        "osm_type": "way",
+        "osm_id": 469345857,
+        "ll": [
+          -72.4966038,
+          7.8879961
+        ],
+        "matches": 4,
+        "distance_m": 81.9,
+        "along_m": 7267.3
+      },
+      "hospital": {
+        "name": "Hospital Universitario Erasmo Meoz",
+        "osm_type": "node",
+        "osm_id": 2926272096,
+        "ll": [
+          -72.4907005,
+          7.904239
+        ],
+        "matches": 2,
+        "distance_m": 1610.2,
+        "along_m": 3672.0
+      },
+      "casd": {
+        "name": "Semáforo CASD",
+        "osm_type": "node",
+        "osm_id": 588594178,
+        "ll": [
+          -72.4869575,
+          7.9083444
+        ],
+        "matches": 3,
+        "distance_m": 1375.7,
+        "along_m": 1253.0
+      },
+      "unicentro": {
+        "name": "Centro Comercial Unicentro Cúcuta",
+        "osm_type": "way",
+        "osm_id": 69311608,
+        "ll": [
+          -72.4936541,
+          7.9168015
+        ],
+        "matches": 5,
+        "distance_m": 200.4,
+        "along_m": 1253.0
+      },
+      "market": {
+        "name": "MONTEBELLO-ZULIMACENABASTOS TC-M5",
+        "osm_type": "relation",
+        "osm_id": 5641896,
+        "ll": [
+          -72.4831987,
+          7.8658375
+        ],
+        "matches": 12,
+        "distance_m": 7.1,
+        "along_m": 10552.5
+      }
+    },
+    "near_landmarks": 2,
+    "near_keys": [
+      "ventura",
+      "market"
+    ],
+    "order": "forward",
+    "source": "https://es.scribd.com/document/475204434/Ruta-La-Palmita-Hospital-Cenabastos-docx",
+    "interpretation": "historical landmark proximity screening, not stop or service confirmation"
+  },
+  {
+    "id": "CD-WEB-04",
+    "pattern": "A",
+    "raster": {
+      "templo": {
+        "name": "Templo Histórico",
+        "osm_type": "node",
+        "osm_id": 598789678,
+        "ll": [
+          -72.462606,
+          7.8294929
+        ],
+        "matches": 2,
+        "distance_m": 550.2
+      },
+      "ventura": {
+        "name": "CC Ventura Plaza",
+        "osm_type": "node",
+        "osm_id": 3779857787,
+        "ll": [
+          -72.4963576,
+          7.8878267
+        ],
+        "matches": 4,
+        "distance_m": 87.2
+      },
+      "hospital": {
+        "name": "Hospital Universitario Erasmo Meoz",
+        "osm_type": "way",
+        "osm_id": 133294411,
+        "ll": [
+          -72.490633,
+          7.9038598
+        ],
+        "matches": 2,
+        "distance_m": 70.6
+      },
+      "casd": {
+        "name": "Semáforo CASD",
+        "osm_type": "node",
+        "osm_id": 588594178,
+        "ll": [
+          -72.4869575,
+          7.9083444
+        ],
+        "matches": 3,
+        "distance_m": 2.3
+      },
+      "unicentro": {
+        "name": "Centro Comercial Unicentro Cúcuta",
+        "osm_type": "way",
+        "osm_id": 69311608,
+        "ll": [
+          -72.4936541,
+          7.9168015
+        ],
+        "matches": 5,
+        "distance_m": 135.9
+      },
+      "market": {
+        "name": "MONTEBELLO-ZULIMACENABASTOS TC-M5",
+        "osm_type": "relation",
+        "osm_id": 5641896,
+        "ll": [
+          -72.4831987,
+          7.8658375
+        ],
+        "matches": 12,
+        "distance_m": 12.3
+      }
+    },
+    "candidate": {
+      "templo": {
+        "name": "Templo Histórico",
+        "osm_type": "node",
+        "osm_id": 598789678,
+        "ll": [
+          -72.462606,
+          7.8294929
+        ],
+        "matches": 2,
+        "distance_m": 1032.1,
+        "along_m": 4026.9
+      },
+      "ventura": {
+        "name": "Ventura Plaza",
+        "osm_type": "node",
+        "osm_id": 4331792590,
+        "ll": [
+          -72.4799328,
+          7.8637007
+        ],
+        "matches": 4,
+        "distance_m": 149.1,
+        "along_m": 7762.8
+      },
+      "hospital": {
+        "name": "Hospital Universitario Erasmo Meoz",
+        "osm_type": "way",
+        "osm_id": 133294411,
+        "ll": [
+          -72.490633,
+          7.9038598
+        ],
+        "matches": 2,
+        "distance_m": 103.5,
+        "along_m": 14070.6
+      },
+      "casd": {
+        "name": "Semáforo CASD",
+        "osm_type": "node",
+        "osm_id": 3097529021,
+        "ll": [
+          -72.4868462,
+          7.9083674
+        ],
+        "matches": 3,
+        "distance_m": 0.0,
+        "along_m": 15085.9
+      },
+      "unicentro": {
+        "name": "Centro Comercial Unicentro Cúcuta",
+        "osm_type": "way",
+        "osm_id": 69311608,
+        "ll": [
+          -72.4936541,
+          7.9168015
+        ],
+        "matches": 5,
+        "distance_m": 142.2,
+        "along_m": 16426.2
+      },
+      "market": {
+        "name": "MONTEBELLO-ZULIMACENABASTOS TC-M5",
+        "osm_type": "relation",
+        "osm_id": 5641896,
+        "ll": [
+          -72.4831987,
+          7.8658375
+        ],
+        "matches": 12,
+        "distance_m": 19.3,
+        "along_m": 8161.2
+      }
+    },
+    "near_landmarks": 5,
+    "near_keys": [
+      "ventura",
+      "hospital",
+      "casd",
+      "unicentro",
+      "market"
+    ],
+    "order": "mixed",
+    "source": "https://es.scribd.com/document/475204434/Ruta-La-Palmita-Hospital-Cenabastos-docx",
+    "interpretation": "historical landmark proximity screening, not stop or service confirmation"
+  },
+  {
+    "id": "CD-WEB-04",
+    "pattern": "B",
+    "raster": {
+      "templo": {
+        "name": "Templo Histórico",
+        "osm_type": "node",
+        "osm_id": 598789678,
+        "ll": [
+          -72.462606,
+          7.8294929
+        ],
+        "matches": 2,
+        "distance_m": 550.2
+      },
+      "ventura": {
+        "name": "CC Ventura Plaza",
+        "osm_type": "node",
+        "osm_id": 3779857787,
+        "ll": [
+          -72.4963576,
+          7.8878267
+        ],
+        "matches": 4,
+        "distance_m": 87.2
+      },
+      "hospital": {
+        "name": "Hospital Universitario Erasmo Meoz",
+        "osm_type": "way",
+        "osm_id": 133294411,
+        "ll": [
+          -72.490633,
+          7.9038598
+        ],
+        "matches": 2,
+        "distance_m": 70.6
+      },
+      "casd": {
+        "name": "Semáforo CASD",
+        "osm_type": "node",
+        "osm_id": 588594178,
+        "ll": [
+          -72.4869575,
+          7.9083444
+        ],
+        "matches": 3,
+        "distance_m": 2.3
+      },
+      "unicentro": {
+        "name": "Centro Comercial Unicentro Cúcuta",
+        "osm_type": "way",
+        "osm_id": 69311608,
+        "ll": [
+          -72.4936541,
+          7.9168015
+        ],
+        "matches": 5,
+        "distance_m": 135.9
+      },
+      "market": {
+        "name": "MONTEBELLO-ZULIMACENABASTOS TC-M5",
+        "osm_type": "relation",
+        "osm_id": 5641896,
+        "ll": [
+          -72.4831987,
+          7.8658375
+        ],
+        "matches": 12,
+        "distance_m": 12.3
+      }
+    },
+    "candidate": {
+      "templo": {
+        "name": "Templo Histórico",
+        "osm_type": "node",
+        "osm_id": 598789678,
+        "ll": [
+          -72.462606,
+          7.8294929
+        ],
+        "matches": 2,
+        "distance_m": 1073.3,
+        "along_m": 13886.7
+      },
+      "ventura": {
+        "name": "Ventura Plaza",
+        "osm_type": "node",
+        "osm_id": 4331792590,
+        "ll": [
+          -72.4799328,
+          7.8637007
+        ],
+        "matches": 4,
+        "distance_m": 159.5,
+        "along_m": 10251.5
+      },
+      "hospital": {
+        "name": "Hospital Universitario Erasmo Meoz",
+        "osm_type": "way",
+        "osm_id": 133294411,
+        "ll": [
+          -72.490633,
+          7.9038598
+        ],
+        "matches": 2,
+        "distance_m": 89.3,
+        "along_m": 4468.6
+      },
+      "casd": {
+        "name": "Semáforo CASD",
+        "osm_type": "node",
+        "osm_id": 588594178,
+        "ll": [
+          -72.4869575,
+          7.9083444
+        ],
+        "matches": 3,
+        "distance_m": 0.0,
+        "along_m": 3473.3
+      },
+      "unicentro": {
+        "name": "Centro Comercial Unicentro Cúcuta",
+        "osm_type": "way",
+        "osm_id": 69311608,
+        "ll": [
+          -72.4936541,
+          7.9168015
+        ],
+        "matches": 5,
+        "distance_m": 130.5,
+        "along_m": 2140.7
+      },
+      "market": {
+        "name": "MONTEBELLO-ZULIMACENABASTOS TC-M5",
+        "osm_type": "relation",
+        "osm_id": 5641896,
+        "ll": [
+          -72.4831987,
+          7.8658375
+        ],
+        "matches": 12,
+        "distance_m": 7.1,
+        "along_m": 9855.0
+      }
+    },
+    "near_landmarks": 5,
+    "near_keys": [
+      "ventura",
+      "hospital",
+      "casd",
+      "unicentro",
+      "market"
+    ],
+    "order": "mixed",
+    "source": "https://es.scribd.com/document/475204434/Ruta-La-Palmita-Hospital-Cenabastos-docx",
+    "interpretation": "historical landmark proximity screening, not stop or service confirmation"
+  },
+  {
+    "id": "CD-WEB-09",
+    "pattern": "A",
+    "raster": {
+      "templo": {
+        "name": "Templo Historico",
+        "osm_type": "node",
+        "osm_id": 1632756090,
+        "ll": [
+          -72.4626194,
+          7.8293274
+        ],
+        "matches": 2,
+        "distance_m": 44.1
+      },
+      "ventura": {
+        "name": "Fuente del Ventura Plaza",
+        "osm_type": "way",
+        "osm_id": 469345857,
+        "ll": [
+          -72.4966038,
+          7.8879961
+        ],
+        "matches": 4,
+        "distance_m": 82.7
+      },
+      "hospital": {
+        "name": "Hospital Universitario Erasmo Meoz",
+        "osm_type": "way",
+        "osm_id": 133294411,
+        "ll": [
+          -72.490633,
+          7.9038598
+        ],
+        "matches": 2,
+        "distance_m": 70.6
+      },
+      "casd": {
+        "name": "Semáforo CASD",
+        "osm_type": "node",
+        "osm_id": 588594178,
+        "ll": [
+          -72.4869575,
+          7.9083444
+        ],
+        "matches": 3,
+        "distance_m": 10.5
+      },
+      "unicentro": {
+        "name": "Centro Comercial Unicentro Cúcuta",
+        "osm_type": "way",
+        "osm_id": 69311608,
+        "ll": [
+          -72.4936541,
+          7.9168015
+        ],
+        "matches": 5,
+        "distance_m": 141.6
+      },
+      "market": {
+        "name": "MONTEBELLO-ZULIMACENABASTOS TC-M5",
+        "osm_type": "relation",
+        "osm_id": 5641896,
+        "ll": [
+          -72.4831987,
+          7.8658375
+        ],
+        "matches": 12,
+        "distance_m": 10.4
+      }
+    },
+    "candidate": {
+      "templo": {
+        "name": "Templo Histórico",
+        "osm_type": "node",
+        "osm_id": 598789678,
+        "ll": [
+          -72.462606,
+          7.8294929
+        ],
+        "matches": 2,
+        "distance_m": 13.1,
+        "along_m": 2196.7
+      },
+      "ventura": {
+        "name": "Ventura Plaza",
+        "osm_type": "node",
+        "osm_id": 4331792590,
+        "ll": [
+          -72.4799328,
+          7.8637007
+        ],
+        "matches": 4,
+        "distance_m": 149.1,
+        "along_m": 8224.0
+      },
+      "hospital": {
+        "name": "Hospital Universitario Erasmo Meoz",
+        "osm_type": "way",
+        "osm_id": 133294411,
+        "ll": [
+          -72.490633,
+          7.9038598
+        ],
+        "matches": 2,
+        "distance_m": 103.5,
+        "along_m": 14387.8
+      },
+      "casd": {
+        "name": "Semáforo CASD",
+        "osm_type": "node",
+        "osm_id": 3097529021,
+        "ll": [
+          -72.4868462,
+          7.9083674
+        ],
+        "matches": 3,
+        "distance_m": 0.0,
+        "along_m": 15403.1
+      },
+      "unicentro": {
+        "name": "Centro Comercial Unicentro Cúcuta",
+        "osm_type": "way",
+        "osm_id": 69311608,
+        "ll": [
+          -72.4936541,
+          7.9168015
+        ],
+        "matches": 5,
+        "distance_m": 142.1,
+        "along_m": 16743.7
+      },
+      "market": {
+        "name": "MONTEBELLO-ZULIMACENABASTOS TC-M5",
+        "osm_type": "relation",
+        "osm_id": 5641896,
+        "ll": [
+          -72.4831987,
+          7.8658375
+        ],
+        "matches": 12,
+        "distance_m": 19.3,
+        "along_m": 8622.5
+      }
+    },
+    "near_landmarks": 6,
+    "near_keys": [
+      "templo",
+      "ventura",
+      "hospital",
+      "casd",
+      "unicentro",
+      "market"
+    ],
+    "order": "mixed",
+    "source": "https://es.scribd.com/document/475204434/Ruta-La-Palmita-Hospital-Cenabastos-docx",
+    "interpretation": "historical landmark proximity screening, not stop or service confirmation"
+  },
+  {
+    "id": "CD-WEB-09",
+    "pattern": "B",
+    "raster": {
+      "templo": {
+        "name": "Templo Historico",
+        "osm_type": "node",
+        "osm_id": 1632756090,
+        "ll": [
+          -72.4626194,
+          7.8293274
+        ],
+        "matches": 2,
+        "distance_m": 44.1
+      },
+      "ventura": {
+        "name": "Fuente del Ventura Plaza",
+        "osm_type": "way",
+        "osm_id": 469345857,
+        "ll": [
+          -72.4966038,
+          7.8879961
+        ],
+        "matches": 4,
+        "distance_m": 82.7
+      },
+      "hospital": {
+        "name": "Hospital Universitario Erasmo Meoz",
+        "osm_type": "way",
+        "osm_id": 133294411,
+        "ll": [
+          -72.490633,
+          7.9038598
+        ],
+        "matches": 2,
+        "distance_m": 70.6
+      },
+      "casd": {
+        "name": "Semáforo CASD",
+        "osm_type": "node",
+        "osm_id": 588594178,
+        "ll": [
+          -72.4869575,
+          7.9083444
+        ],
+        "matches": 3,
+        "distance_m": 10.5
+      },
+      "unicentro": {
+        "name": "Centro Comercial Unicentro Cúcuta",
+        "osm_type": "way",
+        "osm_id": 69311608,
+        "ll": [
+          -72.4936541,
+          7.9168015
+        ],
+        "matches": 5,
+        "distance_m": 141.6
+      },
+      "market": {
+        "name": "MONTEBELLO-ZULIMACENABASTOS TC-M5",
+        "osm_type": "relation",
+        "osm_id": 5641896,
+        "ll": [
+          -72.4831987,
+          7.8658375
+        ],
+        "matches": 12,
+        "distance_m": 10.4
+      }
+    },
+    "candidate": {
+      "templo": {
+        "name": "Templo Historico",
+        "osm_type": "node",
+        "osm_id": 1632756090,
+        "ll": [
+          -72.4626194,
+          7.8293274
+        ],
+        "matches": 2,
+        "distance_m": 65.4,
+        "along_m": 14583.1
+      },
+      "ventura": {
+        "name": "Fuente del Ventura Plaza",
+        "osm_type": "way",
+        "osm_id": 469345857,
+        "ll": [
+          -72.4966038,
+          7.8879961
+        ],
+        "matches": 4,
+        "distance_m": 81.8,
+        "along_m": 6570.4
+      },
+      "hospital": {
+        "name": "Hospital Universitario Erasmo Meoz",
+        "osm_type": "way",
+        "osm_id": 133294411,
+        "ll": [
+          -72.490633,
+          7.9038598
+        ],
+        "matches": 2,
+        "distance_m": 89.3,
+        "along_m": 4422.1
+      },
+      "casd": {
+        "name": "Semáforo CASD",
+        "osm_type": "node",
+        "osm_id": 588594178,
+        "ll": [
+          -72.4869575,
+          7.9083444
+        ],
+        "matches": 3,
+        "distance_m": 0.0,
+        "along_m": 3426.8
+      },
+      "unicentro": {
+        "name": "Centro Comercial Unicentro Cúcuta",
+        "osm_type": "way",
+        "osm_id": 69311608,
+        "ll": [
+          -72.4936541,
+          7.9168015
+        ],
+        "matches": 5,
+        "distance_m": 130.5,
+        "along_m": 2094.2
+      },
+      "market": {
+        "name": "MONTEBELLO-ZULIMACENABASTOS TC-M5",
+        "osm_type": "relation",
+        "osm_id": 5641896,
+        "ll": [
+          -72.4831987,
+          7.8658375
+        ],
+        "matches": 12,
+        "distance_m": 7.1,
+        "along_m": 9873.1
+      }
+    },
+    "near_landmarks": 6,
+    "near_keys": [
+      "templo",
+      "ventura",
+      "hospital",
+      "casd",
+      "unicentro",
+      "market"
+    ],
+    "order": "mixed",
+    "source": "https://es.scribd.com/document/475204434/Ruta-La-Palmita-Hospital-Cenabastos-docx",
+    "interpretation": "historical landmark proximity screening, not stop or service confirmation"
+  },
+  {
+    "id": "CD-WEB-11",
+    "pattern": "A",
+    "raster": {
+      "templo": {
+        "name": "Templo Histórico",
+        "osm_type": "node",
+        "osm_id": 598789678,
+        "ll": [
+          -72.462606,
+          7.8294929
+        ],
+        "matches": 2,
+        "distance_m": 11.8
+      },
+      "ventura": {
+        "name": "Fuente del Ventura Plaza",
+        "osm_type": "way",
+        "osm_id": 469345857,
+        "ll": [
+          -72.4966038,
+          7.8879961
+        ],
+        "matches": 4,
+        "distance_m": 106.6
+      },
+      "hospital": {
+        "name": "Hospital Universitario Erasmo Meoz",
+        "osm_type": "node",
+        "osm_id": 2926272096,
+        "ll": [
+          -72.4907005,
+          7.904239
+        ],
+        "matches": 2,
+        "distance_m": 1596.9
+      },
+      "casd": {
+        "name": "Semáforo CASD",
+        "osm_type": "node",
+        "osm_id": 588594178,
+        "ll": [
+          -72.4869575,
+          7.9083444
+        ],
+        "matches": 3,
+        "distance_m": 1874.8
+      },
+      "unicentro": {
+        "name": "centro comercial cooperativa unicentro",
+        "osm_type": "way",
+        "osm_id": 313075835,
+        "ll": [
+          -72.5055657,
+          7.8890443
+        ],
+        "matches": 5,
+        "distance_m": 247.1
+      },
+      "market": {
+        "name": "MONTEBELLO-ZULIMACENABASTOS TC-M5",
+        "osm_type": "relation",
+        "osm_id": 5641896,
+        "ll": [
+          -72.4831987,
+          7.8658375
+        ],
+        "matches": 12,
+        "distance_m": 9.5
+      }
+    },
+    "candidate": {
+      "templo": {
+        "name": "Templo Histórico",
+        "osm_type": "node",
+        "osm_id": 598789678,
+        "ll": [
+          -72.462606,
+          7.8294929
+        ],
+        "matches": 2,
+        "distance_m": 13.3,
+        "along_m": 1605.2
+      },
+      "ventura": {
+        "name": "Fuente del Ventura Plaza",
+        "osm_type": "way",
+        "osm_id": 469345857,
+        "ll": [
+          -72.4966038,
+          7.8879961
+        ],
+        "matches": 4,
+        "distance_m": 110.7,
+        "along_m": 10446.2
+      },
+      "hospital": {
+        "name": "Hospital Universitario Erasmo Meoz",
+        "osm_type": "node",
+        "osm_id": 2926272096,
+        "ll": [
+          -72.4907005,
+          7.904239
+        ],
+        "matches": 2,
+        "distance_m": 1586.9,
+        "along_m": 13750.9
+      },
+      "casd": {
+        "name": "Semáforo CASD",
+        "osm_type": "node",
+        "osm_id": 588594178,
+        "ll": [
+          -72.4869575,
+          7.9083444
+        ],
+        "matches": 3,
+        "distance_m": 1870.3,
+        "along_m": 14233.7
+      },
+      "unicentro": {
+        "name": "centro comercial cooperativa unicentro",
+        "osm_type": "way",
+        "osm_id": 313075835,
+        "ll": [
+          -72.5055657,
+          7.8890443
+        ],
+        "matches": 5,
+        "distance_m": 237.7,
+        "along_m": 11500.3
+      },
+      "market": {
+        "name": "MONTEBELLO-ZULIMACENABASTOS TC-M5",
+        "osm_type": "relation",
+        "osm_id": 5641896,
+        "ll": [
+          -72.4831987,
+          7.8658375
+        ],
+        "matches": 12,
+        "distance_m": 19.3,
+        "along_m": 7071.3
+      }
+    },
+    "near_landmarks": 3,
+    "near_keys": [
+      "templo",
+      "ventura",
+      "market"
+    ],
+    "order": "mixed",
+    "source": "https://es.scribd.com/document/475204434/Ruta-La-Palmita-Hospital-Cenabastos-docx",
+    "interpretation": "historical landmark proximity screening, not stop or service confirmation"
+  },
+  {
+    "id": "CD-WEB-11",
+    "pattern": "B",
+    "raster": {
+      "templo": {
+        "name": "Templo Histórico",
+        "osm_type": "node",
+        "osm_id": 598789678,
+        "ll": [
+          -72.462606,
+          7.8294929
+        ],
+        "matches": 2,
+        "distance_m": 11.8
+      },
+      "ventura": {
+        "name": "Fuente del Ventura Plaza",
+        "osm_type": "way",
+        "osm_id": 469345857,
+        "ll": [
+          -72.4966038,
+          7.8879961
+        ],
+        "matches": 4,
+        "distance_m": 106.6
+      },
+      "hospital": {
+        "name": "Hospital Universitario Erasmo Meoz",
+        "osm_type": "node",
+        "osm_id": 2926272096,
+        "ll": [
+          -72.4907005,
+          7.904239
+        ],
+        "matches": 2,
+        "distance_m": 1596.9
+      },
+      "casd": {
+        "name": "Semáforo CASD",
+        "osm_type": "node",
+        "osm_id": 588594178,
+        "ll": [
+          -72.4869575,
+          7.9083444
+        ],
+        "matches": 3,
+        "distance_m": 1874.8
+      },
+      "unicentro": {
+        "name": "centro comercial cooperativa unicentro",
+        "osm_type": "way",
+        "osm_id": 313075835,
+        "ll": [
+          -72.5055657,
+          7.8890443
+        ],
+        "matches": 5,
+        "distance_m": 247.1
+      },
+      "market": {
+        "name": "MONTEBELLO-ZULIMACENABASTOS TC-M5",
+        "osm_type": "relation",
+        "osm_id": 5641896,
+        "ll": [
+          -72.4831987,
+          7.8658375
+        ],
+        "matches": 12,
+        "distance_m": 9.5
+      }
+    },
+    "candidate": {
+      "templo": {
+        "name": "Templo Historico",
+        "osm_type": "node",
+        "osm_id": 1632756090,
+        "ll": [
+          -72.4626194,
+          7.8293274
+        ],
+        "matches": 2,
+        "distance_m": 65.3,
+        "along_m": 12990.9
+      },
+      "ventura": {
+        "name": "Fuente del Ventura Plaza",
+        "osm_type": "way",
+        "osm_id": 469345857,
+        "ll": [
+          -72.4966038,
+          7.8879961
+        ],
+        "matches": 4,
+        "distance_m": 81.9,
+        "along_m": 4995.6
+      },
+      "hospital": {
+        "name": "Hospital Universitario Erasmo Meoz",
+        "osm_type": "node",
+        "osm_id": 2926272096,
+        "ll": [
+          -72.4907005,
+          7.904239
+        ],
+        "matches": 2,
+        "distance_m": 1610.2,
+        "along_m": 1529.0
+      },
+      "casd": {
+        "name": "Semáforo CASD",
+        "osm_type": "node",
+        "osm_id": 588594178,
+        "ll": [
+          -72.4869575,
+          7.9083444
+        ],
+        "matches": 3,
+        "distance_m": 1885.8,
+        "along_m": 1160.2
+      },
+      "unicentro": {
+        "name": "centro comercial cooperativa unicentro",
+        "osm_type": "way",
+        "osm_id": 313075835,
+        "ll": [
+          -72.5055657,
+          7.8890443
+        ],
+        "matches": 5,
+        "distance_m": 302.6,
+        "along_m": 3787.6
+      },
+      "market": {
+        "name": "MONTEBELLO-ZULIMACENABASTOS TC-M5",
+        "osm_type": "relation",
+        "osm_id": 5641896,
+        "ll": [
+          -72.4831987,
+          7.8658375
+        ],
+        "matches": 12,
+        "distance_m": 7.1,
+        "along_m": 8280.8
+      }
+    },
+    "near_landmarks": 3,
+    "near_keys": [
+      "templo",
+      "ventura",
+      "market"
+    ],
+    "order": "mixed",
+    "source": "https://es.scribd.com/document/475204434/Ruta-La-Palmita-Hospital-Cenabastos-docx",
+    "interpretation": "historical landmark proximity screening, not stop or service confirmation"
+  }
+]
