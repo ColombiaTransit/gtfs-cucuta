@@ -1,0 +1,9 @@
+historical_route_number,origin,destination,reported_roundtrip_km,recorrido_min,viaje_min,headway_min,resolution,date,source_status
+1,Montebello,Cenabastos,35,85,113,10,128,2006-06-22,historical_reproduction_unverified_current
+2,Montebello,Terminal,25,60,80,10,128,2006-06-22,historical_reproduction_unverified_current
+3,La Sabana,Cenabastos,27,75,100,10,128,2006-06-22,historical_reproduction_unverified_current
+4,La Sabana,Terminal,18,60,80,8,128,2006-06-22,historical_reproduction_unverified_current
+5,Tierra Linda,Cenabastos,31,60,80,8,128,2006-06-22,historical_reproduction_unverified_current
+6,Tierra Linda,Terminal,22,60,80,8,128,2006-06-22,historical_reproduction_unverified_current
+7,Daniel Jordán,Terminal,21,60,80,8,128,2006-06-22,historical_reproduction_unverified_current
+8,Daniel Jordán,Cenabastos,29,75,100,14,128,2006-06-22,historical_reproduction_unverified_current
