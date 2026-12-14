@@ -1,0 +1,86 @@
+relation_id,operator,operator_basis,raw_operator,raw_ref,normalized_ref,name,from,to,direct_members,expanded_way_members,node_members,explicit_stop_nodes,nested_relations,missing_nested_relations,missing_way_geometry,unique_corridor_km,components,longest_component_km,branch_vertices,status,pmss_exact_code,pmss_link_status
+2336402,Guasimales,operator_tag,GUASIMALES,,,MONTEBELLO - CALLE 30,,,43,43,0,0,0,0,0,8.475,11,2.289,3,disconnected_corridor,,not_established
+2362055,Unknown,unassigned,,Rosario La Parada,ROSARIOLAPARADA,Ruta2,,,10,10,0,0,0,0,0,2.707,3,2.101,0,disconnected_corridor,,not_established
+4163284,Multiple operators,shared_corridor_tag,"Trans Guasimales, Trasan, Trans Tonchala, Trans Petrolea, Trans Oriental",,,"CASD - Cenabastos, IDEMA, AEROPURTO, ZULIMA, LA PARADA, GAITAN, BELEN",,,21,21,0,0,0,0,0,6.592,5,2.432,0,disconnected_corridor,,not_established
+4163286,Trasan,operator_tag,Trasan,,,Patios - Montebello,,,45,45,0,0,0,0,0,11.466,7,3.85,1,disconnected_corridor,,not_established
+4170535,Multiple operators,shared_corridor_tag,"Trans Oriental S.A. , Trasan S.A. , Trans Petrolea S.A. , Trans Guasimales S.A. , Trans Tonchala S.A.",,,IDEMA - Motilones,,,2,2,0,0,0,0,0,0.223,1,0.223,0,connected_corridor_unverified,,not_established
+4170877,Multiple operators,shared_corridor_tag,"Trans Guasimales, Trans Tonchala, Trans Oriental",,,"DISTRITO MIL, PORTICO, ZULIA, LOS PATIOS",,,6,6,0,0,0,0,0,2.952,1,2.952,0,connected_corridor_unverified,,not_established
+4270316,Unknown,unassigned,,,,,,,2,2,0,0,0,0,0,0.312,1,0.312,0,connected_corridor_unverified,,not_established
+4270317,Trasan,operator_tag,TRASAN,,,MONTEBELLO - CENABASTOS,,,1,1,0,0,0,0,0,1.351,1,1.351,0,single_way_fragment,,not_established
+4270318,Trans Oriental,operator_tag,ORIENTAL,,,MONTEBELLO- NIZA,,,1,1,0,0,0,0,0,1.351,1,1.351,0,single_way_fragment,,not_established
+4270319,Tonchala,operator_tag,TONCHALA,,,MONTEBELLO- UNICENTRO,,,1,1,0,0,0,0,0,1.351,1,1.351,0,single_way_fragment,,not_established
+4270320,Trans Oriental,operator_tag,ORIENTAL,,,NIZA- BETANIA,,,1,1,0,0,0,0,0,1.351,1,1.351,0,single_way_fragment,,not_established
+4270321,Guasimales,operator_tag,GUASIMALES,,,MONTEBELLO- CALLE 25 (MOTILONES),,,1,1,0,0,0,0,0,1.351,1,1.351,0,single_way_fragment,,not_established
+4270322,Trasan,operator_tag,TRASAN,,,TIERRA LINDA- PRADOS DEL ESTE,,,1,1,0,0,0,0,0,1.351,1,1.351,0,single_way_fragment,,not_established
+4270323,Trasan,operator_tag,TRASAN,,,CENABASTOS - SIGLO XXI,,,1,1,0,0,0,0,0,1.351,1,1.351,0,single_way_fragment,,not_established
+4270324,Tonchala,ref_operator_candidate,,TONCHALA,TONCHALA,MONTEBELLO- MOLINOS,,,1,1,0,0,0,0,0,1.351,1,1.351,0,single_way_fragment,,not_established
+4270325,Trans Oriental,operator_tag,ORIENTAL,,,CENABASTOS- BETANIA,,,1,1,0,0,0,0,0,1.351,1,1.351,0,single_way_fragment,,not_established
+4270326,Coomicro,operator_tag,COOMICRO,,,BETANIA- BELEN,,,1,1,0,0,0,0,0,1.351,1,1.351,0,single_way_fragment,,not_established
+4270327,Trasan,operator_tag,TRASAN,,,MOTILONES - TIERRA LINDA,,,1,1,0,0,0,0,0,1.351,1,1.351,0,single_way_fragment,,not_established
+4270328,Trans Oriental,operator_tag,ORIENTAL,,,MOTILONES - 12 DE OCTUBRE,,,1,1,0,0,0,0,0,1.351,1,1.351,0,single_way_fragment,,not_established
+4270329,Trasan,operator_tag,TRASAN,,,MONTEBELLO- MOTILONES,,,1,1,0,0,0,0,0,1.351,1,1.351,0,single_way_fragment,,not_established
+4270330,Coomicro,operator_tag,COOMICRO,,,BETANIA- LA PASTORA,,,1,1,0,0,0,0,0,1.351,1,1.351,0,single_way_fragment,,not_established
+4270331,Tonchala,operator_tag,TONCHALA,,,MONTEBELLO- BELLA VISTA,,,1,1,0,0,0,0,0,1.351,1,1.351,0,single_way_fragment,,not_established
+4270332,Guasimales,operator_tag,GUASIMALES,,,TRIGAL- SAN LUIS,,,1,1,0,0,0,0,0,1.351,1,1.351,0,single_way_fragment,,not_established
+4270333,Guasimales,operator_tag,GUASIMALES,,,MONTE BELLO - TRIGAL,,,1,1,0,0,0,0,0,1.351,1,1.351,0,single_way_fragment,,not_established
+4270334,Trans Oriental,operator_tag,ORIENTAL,,,MONTE BELLO- ZULIMA,,,1,1,0,0,0,0,0,1.351,1,1.351,0,single_way_fragment,,not_established
+4270335,Tonchala,operator_tag,TONCHALA,,,AGUA LINDA- TRIGAL,,,1,1,0,0,0,0,0,1.351,1,1.351,0,single_way_fragment,,not_established
+4270336,Tonchala,operator_tag,TONCHALA,,,AGUA LINDA- MOLINOS,,,1,1,0,0,0,0,0,1.351,1,1.351,0,single_way_fragment,,not_established
+4270337,Trasan,operator_tag,TRASAN,,,CENABASTOS - TERMINAL,,,1,1,0,0,0,0,0,1.351,1,1.351,0,single_way_fragment,,not_established
+4270338,Trasan,operator_tag,TRASAN,,,TIERRA LINDA - PRADOS NORTE,,,1,1,0,0,0,0,0,1.351,1,1.351,0,single_way_fragment,,not_established
+4270339,Trasan,operator_tag,TRASAN,,,CENABASTOS - TIERRA LINDA,,,1,1,0,0,0,0,0,1.351,1,1.351,0,single_way_fragment,,not_established
+4270340,Guasimales,operator_tag,GUASIMALES,,,MOTILONES- GAITAN,,,1,1,0,0,0,0,0,1.351,1,1.351,0,single_way_fragment,,not_established
+4270341,Trans Oriental,operator_tag,ORIENTAL,,,TRIGAL- 11 DE NOVIEMBRE,,,1,1,0,0,0,0,0,1.351,1,1.351,0,single_way_fragment,,not_established
+4270342,Coomicro,operator_tag,COOMICRO,,,BETANIA- NUEVO HORIZONTE,,,1,1,0,0,0,0,0,1.351,1,1.351,0,single_way_fragment,,not_established
+4270343,Tonchala,operator_tag,TONCHALA,,,CENABASTOS- EL RODEO,,,1,1,0,0,0,0,0,1.351,1,1.351,0,single_way_fragment,,not_established
+4270344,Guasimales,operator_tag,GUASIMALES,,,TRIGAL - RUDENSINDO SOTO,,,1,1,0,0,0,0,0,1.351,1,1.351,0,single_way_fragment,,not_established
+5626241,Unknown,unassigned,,,,,,,8,8,0,0,0,0,0,1.69,2,1.106,1,disconnected_corridor,,not_established
+5626243,Tonchala,operator_tag,TONCHALÁ,TC-M1,TCM1,MONTEBELLO-MOLINOS,,,22,22,0,0,0,0,0,6.712,5,2.59,1,disconnected_corridor,,not_established
+5626244,Trasan,operator_tag,trasan,us12,US12,Camilo Daza,,,14,14,0,0,0,0,0,1.585,1,1.585,0,connected_corridor_unverified,,not_established
+5626245,Unknown,unassigned,,,,,,,25,25,0,0,0,0,0,3.033,4,1.692,0,disconnected_corridor,,not_established
+5626246,Coomicro,operator_tag,Coomicro,CM-U1,CMU1,Camilo Daza,,,33,33,0,0,0,0,0,8.201,10,2.476,1,disconnected_corridor,,not_established
+5626261,Tonchala,operator_tag,TONCHALÁ,TC-M4,TCM4,MONTEBELLO-ESCOBAL,,,62,62,0,0,0,0,0,12.262,8,2.877,3,disconnected_corridor,,not_established
+5626277,Tonchala,operator_tag,TONCHALÁ,TC-M4,TCM4,MONTEBELLO-ESCOBAL,,,117,117,0,0,0,0,0,23.32,13,5.836,9,disconnected_corridor,,not_established
+5626326,Unknown,unassigned,,,,,,,1,1,0,0,0,0,0,0.364,1,0.364,0,single_way_fragment,,not_established
+5627728,Tonchala,operator_tag,TONCHALA,TC-U9,TCU9,MOLINOS-SEVILLA-CENTRO,,,70,70,0,0,0,0,0,15.608,7,6.104,5,disconnected_corridor,,not_established
+5639035,Tonchala,operator_tag,TONCHALA,TSU-10,TSU10,Molinos - Bellavista,,,76,76,0,0,0,0,0,16.934,7,8.894,7,disconnected_corridor,,not_established
+5639090,Tonchala,operator_tag,tonchala,tcm-1,TCM1,Molinos - Montebello,,,42,42,0,0,0,0,0,10.898,7,3.282,0,disconnected_corridor,,not_established
+5639599,Guasimales,operator_tag,trasnguasimales,,,Montebello El Nogal Siglo Xxi,,,1,1,0,0,0,0,0,0.199,1,0.199,0,single_way_fragment,,not_established
+5639600,Guasimales,operator_tag,trans guasimales,,,Montebello El Nogal,,,1,1,0,0,0,0,0,0.199,1,0.199,0,single_way_fragment,,not_established
+5640992,Tonchala,operator_tag,tonchala,tcu-11,TCU11,molinos-zulima-centro,,,13,13,0,0,0,0,0,2.149,4,0.831,2,disconnected_corridor,,not_established
+5641106,Tonchala,operator_tag,TONCHALÁ,TC-M8,TCM8,BELLAVISTA-CERROPICO-EL ZULIA,,,95,95,0,0,0,0,0,16.051,8,7.663,10,disconnected_corridor,,not_established
+5641453,Unknown,unassigned,,,,,,,7,7,0,0,0,0,0,1.456,2,0.872,0,disconnected_corridor,,not_established
+5641469,Tonchala,ref_prefix_candidate,BELLAVISTA-CERROPICO-EL ZULIA,TC-M8,TCM8,BELLAVISTA-CERROPICO-EL ZULIA,,,41,41,0,0,0,0,0,7.617,2,7.018,1,disconnected_corridor,,not_established
+5641478,Unknown,unassigned,,,,,,,3,3,0,0,0,0,0,1.86,1,1.86,0,connected_corridor_unverified,,not_established
+5641530,Tonchala,operator_tag,Transtonchalá,TC-M5,TCM5,MONTEBELLO-ZULIMACENABASTOS,,,19,19,0,0,0,0,0,4.427,5,2.079,1,disconnected_corridor,,not_established
+5641854,Coomicro,operator_tag,Coomicro,Camilo Daza - Bella vista,CAMILODAZABELLAVISTA,CM-U1,,,6,6,0,0,0,0,0,0.384,1,0.384,0,connected_corridor_unverified,,not_established
+5641855,Coomicro,operator_tag,Coomicro,CM-U1,CMU1,Camilo daza- bella vista,,,18,18,0,0,0,0,0,5.026,3,3.828,4,disconnected_corridor,,not_established
+5641896,Tonchala,operator_tag,Transtonchalá,TC-M5,TCM5,MONTEBELLO-ZULIMACENABASTOS TC-M5,,,7,7,0,0,0,0,0,0.955,1,0.955,0,connected_corridor_unverified,,not_established
+5641897,Unknown,unassigned,,,,,,,15,15,0,0,0,0,0,6.028,1,6.028,0,connected_corridor_unverified,,not_established
+5641944,Coomicro,operator_tag,Coomicro,CM-U1,CMU1,Camilo-Daza,,,1,0,1,0,0,0,0,0.0,0,0.0,0,point_only_or_no_geometry,,not_established
+5641946,Coomicro,operator_tag,Coomicro,CM-U1,CMU1,Camilo Daza-Bella vista,,,14,14,0,0,0,0,0,4.542,3,2.501,1,disconnected_corridor,,not_established
+5641955,Guasimales,ref_prefix_candidate,,GS-M6,GSM6,monte bello/nogal,,,1,1,0,0,0,0,0,0.593,1,0.593,0,single_way_fragment,,not_established
+5641958,Unknown,unassigned,,,,,,,1,1,0,0,0,0,0,0.593,1,0.593,0,single_way_fragment,,not_established
+5641959,Guasimales,operator_tag,TRANSGUASIMALES,GS-M6,GSM6,MONTE BELLO-NOGAL,,,83,83,0,0,0,0,0,14.66,12,6.157,6,disconnected_corridor,,not_established
+5641963,Coomicro,operator_tag,Coomicro,CM-U1,CMU1,Camilo Daza- Bella vista,,,7,7,0,0,0,0,0,1.456,2,0.872,0,disconnected_corridor,,not_established
+5641986,Guasimales,operator_tag,TRANSGUASIMALES,GS-M3,GSM3,MONTE BELLO/ NOGAL / NIDIA,,,87,87,0,0,0,0,0,16.111,7,5.067,7,disconnected_corridor,,not_established
+5642072,Unknown,unassigned,,,,,,,21,21,0,0,0,0,0,6.599,5,2.476,1,disconnected_corridor,,not_established
+5642073,Guasimales,operator_tag,TRANSGUASIMALES,GS-M11V2,GSM11V2,MOTE BELLO/ SEVILLA/SENABASTOS/GUAIMARAL,,,29,29,0,0,0,0,0,7.306,5,3.184,3,disconnected_corridor,,not_established
+5642090,Guasimales,operator_tag,TRANSGUASIMALES,GS-M5,GSM5,TIERRA LINDA / GARCIA HERREROS,,,78,78,0,0,0,0,0,18.565,10,4.044,5,disconnected_corridor,,not_established
+5642150,Guasimales,operator_tag,TRANSGUASIMALES,GS-M4,GSM4,MONTE BELLO / NOGAL / MOTILONES / CALLE 30,,,65,65,0,0,0,0,0,11.169,7,3.898,2,disconnected_corridor,,not_established
+5642425,Unknown,unassigned,,,,,,,16,16,0,0,0,0,0,5.205,4,2.476,1,disconnected_corridor,,not_established
+5642426,Unknown,unassigned,,,,,,,15,15,0,0,0,0,0,5.33,1,5.33,0,connected_corridor_unverified,,not_established
+5642427,Trasan,operator_tag,trasan,TS-M1,TSM1,ruta tierralinda - terminal,,,2,16,0,0,1,0,0,5.836,2,5.33,0,disconnected_corridor,,not_established
+5642460,Trasan,operator_tag,trasan,TS-M1V1,TSM1V1,ruta betania - terminal,,,1,1,0,0,0,0,0,0.506,1,0.506,0,single_way_fragment,,not_established
+5642464,Trasan,operator_tag,trasan,TS-M6,TSM6,ruta betania- cenabastos,,,1,1,0,0,0,0,0,0.506,1,0.506,0,single_way_fragment,,not_established
+5642484,Trasan,operator_tag,trasan,TS-M4,TSM4,ruta montebello - cenabastos,,,1,1,0,0,0,0,0,0.506,1,0.506,0,single_way_fragment,,not_established
+5642488,Trasan,operator_tag,trasan,TS-M7,TSM7,ruta betania - trigal del norte,,,1,1,0,0,0,0,0,0.506,1,0.506,0,single_way_fragment,,not_established
+5642527,Unknown,unassigned,,,,ruta patios - cúcuta,,,13,13,0,0,0,0,0,1.312,1,1.312,0,connected_corridor_unverified,,not_established
+5642632,Coomicro,operator_tag,Coomicro,CM-U1,CMU1,Camilo Daza- Bellavista,,,2,2,0,0,0,0,0,0.06,1,0.06,0,connected_corridor_unverified,,not_established
+5642633,Coomicro,operator_tag,Coomicro,CM-U1V2,CMU1V2,Camilo Daza- Colsag- Bellavista,,,15,15,0,0,0,0,0,2.992,1,2.992,1,connected_branching_corridor,,not_established
+5642634,Coomicro,operator_tag,Coomicro,CM-u1V2,CMU1V2,Camilo Daza- Colsag- Bellavista,,,11,11,0,0,0,0,0,2.075,4,0.927,1,disconnected_corridor,,not_established
+5643061,Guasimales,ref_prefix_candidate,,GS-M9,GSM9,Sabana Terminal,,,1,1,0,0,0,0,0,0.398,1,0.398,0,single_way_fragment,,not_established
+5643062,Guasimales,operator_tag,TRANSGUASIMAES,GS-M9,GSM9,SABANA- TERMINAL,,,1,1,0,0,0,0,0,0.398,1,0.398,0,single_way_fragment,,not_established
+5643471,Unknown,unassigned,,,,ruta tierralinda - terminal,,,1,1,0,0,0,0,0,0.262,1,0.262,0,single_way_fragment,,not_established
+13253160,Concorde,operator_tag,Concorde,,,Bogotá-Cúcuta,Bogotá,Cúcuta,612,612,0,0,0,0,0,560.594,5,430.94,2,exclude_intercity,,not_established
+13260428,Concorde,operator_tag,Concorde,,,Cúcuta-Bogotá,Cúcuta,Bogotá,754,754,0,0,0,0,0,583.288,9,423.836,2,exclude_intercity,,not_established
