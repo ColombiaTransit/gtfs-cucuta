@@ -5,7 +5,7 @@ historical_route_number,origin,destination_or_via,recorrido_min,viaje_min,headwa
 4,La Parada,Cucuta Cenabastos,78,108,10,122,2006-06-14,historical_reproduction
 5,La Parada,Cucuta Sevilla,120,165,20,122,2006-06-14,historical_reproduction
 6,La Parada,Avenida Libertadores Sevilla,130,179,20,122,2006-06-14,historical_reproduction
-7,La Palmita,Cucuta via Autopista,78,108,20,122,2006-06-14,historical_reproduction
+7,La Palmita,Cucuta via Autopista,78,,20,122,2006-06-14,historical_reproduction_viaje_ocr_uncertain
 8,La Palmita,Cenabastos,74,102,10,122,2006-06-14,historical_reproduction
 9,La Palmita,Terminal,67,92,10,122,2006-06-14,historical_reproduction
 10,La Palmita,Turbay,55,75,10,122,2006-06-14,historical_reproduction
