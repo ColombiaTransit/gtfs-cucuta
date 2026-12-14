@@ -1,0 +1,13 @@
+historical_route_number,origin,destination_or_via,recorrido_min,viaje_min,headway_min,resolution,date,source_status
+1,La Parada,Cucuta via Autopista,84,121,4,122,2006-06-14,historical_reproduction
+2,La Parada,Los Patios Corozal,103,155,7,122,2006-06-14,historical_reproduction
+3,La Parada,Cucuta via Bocono,106,146,15,122,2006-06-14,historical_reproduction
+4,La Parada,Cucuta Cenabastos,78,108,10,122,2006-06-14,historical_reproduction
+5,La Parada,Cucuta Sevilla,120,165,20,122,2006-06-14,historical_reproduction
+6,La Parada,Avenida Libertadores Sevilla,130,179,20,122,2006-06-14,historical_reproduction
+7,La Palmita,Cucuta via Autopista,78,108,20,122,2006-06-14,historical_reproduction
+8,La Palmita,Cenabastos,74,102,10,122,2006-06-14,historical_reproduction
+9,La Palmita,Terminal,67,92,10,122,2006-06-14,historical_reproduction
+10,La Palmita,Turbay,55,75,10,122,2006-06-14,historical_reproduction
+11,Campo Verde,Cenabastos,55,102,10,122,2006-06-14,historical_reproduction
+12,Campo Verde,Terminal,74,102,10,122,2006-06-14,historical_reproduction
