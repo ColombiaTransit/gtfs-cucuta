@@ -1,0 +1,11 @@
+historical_entry,printed_route_number,origin,destination_or_via,reported_km,recorrido_min,viaje_min,headway_min,resolution,date,source_status
+1,1,Tierra Linda,Terminal Centro,24,70,96,12,121,2006-06-14,historical
+2,2,Tierra Linda,Cerro Pico El Progreso,37.1,90,124,4,121,2006-06-14,historical
+3,3,Montebello II,Villa Silvania,43.8,90,124,12,121,2006-06-14,historical
+4,4,Montebello II,Cenabastos via Zona Hospitalaria,37,90,113,4,121,2006-06-14,historical
+5,5,Montebello II,Las Americas Idema,52.8,110,152,12,121,2006-06-14,historical
+6,6,Betania,Prados Norte via SENA UDES,36.6,90,127,12,121,2006-06-14,historical
+7,7,Betania,Trigal del Norte,34,120,163,24,121,2006-06-14,historical
+8,8,La Parada,Cerro Pico via Terminal,41,130,176,10,121,2006-06-14,historical
+9,9,La Parada,Cerro Pico via Las Americas,43,130,176,14,121,2006-06-14,historical
+10,,La Parada,Camilo Daza,47,140,196,20,121,2006-06-14,heading_missing_in_transcription
