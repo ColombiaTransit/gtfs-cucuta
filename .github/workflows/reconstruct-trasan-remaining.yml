@@ -27,6 +27,7 @@ jobs:
           path: corta-research/
       - name: Route the remaining historical Trasan corridors
         env:
+          API_OVERPASS: ${{ vars.API_OVERPASS }}
           GRAPHHOPPER_URL: ${{ vars.GRAPHHOPPER_URL }}
           CF_ACCESS_CLIENT_ID: ${{ secrets.CF_ACCESS_CLIENT_ID }}
           CF_ACCESS_CLIENT_SECRET: ${{ secrets.CF_ACCESS_CLIENT_SECRET }}
