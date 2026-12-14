@@ -3,6 +3,7 @@ on:
   pull_request:
     paths:
       - 'scripts/audit_operator_vectors.py'
+      - 'scripts/repair_operator_vectors.py'
       - '.github/workflows/audit-operator-vectors.yml'
       - 'data/operator_vectors/**'
   workflow_dispatch:
@@ -21,19 +22,25 @@ jobs:
       - run: pip install requests numpy scipy shapely opencv-python-headless scikit-image networkx
       - uses: actions/download-artifact@v4
         with:
-          name: operator-research
-          run-id: 49152222108
+          name: operator-vector-review
+          run-id: 49243228437
           github-token: ${{ github.token }}
-          path: ./
-      - name: Route source vectors with organization bus profile
+          path: vector-first/
+      - uses: actions/download-artifact@v4
+        with:
+          name: corta-exact-topology-review
+          run-id: 49164965220
+          github-token: ${{ github.token }}
+          path: corta-research/
+      - name: Repair source vectors with organization bus profile
         env:
           GRAPHHOPPER_URL: ${{ vars.GRAPHHOPPER_URL }}
           CF_ACCESS_CLIENT_ID: ${{ secrets.CF_ACCESS_CLIENT_ID }}
           CF_ACCESS_CLIENT_SECRET: ${{ secrets.CF_ACCESS_CLIENT_SECRET }}
-        run: python scripts/audit_operator_vectors.py
+        run: python scripts/repair_operator_vectors.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: operator-vector-review
-          path: operator-vector-review/
+          name: operator-vector-final
+          path: operator-vector-final/
           retention-days: 90
