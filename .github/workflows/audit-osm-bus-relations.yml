@@ -1,0 +1,44 @@
+name: Audit OSM bus relations
+on:
+  pull_request:
+    paths:
+      - 'scripts/audit_osm_bus_relations.py'
+      - '.github/workflows/audit-osm-bus-relations.yml'
+      - 'data/osm_relations/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install networkx
+      - uses: actions/download-artifact@v4
+        with:
+          name: corta-exact-topology-review
+          run-id: 49164965220
+          github-token: ${{ github.token }}
+          path: corta-research/
+      - run: python scripts/audit_osm_bus_relations.py
+      - name: Verify permanent audit against generated evidence
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib
+          generated = Path("osm-relation-review")
+          committed = Path("data/osm_relations")
+          for p in sorted(generated.iterdir()):
+              assert (committed/p.name).read_bytes() == p.read_bytes(), p.name
+              print("VERIFIED", p.name, hashlib.sha256(p.read_bytes()).hexdigest())
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: osm-bus-relation-review
+          path: osm-relation-review/
+          retention-days: 90
