@@ -1,0 +1,40 @@
+name: Link OSM route groups
+on:
+  pull_request:
+    paths:
+      - 'scripts/link_osm_route_groups.py'
+      - '.github/workflows/link-osm-route-groups.yml'
+      - 'data/osm_relations/groups/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  groups:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests numpy scipy shapely opencv-python-headless scikit-image networkx
+      - uses: actions/download-artifact@v4
+        with:
+          name: corta-exact-topology-review
+          run-id: 49164965220
+          github-token: ${{ github.token }}
+          path: corta-research/
+      - name: Recover topology and link local corridors
+        env:
+          API_OVERPASS: ${{ vars.API_OVERPASS }}
+          GRAPHHOPPER_URL: ${{ vars.GRAPHHOPPER_URL }}
+          CF_ACCESS_CLIENT_ID: ${{ secrets.CF_ACCESS_CLIENT_ID }}
+          CF_ACCESS_CLIENT_SECRET: ${{ secrets.CF_ACCESS_CLIENT_SECRET }}
+        run: python scripts/link_osm_route_groups.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: osm-group-review
+          path: osm-group-review/
+          retention-days: 90
