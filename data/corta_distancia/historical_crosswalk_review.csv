@@ -1,0 +1,14 @@
+historical_entry,current_map_id,status,reason
+1,CD-WEB-11,partial_corridor,current map extends north beyond the 2006 downtown loop
+2,CD-WEB-07,plausible_corridor,Acacios appears in both; historic Los Patios street sequence needs review
+3,CD-WEB-08,plausible_corridor,Historical route continues via San Luis to central terminal; do not infer identical endpoints
+4,CD-WEB-09,plausible_corridor,Same named endpoints; verify intermediate streets
+5,,unassigned,Historical La Parada Sevilla Terminal not an exact current name
+6,,unassigned,Historical La Parada Libertadores Sevilla not an exact current name
+7,,unassigned,Historical Palmita Autopista Terminal overlaps other variants
+8,CD-WEB-04,ambiguous,2017 hospital service and 2006 Sevilla Terminal extension differ; test also CD-WEB-01
+8,CD-WEB-01,ambiguous,Sevilla Cenabastos title corresponds to historical extension but identity unconfirmed
+9,CD-WEB-06,plausible_corridor,Historical outbound starts with La Parada despite Palmita title
+10,CD-WEB-03,plausible_corridor,Same title; historical terminal loop may differ from modern extent
+11,,unassigned,Historical Campo Verde Cenabastos not current La Parada Campo Verde
+12,,unassigned,Historical Campo Verde Terminal not current La Parada Campo Verde; historic Vista Hermosa overlap insufficient
