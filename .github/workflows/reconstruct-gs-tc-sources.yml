@@ -1,0 +1,40 @@
+name: Reconstruct Guasimales and Tonchala source corridors
+on:
+  pull_request:
+    paths:
+      - 'scripts/reconstruct_gs_tc_sources.py'
+      - '.github/workflows/reconstruct-gs-tc-sources.yml'
+      - 'data/gs_tc/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  routes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests numpy scipy shapely opencv-python-headless scikit-image networkx
+      - uses: actions/download-artifact@v4
+        with:
+          name: corta-exact-topology-review
+          run-id: 49164965220
+          github-token: ${{ github.token }}
+          path: corta-research/
+      - name: Screen historic and observed corridors
+        env:
+          API_OVERPASS: ${{ vars.API_OVERPASS }}
+          GRAPHHOPPER_URL: ${{ vars.GRAPHHOPPER_URL }}
+          CF_ACCESS_CLIENT_ID: ${{ secrets.CF_ACCESS_CLIENT_ID }}
+          CF_ACCESS_CLIENT_SECRET: ${{ secrets.CF_ACCESS_CLIENT_SECRET }}
+        run: python scripts/reconstruct_gs_tc_sources.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gs-tc-source-review
+          path: gs-tc-review/
+          retention-days: 90
