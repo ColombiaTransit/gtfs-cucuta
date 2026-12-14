@@ -1,0 +1,7 @@
+# OSM route code crosswalk
+
+Source: [historical route catalogue, tables 2-10–2-25](https://es.scribd.com/document/443721207/totales-rutas-por-empresa-pdf), public third-party reproduction of an older consultant inventory. Table 2-10 compares approved route counts from AMC / Secretaría de Tránsito in 2009 with consultant primary information. The actual date of the individual consultant route tables is not established by this excerpt.
+
+Compared 20 OSM ref groups with the source tables 2-12 (Trasan metropolitan), 2-14 (Guasimales metropolitan), 2-15 and 2-16 (Tonchalá urban/metropolitan), and 2-19 (Coomicro urban). Nineteen normalized codes match, including GS-M6 where the old catalogue explicitly extends the short OSM name to Siglo XXI. The Tonchalá relation 5639035 is tagged TSU-10, but operator and route name correspond to TC-U10 in table 2-15. Keep the original value and record a probable typo, not a confirmed renumbering. The Trasan US12 fragment is not mapped: the historical TS-U12 name is different.
+
+This is strong historical identity evidence, not proof of present operation, exact street path, direction or headway. No crosswalk to the 2022 PMSS codes is established. Do not copy 2022 frequencies by stripping U/M or assuming that equal numerals imply the same route. Source is a third-party reproduction, not the original signed authorizations. The crosswalk contains factual identifiers and match status only.
