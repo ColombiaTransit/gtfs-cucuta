@@ -178,7 +178,7 @@ def main():
             metrics["anchors"]=keys
             row[label]=metrics
             if ll:
-                features.append({"type":"Feature","properties":{"route":n,"direction":label,**row|{},**metrics,
+                features.append({"type":"Feature","properties":{"route":n,"direction":label,"origin":r["origin"],"destination":r["destination"],**metrics,
                    "status":"anchor_checked_historical_candidate" if metrics["passed_anchor_checks"] else "review_required",
                    "service_verified":False,"source_url":HISTORICAL_URL},"geometry":{"type":"LineString","coordinates":ll}})
         if all("distance_m" in row[d] for d in ("outbound","return")):
