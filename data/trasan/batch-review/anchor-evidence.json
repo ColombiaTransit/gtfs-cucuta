@@ -1,0 +1,1602 @@
+{
+  "monte": {
+    "label": "Montebello access (fuel station not confirmed)",
+    "input": [
+      -72.5172576,
+      7.8086158
+    ],
+    "coordinates": [
+      -72.51725755168124,
+      7.8086157927203095
+    ],
+    "osm_way": 39819263,
+    "osm_name": "Vía Pamplona - Cúcuta",
+    "projection_m": 0.0,
+    "status": "street_anchor_hypothesis"
+  },
+  "monte_s": {
+    "label": "Montebello opposite carriageway",
+    "input": [
+      -72.517346,
+      7.808629
+    ],
+    "coordinates": [
+      -72.5173460967877,
+      7.808629013784643
+    ],
+    "osm_way": 377730155,
+    "osm_name": "Vía Pamplona - Cúcuta",
+    "projection_m": 0.0,
+    "status": "street_anchor_hypothesis"
+  },
+  "tierra": {
+    "label": "Tierra Linda neighbourhood access",
+    "input": [
+      -72.513771,
+      7.81608
+    ],
+    "coordinates": [
+      -72.51377127199346,
+      7.816080089333791
+    ],
+    "osm_way": 506241913,
+    "osm_name": "Avenida 7B",
+    "projection_m": 0.0,
+    "status": "street_anchor_hypothesis"
+  },
+  "daniel": {
+    "label": "Daniel Jordan / Calle 9",
+    "input": [
+      -72.510884,
+      7.820392
+    ],
+    "coordinates": [
+      -72.51088388954618,
+      7.820392348413032
+    ],
+    "osm_way": 70931007,
+    "osm_name": "Calle 9",
+    "projection_m": 0.0,
+    "status": "street_anchor_hypothesis"
+  },
+  "daniel2": {
+    "label": "Calle 9 / Avenida 2, Daniel Jordan",
+    "input": [
+      -72.5096811,
+      7.8200308
+    ],
+    "coordinates": [
+      -72.5096811,
+      7.8200308
+    ],
+    "osm_way": 810875104,
+    "osm_name": "Avenida 2",
+    "projection_m": 0.0,
+    "status": "street_anchor_hypothesis"
+  },
+  "sabana": {
+    "label": "Avenida 1 / Calle 28, Los Patios",
+    "input": [
+      -72.5012167,
+      7.8349084
+    ],
+    "coordinates": [
+      -72.5012167,
+      7.8349084
+    ],
+    "osm_way": 31540015,
+    "osm_name": "Calle 28",
+    "projection_m": 0.0,
+    "status": "street_anchor_hypothesis"
+  },
+  "sabana5": {
+    "label": "Calle 28 / Avenida 5",
+    "input": [
+      -72.5051562,
+      7.8360559
+    ],
+    "coordinates": [
+      -72.5051562,
+      7.8360559
+    ],
+    "osm_way": 1008418802,
+    "osm_name": "Avenida 5",
+    "projection_m": 0.0,
+    "status": "street_anchor_hypothesis"
+  },
+  "sabana38": {
+    "label": "Avenida 5 / Calle 38",
+    "input": [
+      -72.5022858,
+      7.8458186
+    ],
+    "coordinates": [
+      -72.5022858,
+      7.8458186
+    ],
+    "osm_way": 39583395,
+    "osm_name": "Calle 38",
+    "projection_m": 0.0,
+    "status": "street_anchor_hypothesis"
+  },
+  "sabana10": {
+    "label": "Calle 38 / Avenida 10",
+    "input": [
+      -72.5057095,
+      7.8466833
+    ],
+    "coordinates": [
+      -72.5057095,
+      7.8466833
+    ],
+    "osm_way": 70995047,
+    "osm_name": "Avenida 10",
+    "projection_m": 0.0,
+    "status": "street_anchor_hypothesis"
+  },
+  "sabana10_s": {
+    "label": "Avenida 10 southbound near Calle 38",
+    "input": [
+      -72.5058078,
+      7.8467136
+    ],
+    "coordinates": [
+      -72.50580776402411,
+      7.846713589124757
+    ],
+    "osm_way": 1049143316,
+    "osm_name": "Avenida 10",
+    "projection_m": 0.0,
+    "status": "street_anchor_hypothesis"
+  },
+  "patios_n": {
+    "label": "Avenida 10 northbound",
+    "input": [
+      -72.4995945,
+      7.8651451
+    ],
+    "coordinates": [
+      -72.49959451723933,
+      7.8651451041262055
+    ],
+    "osm_way": 378690805,
+    "osm_name": "Avenida 10",
+    "projection_m": 0.0,
+    "status": "street_anchor_hypothesis"
+  },
+  "patios_s": {
+    "label": "Avenida 10 southbound",
+    "input": [
+      -72.4996651,
+      7.8652466
+    ],
+    "coordinates": [
+      -72.49966507908742,
+      7.865246592394799
+    ],
+    "osm_way": 379231440,
+    "osm_name": "Avenida 10",
+    "projection_m": 0.0,
+    "status": "street_anchor_hypothesis"
+  },
+  "bridge_n": {
+    "label": "Puente San Rafael outbound",
+    "input": [
+      -72.5010595,
+      7.8682829
+    ],
+    "coordinates": [
+      -72.50105950205872,
+      7.868282893610974
+    ],
+    "osm_way": 100184217,
+    "osm_name": "Puente San Rafael",
+    "projection_m": 0.0,
+    "status": "street_anchor_hypothesis"
+  },
+  "bridge_s": {
+    "label": "Puente San Rafael return",
+    "input": [
+      -72.5011802,
+      7.8681815
+    ],
+    "coordinates": [
+      -72.5011802061642,
+      7.868181481181469
+    ],
+    "osm_way": 379231447,
+    "osm_name": "Puente San Rafael",
+    "projection_m": 0.0,
+    "status": "street_anchor_hypothesis"
+  },
+  "av1": {
+    "label": "Avenida 1 northbound",
+    "input": [
+      -72.4994,
+      7.886
+    ],
+    "coordinates": [
+      -72.49945248930095,
+      7.885990903673356
+    ],
+    "osm_way": 378328331,
+    "osm_name": "Avenida 1",
+    "projection_m": 5.9,
+    "status": "street_anchor_hypothesis"
+  },
+  "diag": {
+    "label": "Diagonal Santander north-westbound",
+    "input": [
+      -72.5055,
+      7.8952
+    ],
+    "coordinates": [
+      -72.50549111760832,
+      7.89521238551923
+    ],
+    "osm_way": 145575939,
+    "osm_name": "Diagonal Santander",
+    "projection_m": 1.7,
+    "status": "street_anchor_hypothesis"
+  },
+  "terminal": {
+    "label": "Terminal area street access (not a confirmed stop)",
+    "input": [
+      -72.5078562,
+      7.8956608
+    ],
+    "coordinates": [
+      -72.50785618853435,
+      7.8956608026374
+    ],
+    "osm_way": 986824242,
+    "osm_name": "",
+    "projection_m": 0.0,
+    "status": "street_anchor_hypothesis"
+  },
+  "terminal_ring": {
+    "label": "Diagonal Santander / Avenida Aeropuerto junction outbound",
+    "input": [
+      -72.5075,
+      7.8978
+    ],
+    "coordinates": [
+      -72.50753268809105,
+      7.897810394439611
+    ],
+    "osm_way": 1044801588,
+    "osm_name": "Avenida Aeropuerto",
+    "projection_m": 3.8,
+    "status": "street_anchor_hypothesis"
+  },
+  "terminal_av8": {
+    "label": "Avenida 8 near Terminal",
+    "input": [
+      -72.508709,
+      7.895799
+    ],
+    "coordinates": [
+      -72.50870902991791,
+      7.895798995870411
+    ],
+    "osm_way": 988353359,
+    "osm_name": "Avenida 8",
+    "projection_m": 0.0,
+    "status": "street_anchor_hypothesis"
+  },
+  "c1": {
+    "label": "Calle 1 towards Avenida 10",
+    "input": [
+      -72.508997,
+      7.895383
+    ],
+    "coordinates": [
+      -72.50899694697965,
+      7.895382703442018
+    ],
+    "osm_way": 765541110,
+    "osm_name": "Calle 1",
+    "projection_m": 0.0,
+    "status": "street_anchor_hypothesis"
+  },
+  "c3": {
+    "label": "Calle 3 near Avenida 10 (modern one-way)",
+    "input": [
+      -72.5108,
+      7.89293
+    ],
+    "coordinates": [
+      -72.51080371877718,
+      7.892954753786821
+    ],
+    "osm_way": 33045786,
+    "osm_name": "Calle 3",
+    "projection_m": 2.8,
+    "status": "street_anchor_hypothesis"
+  },
+  "air_n": {
+    "label": "Avenida Aeropuerto (Camilo Daza), towards airport",
+    "input": [
+      -72.5078463,
+      7.9250325
+    ],
+    "coordinates": [
+      -72.50784631176107,
+      7.925032493629204
+    ],
+    "osm_way": 377731512,
+    "osm_name": "Avenida Aeropuerto",
+    "projection_m": 0.0,
+    "status": "street_anchor_hypothesis"
+  },
+  "air_s": {
+    "label": "Avenida Aeropuerto return",
+    "input": [
+      -72.5079167,
+      7.9249837
+    ],
+    "coordinates": [
+      -72.50791671204021,
+      7.924983693350666
+    ],
+    "osm_way": 28228564,
+    "osm_name": "Avenida Aeropuerto",
+    "projection_m": 0.0,
+    "status": "street_anchor_hypothesis"
+  },
+  "rot_air": {
+    "label": "Rotonda Aeropuerto",
+    "input": [
+      -72.5080776,
+      7.9260352
+    ],
+    "coordinates": [
+      -72.5080776,
+      7.9260352
+    ],
+    "osm_way": 100180393,
+    "osm_name": "Rotonda Aeropuerto",
+    "projection_m": 0.0,
+    "status": "street_anchor_hypothesis"
+  },
+  "lib": {
+    "label": "Avenida Libertadores near airport access",
+    "input": [
+      -72.5005,
+      7.9213
+    ],
+    "coordinates": [
+      -72.50050933401776,
+      7.921274311483627
+    ],
+    "osm_way": 69312154,
+    "osm_name": "Avenida Libertadores",
+    "projection_m": 3.0,
+    "status": "street_anchor_hypothesis"
+  },
+  "lib_back": {
+    "label": "Avenida Libertadores opposite carriageway",
+    "input": [
+      -72.5005,
+      7.9213
+    ],
+    "coordinates": [
+      -72.50048258319033,
+      7.921348398098806
+    ],
+    "osm_way": 69312162,
+    "osm_name": "Avenida Libertadores",
+    "projection_m": 5.7,
+    "status": "street_anchor_hypothesis"
+  },
+  "c1av10": {
+    "label": "Calle 1 / Avenida 10",
+    "input": [
+      -72.5106901,
+      7.8950447
+    ],
+    "coordinates": [
+      -72.5106901,
+      7.8950447
+    ],
+    "osm_way": 39378472,
+    "osm_name": "Avenida 10",
+    "projection_m": 0.0,
+    "status": "street_anchor_hypothesis"
+  },
+  "c3av10": {
+    "label": "Calle 3 / Avenida 10",
+    "input": [
+      -72.5103235,
+      7.8930255
+    ],
+    "coordinates": [
+      -72.5103235,
+      7.8930255
+    ],
+    "osm_way": 381937398,
+    "osm_name": "Avenida 10",
+    "projection_m": 0.0,
+    "status": "street_anchor_hypothesis"
+  },
+  "av10": {
+    "label": "Avenida 10 central southbound",
+    "input": [
+      -72.5099539,
+      7.8909906
+    ],
+    "coordinates": [
+      -72.50995388494496,
+      7.890990602718347
+    ],
+    "osm_way": 381937398,
+    "osm_name": "Avenida 10",
+    "projection_m": 0.0,
+    "status": "street_anchor_hypothesis"
+  },
+  "c9": {
+    "label": "Calle 9 eastbound",
+    "input": [
+      -72.5086,
+      7.88706
+    ],
+    "coordinates": [
+      -72.50859933609426,
+      7.887056643984342
+    ],
+    "osm_way": 378478848,
+    "osm_name": "Calle 9",
+    "projection_m": 0.4,
+    "status": "street_anchor_hypothesis"
+  },
+  "av8": {
+    "label": "Avenida 8 southbound",
+    "input": [
+      -72.5067808,
+      7.8852736
+    ],
+    "coordinates": [
+      -72.50678078463714,
+      7.885273602926437
+    ],
+    "osm_way": 176716971,
+    "osm_name": "Avenida 8",
+    "projection_m": 0.0,
+    "status": "street_anchor_hypothesis"
+  },
+  "c13": {
+    "label": "Calle 13 eastbound",
+    "input": [
+      -72.5053522,
+      7.8834629
+    ],
+    "coordinates": [
+      -72.50535220139585,
+      7.883462907287237
+    ],
+    "osm_way": 33173290,
+    "osm_name": "Calle 13",
+    "projection_m": 0.0,
+    "status": "street_anchor_hypothesis"
+  },
+  "av6": {
+    "label": "Avenida 6 southbound",
+    "input": [
+      -72.50415,
+      7.8828
+    ],
+    "coordinates": [
+      -72.5041519106708,
+      7.882799624282711
+    ],
+    "osm_way": 313280425,
+    "osm_name": "Avenida 6",
+    "projection_m": 0.2,
+    "status": "street_anchor_hypothesis"
+  },
+  "c15": {
+    "label": "Calle 15 eastbound",
+    "input": [
+      -72.5028772,
+      7.8818122
+    ],
+    "coordinates": [
+      -72.50287720343141,
+      7.881812217137332
+    ],
+    "osm_way": 133433711,
+    "osm_name": "Calle 15",
+    "projection_m": 0.0,
+    "status": "street_anchor_hypothesis"
+  },
+  "av4": {
+    "label": "Avenida 4 southbound",
+    "input": [
+      -72.5015,
+      7.8802
+    ],
+    "coordinates": [
+      -72.50148137623759,
+      7.880203507157419
+    ],
+    "osm_way": 80443988,
+    "osm_name": "Avenida 4",
+    "projection_m": 2.1,
+    "status": "street_anchor_hypothesis"
+  },
+  "market": {
+    "label": "Cenabastos area access candidate",
+    "input": [
+      -72.4923384,
+      7.9252403
+    ],
+    "coordinates": [
+      -72.49233109639536,
+      7.925170194819027
+    ],
+    "osm_way": 1008824713,
+    "osm_name": "",
+    "projection_m": 7.8,
+    "status": "osm_landmark_not_confirmed_stop",
+    "landmark_id": 69314107,
+    "landmark_name": "Central de Abastos"
+  },
+  "redoma_out": {
+    "label": "Modern ramp at historical Redoma Aeropuerto / Libertadores interchange",
+    "coordinates": [
+      -72.4999593148678,
+      7.921002860604723
+    ],
+    "projection_m": 0,
+    "osm_way": 69314544,
+    "status": "historical_junction_interpretation_not_stop"
+  },
+  "redoma_return": {
+    "label": "Modern ramp at historical Redoma Aeropuerto / Libertadores interchange",
+    "coordinates": [
+      -72.49968041602676,
+      7.921151720766483
+    ],
+    "projection_m": 0,
+    "osm_way": 69314545,
+    "status": "historical_junction_interpretation_not_stop"
+  },
+  "redoma_return_south": {
+    "label": "Modern ramp at historical Redoma Aeropuerto / Libertadores interchange",
+    "coordinates": [
+      -72.50155964999999,
+      7.9213677
+    ],
+    "projection_m": 0,
+    "osm_way": 1045113785,
+    "status": "historical_junction_interpretation_not_stop"
+  },
+  "monte2": {
+    "label": "Montebello II area",
+    "input": [
+      -72.52127,
+      7.80291
+    ],
+    "coordinates": [
+      -72.5206179,
+      7.8026011
+    ],
+    "osm_way": 1046691669,
+    "osm_name": "Calle 1B",
+    "projection_m": 79.6,
+    "status": "road_or_neighbourhood_hypothesis"
+  },
+  "betania": {
+    "label": "Villabetania area",
+    "input": [
+      -72.51908,
+      7.8026
+    ],
+    "coordinates": [
+      -72.51907972596973,
+      7.8025999025025925
+    ],
+    "osm_way": 574119965,
+    "osm_name": "Avenida 9F",
+    "projection_m": 0.0,
+    "status": "road_or_neighbourhood_hypothesis"
+  },
+  "trigal": {
+    "label": "Trigal del Norte / Avenida 2 Norte",
+    "input": [
+      -72.507,
+      7.94713
+    ],
+    "coordinates": [
+      -72.50688418091107,
+      7.946999146062473
+    ],
+    "osm_way": 71127779,
+    "osm_name": "Avenida 2 Norte",
+    "projection_m": 19.3,
+    "status": "road_or_neighbourhood_hypothesis"
+  },
+  "av2": {
+    "label": "Avenida 2 southbound",
+    "input": [
+      -72.4994,
+      7.879
+    ],
+    "coordinates": [
+      -72.49923623304969,
+      7.87902862694316
+    ],
+    "osm_way": 28551256,
+    "osm_name": "Avenida 2",
+    "projection_m": 18.3,
+    "status": "road_or_neighbourhood_hypothesis"
+  },
+  "calle9_e": {
+    "label": "Calle 9 eastbound",
+    "input": [
+      -72.499,
+      7.8889
+    ],
+    "coordinates": [
+      -72.49899410569249,
+      7.888867904763006
+    ],
+    "osm_way": 1050706249,
+    "osm_name": "Calle 9",
+    "projection_m": 3.6,
+    "status": "road_or_neighbourhood_hypothesis"
+  },
+  "diag_e": {
+    "label": "Diagonal Santander eastbound",
+    "input": [
+      -72.4968,
+      7.8892
+    ],
+    "coordinates": [
+      -72.49680342157538,
+      7.889195247755793
+    ],
+    "osm_way": 1051333785,
+    "osm_name": "Diagonal Santander",
+    "projection_m": 0.6,
+    "status": "road_or_neighbourhood_hypothesis"
+  },
+  "gran_e": {
+    "label": "Gran Colombia eastbound",
+    "input": [
+      -72.493,
+      7.892
+    ],
+    "coordinates": [
+      -72.49313715154739,
+      7.892184610508804
+    ],
+    "osm_way": 375277039,
+    "osm_name": "Avenida de La Gran Colombia",
+    "projection_m": 25.5,
+    "status": "road_or_neighbourhood_hypothesis"
+  },
+  "gran_w": {
+    "label": "Gran Colombia westbound",
+    "input": [
+      -72.493,
+      7.892
+    ],
+    "coordinates": [
+      -72.49317588322798,
+      7.892240528028992
+    ],
+    "osm_way": 176719615,
+    "osm_name": "Avenida de La Gran Colombia",
+    "projection_m": 33.0,
+    "status": "road_or_neighbourhood_hypothesis"
+  },
+  "gua_n": {
+    "label": "Guaimaral northbound",
+    "input": [
+      -72.4914,
+      7.903
+    ],
+    "coordinates": [
+      -72.49142705919284,
+      7.902994986459689
+    ],
+    "osm_way": 315992920,
+    "osm_name": "Avenida Guaimaral",
+    "projection_m": 3.0,
+    "status": "road_or_neighbourhood_hypothesis"
+  },
+  "gua_s": {
+    "label": "Guaimaral southbound",
+    "input": [
+      -72.4914,
+      7.903
+    ],
+    "coordinates": [
+      -72.49151123195637,
+      7.902979507767689
+    ],
+    "osm_way": 308249260,
+    "osm_name": "Avenida Guaimaral",
+    "projection_m": 12.5,
+    "status": "road_or_neighbourhood_hypothesis"
+  },
+  "casd_n": {
+    "label": "CASD / Libertadores northbound",
+    "input": [
+      -72.48685,
+      7.90837
+    ],
+    "coordinates": [
+      -72.48684680835669,
+      7.9083705957978
+    ],
+    "osm_way": 1592407361,
+    "osm_name": "Avenida Libertadores",
+    "projection_m": 0.4,
+    "status": "road_or_neighbourhood_hypothesis"
+  },
+  "casd_s": {
+    "label": "CASD / Libertadores southbound",
+    "input": [
+      -72.48696,
+      7.90834
+    ],
+    "coordinates": [
+      -72.48695665686272,
+      7.908340759211112
+    ],
+    "osm_way": 1592407359,
+    "osm_name": "Avenida Libertadores",
+    "projection_m": 0.4,
+    "status": "road_or_neighbourhood_hypothesis"
+  },
+  "lib_n": {
+    "label": "Libertadores northwestbound",
+    "input": [
+      -72.491,
+      7.9166
+    ],
+    "coordinates": [
+      -72.49101135822382,
+      7.916583638732143
+    ],
+    "osm_way": 44809013,
+    "osm_name": "Avenida Libertadores",
+    "projection_m": 2.2,
+    "status": "road_or_neighbourhood_hypothesis"
+  },
+  "lib_s": {
+    "label": "Libertadores southeastbound",
+    "input": [
+      -72.491,
+      7.9166
+    ],
+    "coordinates": [
+      -72.49106224782601,
+      7.916503548058901
+    ],
+    "osm_way": 630061121,
+    "osm_name": "Avenida Libertadores",
+    "projection_m": 12.7,
+    "status": "road_or_neighbourhood_hypothesis"
+  },
+  "calle8_w": {
+    "label": "Calle 8 westbound",
+    "input": [
+      -72.5,
+      7.8897
+    ],
+    "coordinates": [
+      -72.5000032266185,
+      7.8897175492164235
+    ],
+    "osm_way": 393079602,
+    "osm_name": "Calle 8",
+    "projection_m": 2.0,
+    "status": "road_or_neighbourhood_hypothesis"
+  },
+  "sevilla_n": {
+    "label": "Avenida Aeropuerto northbound",
+    "input": [
+      -72.503,
+      7.914
+    ],
+    "coordinates": [
+      -72.50296631354139,
+      7.913992315280111
+    ],
+    "osm_way": 628874376,
+    "osm_name": "Avenida Aeropuerto",
+    "projection_m": 3.8,
+    "status": "road_or_neighbourhood_hypothesis"
+  },
+  "sevilla_s": {
+    "label": "Avenida Aeropuerto southbound",
+    "input": [
+      -72.503,
+      7.914
+    ],
+    "coordinates": [
+      -72.50322952014264,
+      7.914049613863836
+    ],
+    "osm_way": 378493043,
+    "osm_name": "Avenida Aeropuerto",
+    "projection_m": 25.9,
+    "status": "road_or_neighbourhood_hypothesis"
+  },
+  "aeropuerto_av2": {
+    "label": "Avenida 2 barrio Aeropuerto",
+    "input": [
+      -72.505,
+      7.93
+    ],
+    "coordinates": [
+      -72.50490617755314,
+      7.929986931876185
+    ],
+    "osm_way": 378923619,
+    "osm_name": "Avenida 2",
+    "projection_m": 10.4,
+    "status": "road_or_neighbourhood_hypothesis"
+  },
+  "atalaya_w": {
+    "label": "Autopista Atalaya westbound",
+    "input": [
+      -72.52401863318457,
+      7.908755612297147
+    ],
+    "coordinates": [
+      -72.52401863318457,
+      7.908755612297147
+    ],
+    "osm_way": 378931070,
+    "osm_name": "Autopista Atalaya",
+    "projection_m": 0.0,
+    "status": "street_or_area_hypothesis_not_stop"
+  },
+  "atalaya_e": {
+    "label": "Autopista Atalaya eastbound",
+    "input": [
+      -72.52804696169596,
+      7.909111217541126
+    ],
+    "coordinates": [
+      -72.52804696169596,
+      7.909111217541126
+    ],
+    "osm_way": 1042978995,
+    "osm_name": "Autopista Atalaya",
+    "projection_m": 0.0,
+    "status": "street_or_area_hypothesis_not_stop"
+  },
+  "cerro": {
+    "label": "Cerro Pico area, Avenida 66; turnaround uncertain",
+    "input": [
+      -72.54480126091791,
+      7.922333295123742
+    ],
+    "coordinates": [
+      -72.54480126091791,
+      7.92233329512374
+    ],
+    "osm_way": 69963126,
+    "osm_name": "Avenida 66",
+    "projection_m": 0.0,
+    "status": "street_or_area_hypothesis_not_stop"
+  },
+  "progreso": {
+    "label": "El Progreso neighbourhood node 835999357, not Ciudadela El Progreso",
+    "input": [
+      -72.54527,
+      7.92099
+    ],
+    "coordinates": [
+      -72.5451923,
+      7.9204446
+    ],
+    "osm_way": 769640792,
+    "osm_name": "",
+    "projection_m": 61.2,
+    "status": "street_or_area_hypothesis_not_stop"
+  },
+  "c18av5": {
+    "label": "Calle 18 / Avenida 5 (printed OCR reading)",
+    "input": [
+      -72.5023118,
+      7.8788414
+    ],
+    "coordinates": [
+      -72.5023118,
+      7.8788414
+    ],
+    "osm_way": 792707876,
+    "osm_name": "Calle 18",
+    "projection_m": 0.0,
+    "status": "street_or_area_hypothesis_not_stop"
+  },
+  "c15av5": {
+    "label": "Calle 15 / Avenida 5",
+    "input": [
+      -72.5028778,
+      7.8818121
+    ],
+    "coordinates": [
+      -72.5028778,
+      7.8818121
+    ],
+    "osm_way": 45396276,
+    "osm_name": "Avenida 5",
+    "projection_m": 0.0,
+    "status": "street_or_area_hypothesis_not_stop"
+  },
+  "c15av1": {
+    "label": "Calle 15 / Avenida 1",
+    "input": [
+      -72.4988373,
+      7.8825985
+    ],
+    "coordinates": [
+      -72.4988373,
+      7.8825985
+    ],
+    "osm_way": 378328331,
+    "osm_name": "Avenida 1",
+    "projection_m": 0.0,
+    "status": "street_or_area_hypothesis_not_stop"
+  },
+  "c8av1": {
+    "label": "Calle 8 / Avenida 1",
+    "input": [
+      -72.5001233,
+      7.8896959
+    ],
+    "coordinates": [
+      -72.5001233,
+      7.8896959
+    ],
+    "osm_way": 393079602,
+    "osm_name": "Calle 8",
+    "projection_m": 0.0,
+    "status": "street_or_area_hypothesis_not_stop"
+  },
+  "c8av3": {
+    "label": "Calle 8 / Avenida 3",
+    "input": [
+      -72.5021546,
+      7.8892812
+    ],
+    "coordinates": [
+      -72.5021546,
+      7.8892812
+    ],
+    "osm_way": 378480109,
+    "osm_name": "Avenida 3",
+    "projection_m": 0.0,
+    "status": "street_or_area_hypothesis_not_stop"
+  },
+  "c6av3": {
+    "label": "Calle 6 / Avenida 3",
+    "input": [
+      -72.5025691,
+      7.8913588
+    ],
+    "coordinates": [
+      -72.5025691,
+      7.8913588
+    ],
+    "osm_way": 392477672,
+    "osm_name": "Calle 6",
+    "projection_m": 0.0,
+    "status": "street_or_area_hypothesis_not_stop"
+  },
+  "c6av5": {
+    "label": "Calle 6 / Avenida 5",
+    "input": [
+      -72.5046099,
+      7.8909609
+    ],
+    "coordinates": [
+      -72.5046099,
+      7.8909609
+    ],
+    "osm_way": 176719607,
+    "osm_name": "Calle 6",
+    "projection_m": 0.0,
+    "status": "street_or_area_hypothesis_not_stop"
+  },
+  "c6av7": {
+    "label": "Calle 6 / Avenida 7",
+    "input": [
+      -72.5067157,
+      7.8905501
+    ],
+    "coordinates": [
+      -72.5067157,
+      7.8905501
+    ],
+    "osm_way": 378324943,
+    "osm_name": "Avenida 7",
+    "projection_m": 0.0,
+    "status": "street_or_area_hypothesis_not_stop"
+  },
+  "c7av4": {
+    "label": "Calle 7 / Avenida 4",
+    "input": [
+      -72.5033557,
+      7.8901423
+    ],
+    "coordinates": [
+      -72.5033557,
+      7.8901423
+    ],
+    "osm_way": 381997195,
+    "osm_name": "Calle 7",
+    "projection_m": 0.0,
+    "status": "street_or_area_hypothesis_not_stop"
+  },
+  "diag_vivero_e": {
+    "label": "Diagonal Santander toward San Mateo",
+    "input": [
+      -72.48943153574228,
+      7.884199373486072
+    ],
+    "coordinates": [
+      -72.48943153574228,
+      7.884199373486075
+    ],
+    "osm_way": 39822184,
+    "osm_name": "Diagonal Santander",
+    "projection_m": 0.0,
+    "status": "street_or_area_hypothesis_not_stop"
+  },
+  "diag_vivero_w": {
+    "label": "Diagonal Santander toward centre",
+    "input": [
+      -72.4912063,
+      7.88551505
+    ],
+    "coordinates": [
+      -72.4912063,
+      7.88551505
+    ],
+    "osm_way": 1051294319,
+    "osm_name": "Diagonal Santander",
+    "projection_m": 0.0,
+    "status": "street_or_area_hypothesis_not_stop"
+  },
+  "dem_n": {
+    "label": "Demetrio Mendoza toward Escobal",
+    "input": [
+      -72.47760624698549,
+      7.902523410600281
+    ],
+    "coordinates": [
+      -72.47760624698549,
+      7.902523410600281
+    ],
+    "osm_way": 1049396519,
+    "osm_name": "Avenida Demetrio Mendoza",
+    "projection_m": 0.0,
+    "status": "street_or_area_hypothesis_not_stop"
+  },
+  "dem_s": {
+    "label": "Demetrio Mendoza toward San Luis",
+    "input": [
+      -72.47760060732713,
+      7.902654712915376
+    ],
+    "coordinates": [
+      -72.47760060732713,
+      7.902654712915373
+    ],
+    "osm_way": 568595710,
+    "osm_name": "Avenida Demetrio Mendoza",
+    "projection_m": 0.0,
+    "status": "street_or_area_hypothesis_not_stop"
+  },
+  "anillo_s": {
+    "label": "Anillo Vial Oriental southbound",
+    "input": [
+      -72.46638182589409,
+      7.9037835513013714
+    ],
+    "coordinates": [
+      -72.46638182589409,
+      7.9037835513013714
+    ],
+    "osm_way": 1049973537,
+    "osm_name": "Anillo Vial Oriental",
+    "projection_m": 0.0,
+    "status": "street_or_area_hypothesis_not_stop"
+  },
+  "anillo_n": {
+    "label": "Anillo Vial Oriental northbound near Escobal",
+    "input": [
+      -72.46643207813949,
+      7.911517300508657
+    ],
+    "coordinates": [
+      -72.46643207813949,
+      7.91151730050866
+    ],
+    "osm_way": 133863469,
+    "osm_name": "Anillo Vial Oriental",
+    "projection_m": 0.0,
+    "status": "street_or_area_hypothesis_not_stop"
+  },
+  "postobon": {
+    "label": "Postobon neighbourhood access",
+    "input": [
+      -72.46409,
+      7.90986
+    ],
+    "coordinates": [
+      -72.46427039371702,
+      7.910853099636799
+    ],
+    "osm_way": 133863474,
+    "osm_name": "Calle 2",
+    "projection_m": 112.2,
+    "status": "street_or_area_hypothesis_not_stop"
+  },
+  "margaritas": {
+    "label": "Las Margaritas approach on Via Bocono",
+    "input": [
+      -72.46367,
+      7.88593
+    ],
+    "coordinates": [
+      -72.46316047131646,
+      7.885646601369169
+    ],
+    "osm_way": 39821940,
+    "osm_name": "Vía Boconó",
+    "projection_m": 64.3,
+    "status": "street_or_area_hypothesis_not_stop"
+  },
+  "silvania": {
+    "label": "Villa Silvania approach on Via Bocono",
+    "input": [
+      -72.46492,
+      7.8781
+    ],
+    "coordinates": [
+      -72.46404106302192,
+      7.878052382378853
+    ],
+    "osm_way": 39821940,
+    "osm_name": "Vía Boconó",
+    "projection_m": 96.9,
+    "status": "street_or_area_hypothesis_not_stop"
+  },
+  "bocono_s": {
+    "label": "Via Bocono south",
+    "input": [
+      -72.46569,
+      7.85699
+    ],
+    "coordinates": [
+      -72.4656895932665,
+      7.85698988443995
+    ],
+    "osm_way": 39821593,
+    "osm_name": "Vía Boconó",
+    "projection_m": 0.0,
+    "status": "street_or_area_hypothesis_not_stop"
+  },
+  "lomitas": {
+    "label": "Autopista Internacional southbound at Lomitas; verified named corridor",
+    "input": [
+      -72.4788085306662,
+      7.85945117971454
+    ],
+    "coordinates": [
+      -72.4788085306662,
+      7.859451179714541
+    ],
+    "osm_way": 1049338878,
+    "osm_name": "Autopista Internacional",
+    "projection_m": 0.0,
+    "status": "street_or_area_hypothesis_not_stop",
+    "neighbourhood_centre": [
+      -72.47622,
+      7.85828
+    ],
+    "neighbourhood_centre_distance_m": 313.4
+  },
+  "parada_n": {
+    "label": "La Parada Colombian road approach outbound",
+    "input": [
+      -72.4536719,
+      7.8188418
+    ],
+    "coordinates": [
+      -72.4536719,
+      7.8188418
+    ],
+    "osm_way": 1049424458,
+    "osm_name": "Autopista Internacional",
+    "projection_m": 0.0,
+    "status": "street_or_area_hypothesis_not_stop"
+  },
+  "parada_s": {
+    "label": "La Parada Colombian road approach return",
+    "input": [
+      -72.4537458,
+      7.8187195
+    ],
+    "coordinates": [
+      -72.4537458,
+      7.8187195
+    ],
+    "osm_way": 39821636,
+    "osm_name": "Autopista Internacional",
+    "projection_m": 0.0,
+    "status": "street_or_area_hypothesis_not_stop"
+  },
+  "templo_n": {
+    "label": "Templo Historico northbound",
+    "input": [
+      -72.4626,
+      7.8289
+    ],
+    "coordinates": [
+      -72.4625111769796,
+      7.828895530901905
+    ],
+    "osm_way": 39820017,
+    "osm_name": "Autopista Internacional",
+    "projection_m": 9.8,
+    "status": "street_or_area_hypothesis_not_stop"
+  },
+  "templo_s": {
+    "label": "Templo Historico southbound",
+    "input": [
+      -72.4626,
+      7.8289
+    ],
+    "coordinates": [
+      -72.46324142768668,
+      7.828939279856673
+    ],
+    "osm_way": 39821636,
+    "osm_name": "Autopista Internacional",
+    "projection_m": 70.8,
+    "status": "street_or_area_hypothesis_not_stop"
+  },
+  "intern_n": {
+    "label": "Autopista Internacional northbound",
+    "input": [
+      -72.47320328147869,
+      7.851443153581399
+    ],
+    "coordinates": [
+      -72.47320328147869,
+      7.8514431535814
+    ],
+    "osm_way": 1049437196,
+    "osm_name": "Autopista Internacional",
+    "projection_m": 0.0,
+    "status": "street_or_area_hypothesis_not_stop"
+  },
+  "intern_s": {
+    "label": "Autopista Internacional southbound",
+    "input": [
+      -72.47324607743981,
+      7.8512872280239066
+    ],
+    "coordinates": [
+      -72.47324607743981,
+      7.8512872280239066
+    ],
+    "osm_way": 630003379,
+    "osm_name": "Autopista Internacional",
+    "projection_m": 0.0,
+    "status": "street_or_area_hypothesis_not_stop"
+  },
+  "rosario6": {
+    "label": "Villa del Rosario Calle 7 / Carrera 6",
+    "input": [
+      -72.4705116,
+      7.8308414
+    ],
+    "coordinates": [
+      -72.4705116,
+      7.8308414
+    ],
+    "osm_way": 45407583,
+    "osm_name": "Carrera 6",
+    "projection_m": 0.0,
+    "status": "street_or_area_hypothesis_not_stop"
+  },
+  "rosario8": {
+    "label": "Villa del Rosario Calle 7 / Carrera 8",
+    "input": [
+      -72.4721993,
+      7.8310222
+    ],
+    "coordinates": [
+      -72.4721993,
+      7.8310222
+    ],
+    "osm_way": 790516548,
+    "osm_name": "Carrera 8",
+    "projection_m": 0.0,
+    "status": "street_or_area_hypothesis_not_stop"
+  },
+  "amer_w": {
+    "label": "Avenida Las Americas westbound",
+    "input": [
+      -72.513,
+      7.916
+    ],
+    "coordinates": [
+      -72.51306412353706,
+      7.916152612488376
+    ],
+    "osm_way": 46414572,
+    "osm_name": "Avenida de Las Américas",
+    "projection_m": 18.4,
+    "status": "street_or_area_hypothesis_not_stop"
+  },
+  "amer_e": {
+    "label": "Avenida Las Americas eastbound",
+    "input": [
+      -72.513,
+      7.916
+    ],
+    "coordinates": [
+      -72.51302221493054,
+      7.916053154536664
+    ],
+    "osm_way": 378644661,
+    "osm_name": "Avenida de Las Américas",
+    "projection_m": 6.4,
+    "status": "street_or_area_hypothesis_not_stop"
+  },
+  "idema": {
+    "label": "IDEMA neighbourhood approach",
+    "input": [
+      -72.52938,
+      7.91097
+    ],
+    "coordinates": [
+      -72.5293749670067,
+      7.911033433879474
+    ],
+    "osm_way": 1413406295,
+    "osm_name": "",
+    "projection_m": 7.1,
+    "status": "street_or_area_hypothesis_not_stop"
+  },
+  "claret": {
+    "label": "Claret neighbourhood approach",
+    "input": [
+      -72.52819,
+      7.91296
+    ],
+    "coordinates": [
+      -72.52821795364534,
+      7.912962201864817
+    ],
+    "osm_way": 1043245523,
+    "osm_name": "Avenida 25A",
+    "projection_m": 3.1,
+    "status": "street_or_area_hypothesis_not_stop"
+  },
+  "camilo": {
+    "label": "Camilo Daza neighbourhood approach, not airport",
+    "input": [
+      -72.52469,
+      7.94184
+    ],
+    "coordinates": [
+      -72.52470858317984,
+      7.941822101729199
+    ],
+    "osm_way": 1008273029,
+    "osm_name": "",
+    "projection_m": 2.9,
+    "status": "street_or_area_hypothesis_not_stop"
+  },
+  "av5c25": {
+    "label": "Avenida 5 / Calle 25, old street grid hypothesis",
+    "input": [
+      -72.5189415,
+      7.9274129
+    ],
+    "coordinates": [
+      -72.5189415,
+      7.9274129
+    ],
+    "osm_way": 79991806,
+    "osm_name": "Avenida 5",
+    "projection_m": 0.0,
+    "status": "street_or_area_hypothesis_not_stop"
+  },
+  "av3c25": {
+    "label": "Avenida 3 / Calle 25, old street grid hypothesis",
+    "input": [
+      -72.5174859,
+      7.9262035
+    ],
+    "coordinates": [
+      -72.5174859,
+      7.9262035
+    ],
+    "osm_way": 1046180735,
+    "osm_name": "Avenida 3",
+    "projection_m": 0.0,
+    "status": "street_or_area_hypothesis_not_stop"
+  },
+  "av9e_n": {
+    "label": "Avenida 9E northbound",
+    "input": [
+      -72.49210317328311,
+      7.8968275119161335
+    ],
+    "coordinates": [
+      -72.49210317328311,
+      7.8968275119161335
+    ],
+    "osm_way": 316980931,
+    "osm_name": "Avenida 9E",
+    "projection_m": 0.0,
+    "status": "street_or_area_hypothesis_not_stop"
+  },
+  "av9e_s": {
+    "label": "Avenida 9E southbound",
+    "input": [
+      -72.49217095856244,
+      7.896800191580473
+    ],
+    "coordinates": [
+      -72.49217095856244,
+      7.896800191580473
+    ],
+    "osm_way": 375278872,
+    "osm_name": "Avenida 9E",
+    "projection_m": 0.0,
+    "status": "street_or_area_hypothesis_not_stop"
+  },
+  "inem": {
+    "label": "INEM area, school way 69665539",
+    "input": [
+      -72.48902,
+      7.90209
+    ],
+    "coordinates": [
+      -72.48999154998779,
+      7.901928460819951
+    ],
+    "osm_way": 134679298,
+    "osm_name": "",
+    "projection_m": 108.5,
+    "status": "street_or_area_hypothesis_not_stop"
+  },
+  "sena_area": {
+    "label": "Pescadero SENA area; actual historical access unresolved",
+    "input": [
+      -72.5039,
+      7.9022
+    ],
+    "coordinates": [
+      -72.50395702159025,
+      7.902001514144528
+    ],
+    "osm_way": 39629154,
+    "osm_name": "Calle 3A N",
+    "projection_m": 22.9,
+    "status": "street_or_area_hypothesis_not_stop"
+  },
+  "udes": {
+    "label": "UDES access area",
+    "input": [
+      -72.49676,
+      7.90953
+    ],
+    "coordinates": [
+      -72.49685382477828,
+      7.9095811979510975
+    ],
+    "osm_way": 39629497,
+    "osm_name": "Avenida Canal de Bogotá",
+    "projection_m": 11.8,
+    "status": "street_or_area_hypothesis_not_stop"
+  },
+  "libre": {
+    "label": "Universidad Libre access area",
+    "input": [
+      -72.49711,
+      7.91256
+    ],
+    "coordinates": [
+      -72.49578802618548,
+      7.912041220596337
+    ],
+    "osm_way": 39629497,
+    "osm_name": "Avenida Canal de Bogotá",
+    "projection_m": 8.6,
+    "status": "street_or_area_hypothesis_not_stop",
+    "centre_projection_m": 156.6,
+    "campus_osm_way": 69255371,
+    "projection_basis": "distance to verified campus polygon, not centre; no entrance confirmed"
+  },
+  "prados": {
+    "label": "Prados Norte area; lower turnaround unresolved",
+    "input": [
+      -72.49903,
+      7.91957
+    ],
+    "coordinates": [
+      -72.49892671945403,
+      7.919923918605818
+    ],
+    "osm_way": 335054103,
+    "osm_name": "Calle 23 N",
+    "projection_m": 41.0,
+    "status": "street_or_area_hypothesis_not_stop"
+  },
+  "av4c7n": {
+    "label": "Avenida 4 / Calle 7 N",
+    "input": [
+      -72.5009381,
+      7.9051177
+    ],
+    "coordinates": [
+      -72.5009381,
+      7.9051177
+    ],
+    "osm_way": 630064520,
+    "osm_name": "Avenida 4",
+    "projection_m": 0.0,
+    "status": "street_or_area_hypothesis_not_stop"
+  },
+  "c7n": {
+    "label": "Calle 7 N / Zona Industrial",
+    "input": [
+      -72.50176972821833,
+      7.9053241820080915
+    ],
+    "coordinates": [
+      -72.50176972821833,
+      7.905324182008092
+    ],
+    "osm_way": 380721211,
+    "osm_name": "Calle 7 N",
+    "projection_m": 0.0,
+    "status": "street_or_area_hypothesis_not_stop"
+  },
+  "av6n": {
+    "label": "Avenida 6 industrial corridor",
+    "input": [
+      -72.503167085222,
+      7.908101382979661
+    ],
+    "coordinates": [
+      -72.503167085222,
+      7.9081013829796625
+    ],
+    "osm_way": 39453331,
+    "osm_name": "Avenida 6",
+    "projection_m": 0.0,
+    "status": "street_or_area_hypothesis_not_stop"
+  },
+  "redoma_av2": {
+    "label": "Avenida 2 airport neighbourhood south access",
+    "input": [
+      -72.50622495950792,
+      7.925558852347199
+    ],
+    "coordinates": [
+      -72.50622495950792,
+      7.925558852347201
+    ],
+    "osm_way": 808511998,
+    "osm_name": "Avenida 2",
+    "projection_m": 0.0,
+    "status": "street_or_area_hypothesis_not_stop"
+  }
+}
