@@ -1,0 +1,43 @@
+chains,components,name,operator,operator_basis,ordered_gap_sum_m,ordered_max_gap_m,ordered_runs,ordered_status,ref,relation_id,routed_chains,routed_source_km,routed_source_pct,service_verified,source_km
+16,11,MONTEBELLO - CALLE 30,Guasimales,operator_tag,,,,unavailable,,2336402,13,7.498,88.5,False,8.475
+3,3,Ruta2,Unknown,unassigned,,,,unavailable,Rosario La Parada,2362055,3,2.706,100.0,False,2.706
+5,5,"CASD - Cenabastos, IDEMA, AEROPURTO, ZULIMA, LA PARADA, GAITAN, BELEN",Multiple operators,shared_corridor_tag,13050.3,6239.9,13,too_fragmented_or_short,,4163284,3,5.327,80.8,False,6.591
+9,7,Patios - Montebello,Trasan,operator_tag,23505.4,7941.9,9,too_fragmented_or_short,,4163286,7,8.111,70.7,False,11.465
+1,1,IDEMA - Motilones,Multiple operators,shared_corridor_tag,0.0,0.0,1,too_fragmented_or_short,,4170535,1,0.223,100.0,False,0.223
+1,1,"DISTRITO MIL, PORTICO, ZULIA, LOS PATIOS",Multiple operators,shared_corridor_tag,0.0,0.0,1,candidate,,4170877,1,2.952,100.0,False,2.952
+1,1,,Unknown,unassigned,0.0,0.0,1,too_fragmented_or_short,,4270316,1,0.312,100.0,False,0.312
+4,2,,Unknown,unassigned,559.5,545.4,3,too_fragmented_or_short,,5626241,3,1.329,78.7,False,1.69
+7,5,MONTEBELLO-MOLINOS,Tonchala,operator_tag,18706.3,7451.2,10,too_fragmented_or_short,TC-M1,5626243,6,6.234,92.9,False,6.711
+1,1,Camilo Daza,Trasan,operator_tag,1688.4,844.2,4,too_fragmented_or_short,us12,5626244,1,1.585,100.0,False,1.585
+4,4,,Unknown,unassigned,9211.7,2377.5,16,too_fragmented_or_short,,5626245,4,3.033,100.0,False,3.033
+12,10,Camilo Daza,Coomicro,operator_tag,34294.6,7451.2,15,too_fragmented_or_short,CM-U1,5626246,11,7.723,94.2,False,8.2
+13,8,MONTEBELLO-ESCOBAL,Tonchala,operator_tag,26711.9,7941.9,15,too_fragmented_or_short,TC-M4,5626261,9,7.241,59.1,False,12.261
+33,13,MONTEBELLO-ESCOBAL,Tonchala,operator_tag,70814.0,7941.9,50,too_fragmented_or_short,TC-M4,5626277,29,19.856,85.2,False,23.318
+18,7,MOLINOS-SEVILLA-CENTRO,Tonchala,operator_tag,41415.2,7941.9,35,too_fragmented_or_short,TC-U9,5627728,15,12.232,78.4,False,15.607
+23,7,Molinos - Bellavista,Tonchala,operator_tag,44408.9,7911.9,41,too_fragmented_or_short,TSU-10,5639035,19,13.412,79.2,False,16.933
+7,7,Molinos - Montebello,Tonchala,operator_tag,23505.4,7941.9,9,too_fragmented_or_short,tcm-1,5639090,4,4.261,39.1,False,10.897
+7,4,molinos-zulima-centro,Tonchala,operator_tag,5585.2,3661.2,12,too_fragmented_or_short,tcu-11,5640992,7,2.149,100.0,False,2.149
+29,8,BELLAVISTA-CERROPICO-EL ZULIA,Tonchala,operator_tag,47212.2,8319.8,38,too_fragmented_or_short,TC-M8,5641106,24,14.893,92.8,False,16.05
+2,2,,Unknown,unassigned,14.1,14.1,2,source_run_not_bus_verified,,5641453,1,0.584,40.1,False,1.456
+3,2,BELLAVISTA-CERROPICO-EL ZULIA,Tonchala,ref_prefix_candidate,729.9,729.9,2,candidate,TC-M8,5641469,3,7.616,100.0,False,7.616
+1,1,,Unknown,unassigned,0.0,0.0,1,candidate,,5641478,1,1.86,100.0,False,1.86
+7,5,MONTEBELLO-ZULIMACENABASTOS,Tonchala,operator_tag,9499.8,3311.0,12,too_fragmented_or_short,TC-M5,5641530,5,4.326,97.7,False,4.427
+1,1,CM-U1,Coomicro,operator_tag,0.0,0.0,1,too_fragmented_or_short,Camilo Daza - Bella vista,5641854,1,0.384,100.0,False,0.384
+10,3,Camilo daza- bella vista,Coomicro,operator_tag,4123.0,1584.6,6,too_fragmented_or_short,CM-U1,5641855,10,5.026,100.0,False,5.026
+1,1,MONTEBELLO-ZULIMACENABASTOS TC-M5,Tonchala,operator_tag,0.0,0.0,1,too_fragmented_or_short,TC-M5,5641896,1,0.955,100.0,False,0.955
+1,1,,Unknown,unassigned,0.0,0.0,1,candidate,,5641897,1,6.027,100.0,False,6.027
+6,3,Camilo Daza-Bella vista,Coomicro,operator_tag,3358.2,2469.1,5,too_fragmented_or_short,CM-U1,5641946,3,3.65,80.4,False,4.542
+23,12,MONTE BELLO-NOGAL,Guasimales,operator_tag,45533.2,7451.2,45,too_fragmented_or_short,GS-M6,5641959,21,12.834,87.6,False,14.658
+2,2,Camilo Daza- Bella vista,Coomicro,operator_tag,14.1,14.1,2,source_run_not_bus_verified,CM-U1,5641963,1,0.584,40.1,False,1.456
+20,7,MONTE BELLO/ NOGAL / NIDIA,Guasimales,operator_tag,48789.3,8156.8,44,too_fragmented_or_short,GS-M3,5641986,15,9.995,62.0,False,16.109
+7,5,,Unknown,unassigned,17163.1,7451.2,9,too_fragmented_or_short,,5642072,6,6.121,92.8,False,6.598
+11,5,MOTE BELLO/ SEVILLA/SENABASTOS/GUAIMARAL,Guasimales,operator_tag,19488.3,7451.2,15,too_fragmented_or_short,GS-M11V2,5642073,10,6.829,93.5,False,7.306
+20,10,TIERRA LINDA / GARCIA HERREROS,Guasimales,operator_tag,60997.2,12488.8,31,too_fragmented_or_short,GS-M5,5642090,17,16.125,86.9,False,18.564
+11,7,MONTE BELLO / NOGAL / MOTILONES / CALLE 30,Guasimales,operator_tag,30538.4,6347.5,31,too_fragmented_or_short,GS-M4,5642150,10,10.691,95.7,False,11.168
+6,4,,Unknown,unassigned,9711.8,2736.5,8,too_fragmented_or_short,,5642425,5,4.728,90.8,False,5.204
+1,1,,Unknown,unassigned,0.0,0.0,1,candidate,,5642426,1,5.33,100.0,False,5.33
+2,2,ruta tierralinda - terminal,Trasan,operator_tag,,,,unavailable,TS-M1,5642427,2,5.835,100.0,False,5.835
+1,1,ruta patios - cúcuta,Unknown,unassigned,263.8,121.5,5,source_run_not_bus_verified,,5642527,1,1.311,100.0,False,1.311
+1,1,Camilo Daza- Bellavista,Coomicro,operator_tag,0.0,0.0,1,too_fragmented_or_short,CM-U1,5642632,0,0.0,0.0,False,0.06
+4,1,Camilo Daza- Colsag- Bellavista,Coomicro,operator_tag,283.5,283.5,2,candidate,CM-U1V2,5642633,3,2.98,99.6,False,2.991
+5,4,Camilo Daza- Colsag- Bellavista,Coomicro,operator_tag,,,,unavailable,CM-u1V2,5642634,4,2.014,97.1,False,2.074
