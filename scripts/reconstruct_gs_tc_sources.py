@@ -30,6 +30,9 @@ NEW={
  "av4_mid1":(1008839217,None,"Avenida 4, Los Patios","OSM named street"),
  "av4_mid2":(39195298,None,"Avenida 4, Los Patios","OSM named street"),
  "c38av4":(39195298,[-72.5013326,7.8455516],"Calle 38 / Avenida 4, Los Patios","OSM shared street geometry"),
+ "av4_south_end":(1008839217,[-72.5042029,7.8357614],"End of northbound-accessible Avenida 4 section","OSM named road"),
+ "av5_parallel":(39195295,None,"Modern parallel Avenida 5 alternative","OSM named road; not historic Av4"),
+ "av5_c38":(39195295,[-72.5020173,7.8466831],"Modern Avenida 5 / Calle 38","OSM named road"),
  "gua_area":(None,[-72.49401,7.90913],"Guaimaral area","https://mapcarta.com/es/36415810"),
  "siglo":(None,[-72.47022,7.90041],"Siglo XXI area","https://www.openstreetmap.org/node/1475245050"),
  "sanluis":(None,[-72.4765,7.90038],"San Luis area","https://mapcarta.com/es/19684434"),
@@ -116,12 +119,14 @@ def main():
         fragkeys.append(k)
     cases=[
       ("GS-2004-01","Guasimales",PLAN,["c19av4","av4_mid1","av4_mid2","c38av4","sabana10","patios_n","gua_n","gua_area"],"outbound_description","Avenida 4 / Calle 38 source order; current road route to Guaimaral is inferred"),
+      ("GS-2004-01-MODERN","Guasimales",PLAN,["c19av4","av4_mid1","av4_south_end","av5_parallel","av5_c38","patios_n","gua_n","gua_area"],"modern_detour_review","Historical Av4 northbound is now one-way southbound on way 39195298; alternative via Av5 is not the historical path"),
       ("GS-2004-02","Guasimales",PLAN,[],"unresolved_circuit","Avenida 10, Avenida 4 and Calle 38 named; no precise start/end or traversal order for complete Juan Atalaya circuit"),
       ("GS-2004-03","Guasimales",PLAN,["monte","monte2","patios_n","terminal"],"outbound_description","Montebello I/II area access and terminal inferred; exact parking point unknown"),
       ("GS-2004-04","Guasimales",PLAN,["tierra","patios_n","market"],"outbound_description","Avenida 10 named; precise Tierra Linda / Cenabastos access and city streets inferred"),
       ("TC-2018-OBS","Tonchala",OBS18,["siglo","sanluis","sanmateo","ventura","claret","motilones","ospina","ermita","buenos","camilo"],"observed_direction_hypothesis","Partial ordered list from observed 2018 trip; all twelve neighbourhoods and exact streets not specified"),
       ("TC-2024-OBS","Tonchala",OBS24,["camilo","buenos","ospina","laguna","motilones_av1","diag","terminal_av8","terminal","av8","colon"],"observed_direction_hypothesis","Named neighbourhood order; downtown street/landmark order is an inference, no confirmed turnaround"),
       ("TC-M8-CORE","Tonchala",ACT,["bellavista",*fragkeys,"zulia"],"osm_and_historical_corridor","OSM TC-M8 core only; 2011 route 7 included La Alejandra, not established here; no old collaboration schedule assigned"),
+      ("TC-M8-CORE-RETURN","Tonchala",ACT,["zulia",*reversed(fragkeys),"bellavista"],"return_corridor_hypothesis","2011 authorization states vice versa; reversed source observations are a hypothesis, actual directional route unconfirmed"),
     ]
     osmf={}
     for op,file in [("Guasimales","guasimales.geojson"),("Tonchala","tonchala.geojson")]:
@@ -146,7 +151,7 @@ def main():
                     row["motilones_av1_check"]=overlap(line,[way_ll(roads,79995071)])
                     # The article does not state the full limits of the
                     # travelled Avenida 1 segment. Report, not assume all.
-                elif rid=="TC-M8-CORE":
+                elif rid.startswith("TC-M8-CORE"):
                     row["relation_5641469_check"]=overlap(line,[frag["geometry"]["coordinates"]])
                     row["required_street_check"]=row["relation_5641469_check"].get("within_50m_pct",0)>=95
                 # Check that all snapped/selected anchors appear monotonically
@@ -154,6 +159,9 @@ def main():
                 progress=[line.project(Point(base.metric([aa[k]["coordinates"]])[0])) for k in keys]
                 row["anchor_order_ok"]=bool(all(b>=a-30 for a,b in zip(progress,progress[1:])))
                 row["source_screen_pass"]=bool(m["passed_anchor_checks"] and row["anchor_order_ok"] and row.get("required_street_check",True))
+                if kind=="modern_detour_review":
+                    row["modern_anchor_checks"]=row["source_screen_pass"]
+                    row["source_screen_pass"]=False
                 row["status"]="source_screen_candidate" if row["source_screen_pass"] else "review_required"
                 matches=[]
                 for f in osmf[op]:
