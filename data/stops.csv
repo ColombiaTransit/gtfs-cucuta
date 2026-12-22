@@ -12,8 +12,6 @@ e-anillo-vial-oriental-3,Anillo Vial Oriental,7.842932,-72.488645,estimated
 e-anillo-vial-oriental-4,Anillo Vial Oriental,7.846378,-72.486145,estimated
 e-anillo-vial-oriental-8,Anillo Vial Oriental,7.923438,-72.480176,estimated
 e-anillo-vial-oriental-9,Anillo Vial Oriental,7.922892,-72.479239,estimated
-e-anillo-vial-oriental-cerca-de-avenida-13-1,Anillo Vial Oriental - Higuerón,7.907124,-72.465842,estimated
-e-anillo-vial-oriental-cerca-de-avenida-13-2,Anillo Vial Oriental - La Alameda,7.908832,-72.466161,estimated
 e-anillo-vial-oriental-cerca-de-avenida-1b-1,Anillo Vial Oriental - Colinas del Salado,7.943020,-72.495199,estimated
 e-anillo-vial-oriental-cerca-de-avenida-1b-2,Anillo Vial Oriental - Colinas del Salado,7.942028,-72.494584,estimated
 e-anillo-vial-oriental-cerca-de-avenida-2-1,Anillo Vial Oriental - Los Azafranes,7.929890,-72.489049,estimated
@@ -23,9 +21,11 @@ e-anillo-vial-oriental-cerca-de-avenida-3-1,Anillo Vial Oriental - Heliópolis,7
 e-anillo-vial-oriental-cerca-de-avenida-3-2,Anillo Vial Oriental - Heliópolis,7.898014,-72.462041,estimated
 e-anillo-vial-oriental-cerca-de-avenida-8-1,Anillo Vial Oriental con Avenida 8,7.920473,-72.476610,estimated
 e-anillo-vial-oriental-cerca-de-avenida-8-2,Anillo Vial Oriental con Avenida 8,7.921518,-72.477565,estimated
-e-anillo-vial-oriental-cerca-de-avenida-8-3,Anillo Vial Oriental con Avenida 8,7.920189,-72.475795,estimated
+e-anillo-vial-oriental-cerca-de-avenida-8-4,Anillo Vial Oriental con Avenida 8,7.919256,-72.474798,estimated
 e-anillo-vial-oriental-cerca-de-avenida-del-rio-1,Anillo Vial Oriental con Avenida del Río,7.924826,-72.481880,estimated
 e-anillo-vial-oriental-cerca-de-avenida-del-rio-2,Anillo Vial Oriental - Vegas del Río,7.925656,-72.482643,estimated
+e-anillo-vial-oriental-cerca-de-calle-10-norte-1,Anillo Vial Oriental - Higuerón,7.907124,-72.465842,estimated
+e-anillo-vial-oriental-cerca-de-calle-12-norte-1,Anillo Vial Oriental - La Alameda,7.908832,-72.466161,estimated
 e-anillo-vial-oriental-cerca-de-calle-14a-1,Anillo Vial Oriental - García Herreros,7.933708,-72.490287,estimated
 e-anillo-vial-oriental-cerca-de-calle-14a-2,Anillo Vial Oriental con Calle 14A,7.934631,-72.490018,estimated
 e-anillo-vial-oriental-cerca-de-calle-1a-norte-1,Anillo Vial Oriental - 13 de Marzo,7.902916,-72.465760,estimated
@@ -33,6 +33,7 @@ e-anillo-vial-oriental-cerca-de-calle-2-1,Anillo Vial Oriental con Calle 2,7.874
 e-anillo-vial-oriental-cerca-de-calle-2-3,Anillo Vial Oriental con Calle 2,7.874175,-72.472550,estimated
 e-anillo-vial-oriental-cerca-de-calle-21-1,Anillo Vial Oriental - Colinas del Salado,7.939099,-72.491644,estimated
 e-anillo-vial-oriental-cerca-de-calle-22-1,Anillo Vial Oriental con Calle 22,7.849694,-72.485512,estimated
+e-anillo-vial-oriental-cerca-de-calle-22-2,Anillo Vial Oriental - Marantá,7.864887,-72.479375,estimated
 e-anillo-vial-oriental-cerca-de-calle-28a-1,Anillo Vial Oriental - Antonio Navarro,7.860465,-72.481614,estimated
 e-anillo-vial-oriental-cerca-de-calle-28a-2,Anillo Vial Oriental - Antonio Navarro,7.861040,-72.481890,estimated
 e-anillo-vial-oriental-cerca-de-calle-31-1,Anillo Vial Oriental - Chaparral,7.833483,-72.492889,estimated
@@ -45,13 +46,12 @@ e-anillo-vial-oriental-cerca-de-calle-4a-norte-1,Anillo Vial Oriental - 13 de Ma
 e-anillo-vial-oriental-cerca-de-calle-8-1,Anillo Vial Oriental - Villa Elisa,7.914460,-72.469162,estimated
 e-anillo-vial-oriental-cerca-de-carrera-19-1,Anillo Vial Oriental con Carrera 19,7.850530,-72.485209,estimated
 e-anillo-vial-oriental-cerca-de-carrera-4a-1,Anillo Vial Oriental - Marantá,7.867174,-72.478988,estimated
-e-anillo-vial-oriental-cerca-de-carrera-5-1,Anillo Vial Oriental - Marantá,7.864887,-72.479375,estimated
-e-anillo-vial-oriental-cerca-de-variante-la-floresta-1,Anillo Vial Oriental - La Invasion,7.839610,-72.491319,estimated
+e-anillo-vial-oriental-cerca-de-variante-la-floresta-1,Anillo Vial Oriental - La Invasión,7.839610,-72.491319,estimated
 e-anillo-vial-oriental-cerca-de-via-bocono-1,Anillo Vial Oriental con Vía Boconó,7.875180,-72.468134,estimated
 e-anillo-vial-oriental-cerca-de-via-bocono-2,Anillo Vial Oriental con Vía Boconó,7.875003,-72.468884,estimated
 e-anillo-vial-oriental-cerca-de-via-los-patios-1,Anillo Vial Oriental - Chaparral,7.832388,-72.493386,estimated
 e-anillo-vial-oriental-con-avenida-7b-1,Anillo Vial Oriental con Avenida 7B,7.916978,-72.472310,estimated
-e-anillo-vial-oriental-con-avenida-7b-2,Anillo Vial Oriental con Avenida 7B,7.917337,-72.472471,estimated
+e-anillo-vial-oriental-con-avenida-7b-3,Anillo Vial Oriental con Avenida 7B,7.916400,-72.471334,estimated
 e-anillo-vial-oriental-con-avenida-del-rio-1,Anillo Vial Oriental con Avenida del Río,7.926368,-72.485409,estimated
 e-anillo-vial-oriental-con-avenida-del-rio-2,Anillo Vial Oriental con Avenida del Río,7.926417,-72.484665,estimated
 e-anillo-vial-oriental-con-avenida-del-rio-3,Anillo Vial Oriental con Avenida del Río,7.928823,-72.487995,estimated
@@ -75,6 +75,7 @@ e-anillo-vial-oriental-con-carrera-6-1,Anillo Vial Oriental con Carrera 6,7.8623
 e-anillo-vial-oriental-con-carrera-6-2,Anillo Vial Oriental con Carrera 6,7.862875,-72.479504,estimated
 e-anillo-vial-oriental-con-glorieta-k8-redoma-el-salado-1,Anillo Vial Oriental con Redoma El Salado,7.911883,-72.467388,estimated
 e-anillo-vial-oriental-con-glorieta-k8-redoma-el-salado-2,Anillo Vial Oriental con Redoma El Salado,7.912598,-72.467927,estimated
+e-anillo-vial-oriental-con-glorieta-k8-redoma-el-salado-3,Anillo Vial Oriental con Redoma El Salado,7.913333,-72.468062,estimated
 e-anillo-vial-oriental-con-via-al-cerro-tasajero-1,Anillo Vial Oriental con Vía al Cerro Tasajero,7.947995,-72.502537,estimated
 e-anillo-vial-oriental-con-via-al-cerro-tasajero-2,Anillo Vial Oriental con Vía al Cerro Tasajero,7.947178,-72.501446,estimated
 e-anillo-vial-oriental-con-via-bocono-1,Anillo Vial Oriental con Vía Boconó,7.876969,-72.463674,estimated
@@ -83,16 +84,26 @@ e-anillo-vial-oriental-con-via-bocono-3,Anillo Vial Oriental con Vía Boconó,7.
 e-autopista-atalaya-1,Autopista Atalaya,7.908346,-72.518163,estimated
 e-autopista-atalaya-cerca-de-calle-23-1,Autopista Atalaya - La Primavera,7.917584,-72.536898,estimated
 e-autopista-atalaya-cerca-de-calle-23-2,Autopista Atalaya - La Primavera,7.920542,-72.539648,estimated
+e-autopista-atalaya-cerca-de-calle-23-5,Autopista Atalaya - La Primavera,7.917681,-72.537133,estimated
+e-autopista-atalaya-cerca-de-calle-23-7,Autopista Atalaya - La Primavera,7.919153,-72.538589,estimated
+e-autopista-atalaya-cerca-de-calle-24-2,Autopista Atalaya - El Progreso,7.920788,-72.539946,estimated
+e-autopista-atalaya-cerca-de-calle-24-4,Autopista Atalaya - El Progreso,7.922077,-72.540921,estimated
 e-autopista-atalaya-con-avenida-11-1,Autopista Atalaya con Avenida 11,7.908804,-72.524171,estimated
-e-autopista-atalaya-con-avenida-19a-1,Autopista Atalaya con Avenida 19A,7.908317,-72.520479,estimated
+e-autopista-atalaya-con-avenida-11-2,Autopista Atalaya con Avenida 11,7.908482,-72.526086,estimated
 e-autopista-atalaya-con-avenida-19a-2,Autopista Atalaya con Avenida 19A,7.908462,-72.519886,estimated
-e-autopista-atalaya-con-avenida-21b-1,Autopista Atalaya con Avenida 21B,7.908675,-72.524419,estimated
+e-autopista-atalaya-con-avenida-20-1,Autopista Atalaya con Avenida 20,7.908438,-72.521779,estimated
 e-autopista-atalaya-con-avenida-25a-1,Autopista Atalaya con Avenida 25A,7.909173,-72.528301,estimated
 e-autopista-atalaya-con-avenida-26-1,Autopista Atalaya con Avenida 26,7.909155,-72.529582,estimated
 e-autopista-atalaya-con-avenida-54-1,Autopista Atalaya con Avenida 54,7.914443,-72.534358,estimated
+e-autopista-atalaya-con-avenida-54-2,Autopista Atalaya con Avenida 54,7.914635,-72.534562,estimated
 e-autopista-atalaya-con-avenida-6-1,Autopista Atalaya con Avenida 6,7.908541,-72.521281,estimated
+e-autopista-atalaya-con-avenida-64-1,Autopista Atalaya con Avenida 64,7.922863,-72.543129,estimated
+e-autopista-atalaya-con-avenida-64-2,Autopista Atalaya con Avenida 64,7.922419,-72.541372,estimated
 e-autopista-atalaya-con-avenida-66-1,Autopista Atalaya con Avenida 66,7.922698,-72.544822,estimated
+e-autopista-atalaya-con-avenida-67-2,Autopista Atalaya con Avenida 67,7.922399,-72.545509,estimated
+e-autopista-atalaya-con-avenida-68-1,Autopista Atalaya con Avenida 68,7.921871,-72.547333,estimated
 e-autopista-atalaya-con-avenida-7-1,Autopista Atalaya con Avenida 7,7.908605,-72.521931,estimated
+e-autopista-atalaya-con-diagonal-santander-2,Autopista Atalaya con Diagonal Santander,7.908090,-72.518319,estimated
 e-autopista-atalaya-con-via-a-ocana-1,Autopista Atalaya con Vía a Ocaña,7.911714,-72.532617,estimated
 e-autopista-atalaya-con-via-a-ocana-2,Autopista Atalaya con Vía a Ocaña,7.911906,-72.532822,estimated
 e-autopista-internacional-1,Autopista Internacional - Mónaco,7.835651,-72.463412,estimated
@@ -120,6 +131,7 @@ e-autopista-internacional-con-avenida-0-1,Autopista Internacional con Avenida 0,
 e-autopista-internacional-con-avenida-0-2,Autopista Internacional con Avenida 0,7.868774,-72.485822,estimated
 e-autopista-internacional-con-calle-10-1,Autopista Internacional con Calle 10,7.860211,-72.479110,estimated
 e-autopista-internacional-con-calle-10-2,Autopista Internacional con Calle 10,7.860768,-72.479746,estimated
+e-autopista-internacional-con-calle-10-4,Autopista Internacional con Calle 10,7.828295,-72.463232,estimated
 e-autopista-internacional-con-calle-11-1,Autopista Internacional con Calle 11,7.827544,-72.462525,estimated
 e-autopista-internacional-con-calle-12-norte-1,Autopista Internacional con Calle 12 Norte,7.848074,-72.471124,estimated
 e-autopista-internacional-con-calle-12-norte-2,Autopista Internacional con Calle 12 Norte,7.848645,-72.471274,estimated
@@ -137,31 +149,62 @@ e-autopista-internacional-con-calle-8-1,Autopista Internacional con Calle 8,7.85
 e-autopista-internacional-con-calle-9-3,Autopista Internacional con Calle 9,7.829288,-72.463257,estimated
 e-autopista-internacional-con-carrera-16-1,Autopista Internacional con Carrera 16,7.824558,-72.460959,estimated
 e-autopista-internacional-con-carrera-1e-1,Autopista Internacional con Carrera 1E,7.824948,-72.461765,estimated
+e-avenida-0-con-calle-0-1,Avenida 0 con Calle 0,7.897852,-72.500123,estimated
+e-avenida-0-con-calle-0-2,Avenida 0 con Calle 0,7.898087,-72.500341,estimated
+e-avenida-0-con-calle-14-1,Avenida 0 con Calle 14,7.883940,-72.497904,estimated
+e-avenida-0-con-calle-3-1,Avenida 0 con Calle 3,7.894882,-72.499564,estimated
+e-avenida-0-con-calle-3-2,Avenida 0 con Calle 3,7.895116,-72.499781,estimated
+e-avenida-0-con-calle-6-1,Avenida 0 con Calle 6,7.891902,-72.499018,estimated
+e-avenida-0-con-calle-6-2,Avenida 0 con Calle 6,7.892137,-72.499218,estimated
+e-avenida-0-con-calle-9-1,Avenida 0 con Calle 9,7.889066,-72.498642,estimated
+e-avenida-1-con-avenida-2-1,Avenida 1 con Avenida 2,7.925204,-72.601957,estimated
 e-avenida-1-con-avenida-3a-1,Avenida 1 con Avenida 3A,7.872630,-72.501149,estimated
 e-avenida-1-con-calle-0-norte-1,Avenida 1 con Calle 0 Norte,7.906168,-72.511874,estimated
+e-avenida-1-con-calle-10-1,Avenida 1 con Calle 10,7.887532,-72.499698,estimated
+e-avenida-1-con-calle-12-1,Avenida 1 con Calle 12,7.885463,-72.499320,estimated
+e-avenida-1-con-calle-12-2,Avenida 1 con Calle 12,7.927314,-72.601331,estimated
+e-avenida-1-con-calle-12-3,Avenida 1 con Calle 12,7.918722,-72.520818,estimated
+e-avenida-1-con-calle-14-1,Avenida 1 con Calle 14,7.883473,-72.498959,estimated
+e-avenida-1-con-calle-16-1,Avenida 1 con Calle 16,7.881433,-72.498581,estimated
+e-avenida-1-con-calle-17-2,Avenida 1 con Calle 17,7.921182,-72.518778,estimated
+e-avenida-1-con-calle-18-1,Avenida 1 con Calle 18,7.879393,-72.498220,estimated
+e-avenida-1-con-calle-2-1,Avenida 1 con Calle 2,7.914235,-72.524514,estimated
+e-avenida-1-con-calle-20-1,Avenida 1 con Calle 20,7.877540,-72.498816,estimated
+e-avenida-1-con-calle-21-1,Avenida 1 con Calle 21,7.876876,-72.499144,estimated
 e-avenida-1-con-calle-22-1,Avenida 1 con Calle 22,7.874852,-72.500004,estimated
 e-avenida-1-con-calle-22-3,Avenida 1 con Calle 22,7.875128,-72.499954,estimated
+e-avenida-1-con-calle-22-6,Avenida 1 con Calle 22,7.923443,-72.516899,estimated
 e-avenida-1-con-calle-25-1,Avenida 1 con Calle 25,7.872500,-72.501101,estimated
 e-avenida-1-con-calle-3-norte-1,Avenida 1 con Calle 3 Norte,7.903870,-72.509705,estimated
 e-avenida-1-con-calle-4-1,Avenida 1 con Calle 4,7.907784,-72.514419,estimated
 e-avenida-1-con-calle-6-1,Avenida 1 con Calle 6,7.890742,-72.464172,estimated
+e-avenida-1-con-calle-7-1,Avenida 1 con Calle 7,7.890553,-72.500250,estimated
+e-avenida-1-con-calle-7-2,Avenida 1 con Calle 7,7.916474,-72.522652,estimated
 e-avenida-1-con-calle-9-1,Avenida 1 con Calle 9,7.888108,-72.464446,estimated
+e-avenida-1-con-calle-9a-1,Avenida 1 con Calle 9A,7.888073,-72.499790,estimated
 e-avenida-1-con-puente-san-rafael-1,Avenida 1 con Puente San Rafael,7.870550,-72.501608,estimated
+e-avenida-1-norte-con-calle-4-1,Avenida 1 Norte con Calle 4,7.946344,-72.506300,estimated
+e-avenida-1-norte-con-calle-7-1,Avenida 1 Norte con Calle 7,7.945855,-72.506989,estimated
 e-avenida-10-cerca-de-avenida-1-1,Avenida 10 - Juana Paula,7.864065,-72.499965,estimated
 e-avenida-10-cerca-de-avenida-1-2,Avenida 10 - Juana Paula,7.864234,-72.499756,estimated
-e-avenida-10-cerca-de-calle-46-1,Avenida 10 - La Palestina,7.851356,-72.503530,estimated
+e-avenida-10-cerca-de-calle-39-1,Avenida 10 con Calle 39,7.848954,-72.504347,estimated
+e-avenida-10-cerca-de-calle-39-3,Avenida 10 con Calle 39,7.849038,-72.504640,estimated
 e-avenida-10-cerca-de-calle-46-2,Avenida 10 - La Palestina,7.850555,-72.503555,estimated
 e-avenida-10-cerca-de-variante-la-floresta-1,Avenida 10 - Santa Clara,7.866815,-72.498526,estimated
 e-avenida-10-con-avenida-1-1,Avenida 10 con Avenida 1,7.856871,-72.501705,estimated
 e-avenida-10-con-avenida-1-2,Avenida 10 con Avenida 1,7.855713,-72.501850,estimated
 e-avenida-10-con-calle-1-1,Avenida 10 con Calle 1,7.861291,-72.500016,estimated
 e-avenida-10-con-calle-1-2,Avenida 10 con Calle 1,7.861401,-72.499756,estimated
+e-avenida-10-con-calle-11-2,Avenida 10 con Calle 11,7.822909,-72.513498,estimated
 e-avenida-10-con-calle-12-1,Avenida 10 con Calle 12,7.823751,-72.513382,estimated
 e-avenida-10-con-calle-14-1,Avenida 10 con Calle 14,7.825620,-72.512759,estimated
+e-avenida-10-con-calle-14-2,Avenida 10 con Calle 14,7.825350,-72.512677,estimated
 e-avenida-10-con-calle-16-1,Avenida 10 con Calle 16,7.827070,-72.512098,estimated
 e-avenida-10-con-calle-17-1,Avenida 10 con Calle 17,7.828029,-72.511959,estimated
-e-avenida-10-con-calle-19-1,Avenida 10 con Calle 19,7.829710,-72.511228,estimated
+e-avenida-10-con-calle-18-1,Avenida 10 con Calle 18,7.828810,-72.511528,estimated
 e-avenida-10-con-calle-19a-1,Avenida 10 con Calle 19A,7.830440,-72.511145,estimated
+e-avenida-10-con-calle-2-1,Avenida 10 con Calle 2,7.894187,-72.510570,estimated
+e-avenida-10-con-calle-20-1,Avenida 10 con Calle 20,7.830721,-72.510883,estimated
 e-avenida-10-con-calle-22-1,Avenida 10 con Calle 22,7.832470,-72.510302,estimated
 e-avenida-10-con-calle-22a-1,Avenida 10 con Calle 22A,7.833190,-72.510241,estimated
 e-avenida-10-con-calle-25-1,Avenida 10 con Calle 25,7.835040,-72.509447,estimated
@@ -169,21 +212,31 @@ e-avenida-10-con-calle-25b-1,Avenida 10 con Calle 25B,7.835930,-72.509312,estima
 e-avenida-10-con-calle-28-1,Avenida 10 con Calle 28,7.837420,-72.508657,estimated
 e-avenida-10-con-calle-29-1,Avenida 10 con Calle 29,7.838670,-72.508412,estimated
 e-avenida-10-con-calle-3-1,Avenida 10 con Calle 3,7.893157,-72.510380,estimated
+e-avenida-10-con-calle-3-2,Avenida 10 con Calle 3,7.896160,-72.530770,estimated
 e-avenida-10-con-calle-31-1,Avenida 10 con Calle 31,7.839999,-72.507775,estimated
-e-avenida-10-con-calle-33-1,Avenida 10 con Calle 33,7.842092,-72.507277,estimated
+e-avenida-10-con-calle-31-2,Avenida 10 con Calle 31,7.840480,-72.507799,estimated
 e-avenida-10-con-calle-33b-1,Avenida 10 con Calle 33B,7.842560,-72.506945,estimated
+e-avenida-10-con-calle-34-1,Avenida 10 con Calle 34,7.843000,-72.506996,estimated
 e-avenida-10-con-calle-35a-1,Avenida 10 con Calle 35A,7.844810,-72.506436,estimated
 e-avenida-10-con-calle-37-1,Avenida 10 con Calle 37,7.845700,-72.505982,estimated
+e-avenida-10-con-calle-38-1,Avenida 10 con Calle 38,7.846540,-72.505715,estimated
 e-avenida-10-con-calle-39-1,Avenida 10 con Calle 39,7.847301,-72.505666,estimated
-e-avenida-10-con-calle-39-2,Avenida 10 con Calle 39,7.848900,-72.504840,estimated
 e-avenida-10-con-calle-39-3,Avenida 10 con Calle 39,7.848205,-72.505153,estimated
+e-avenida-10-con-calle-4-1,Avenida 10 con Calle 4,7.892138,-72.510197,estimated
 e-avenida-10-con-calle-46-1,Avenida 10 con Calle 46,7.854107,-72.502603,estimated
 e-avenida-10-con-calle-46-2,Avenida 10 con Calle 46,7.852951,-72.502766,estimated
+e-avenida-10-con-calle-46-3,Avenida 10 con Calle 46,7.851509,-72.503477,estimated
+e-avenida-10-con-calle-5-1,Avenida 10 con Calle 5,7.891147,-72.510020,estimated
 e-avenida-10-con-calle-52-1,Avenida 10 con Calle 52,7.858740,-72.501081,estimated
 e-avenida-10-con-calle-52-2,Avenida 10 con Calle 52,7.858484,-72.500930,estimated
+e-avenida-10-con-calle-7-1,Avenida 10 con Calle 7,7.889097,-72.509642,estimated
+e-avenida-10-con-calle-8-1,Avenida 10 con Calle 8,7.888097,-72.509459,estimated
 e-avenida-10-con-calle-9-1,Avenida 10 con Calle 9,7.887067,-72.509270,estimated
 e-avenida-10-con-canal-de-bogota-1,Avenida 10 con Canal de Bogotá,7.890300,-72.509864,estimated
 e-avenida-10a-con-calle-10-norte-1,Avenida 10A con Calle 10 Norte,7.908089,-72.468765,estimated
+e-avenida-11-con-calle-11-1,Avenida 11 con Calle 11,7.884593,-72.509779,estimated
+e-avenida-11-con-calle-14-1,Avenida 11 con Calle 14,7.938370,-72.510728,estimated
+e-avenida-11-con-calle-14-2,Avenida 11 con Calle 14,7.881624,-72.509187,estimated
 e-avenida-11-con-calle-22-1,Avenida 11 con Calle 22,7.884120,-72.478712,estimated
 e-avenida-11-con-calle-23-1,Avenida 11 con Calle 23,7.883240,-72.478886,estimated
 e-avenida-11-con-calle-27-1,Avenida 11 con Calle 27,7.881111,-72.479584,estimated
@@ -193,6 +246,10 @@ e-avenida-11-con-calle-32-1,Avenida 11 con Calle 32,7.877342,-72.480767,estimate
 e-avenida-11-con-calle-35-1,Avenida 11 con Calle 35,7.876424,-72.481897,estimated
 e-avenida-11a-con-avenida-11-1,Avenida 11A con Avenida 11,7.895862,-72.470462,estimated
 e-avenida-11a-con-calle-4-1,Avenida 11A con Calle 4,7.893360,-72.470826,estimated
+e-avenida-11a-con-calle-7-1,Avenida 11A con Calle 7,7.894593,-72.475534,estimated
+e-avenida-11a-e-con-calle-10b-norte-1,Avenida 11A Este con Calle 10B Norte,7.910757,-72.492480,estimated
+e-avenida-11f-con-calle-8-1,Avenida 11F con Calle 8,7.892747,-72.476349,estimated
+e-avenida-11f-con-calle-8a-1,Avenida 11F con Calle 8A,7.893003,-72.475851,estimated
 e-avenida-12-con-calle-00-1,Avenida 12 con Calle 00,7.897080,-72.469401,estimated
 e-avenida-12-con-calle-00-2,Avenida 12 con Calle 00,7.896801,-72.469370,estimated
 e-avenida-12-con-calle-1-norte-1,Avenida 12 con Calle 1 Norte,7.901831,-72.469074,estimated
@@ -200,18 +257,34 @@ e-avenida-12-con-calle-10-norte-1,Avenida 12 con Calle 10 Norte,7.907403,-72.467
 e-avenida-12-con-calle-15a-1,Avenida 12 con Calle 15A,7.888560,-72.476449,estimated
 e-avenida-12-con-calle-19-1,Avenida 12 con Calle 19,7.885620,-72.477344,estimated
 e-avenida-12-con-calle-2-1,Avenida 12 con Calle 2,7.893869,-72.469842,estimated
+e-avenida-12-con-calle-2-2,Avenida 12 con Calle 2,7.894259,-72.531600,estimated
+e-avenida-12-con-calle-2-3,Avenida 12 con Calle 2,7.894063,-72.531398,estimated
 e-avenida-12-con-calle-2-norte-1,Avenida 12 con Calle 2 Norte,7.903009,-72.468986,estimated
+e-avenida-12-con-calle-23-1,Avenida 12 con Calle 23,7.882990,-72.478037,estimated
+e-avenida-12-con-calle-24-1,Avenida 12 con Calle 24,7.882680,-72.478213,estimated
+e-avenida-12-con-calle-28-1,Avenida 12 con Calle 28,7.880020,-72.478920,estimated
+e-avenida-12-con-calle-28-2,Avenida 12 con Calle 28,7.880300,-72.478917,estimated
+e-avenida-12-con-calle-32-1,Avenida 12 con Calle 32,7.876941,-72.479795,estimated
+e-avenida-12-con-calle-32-2,Avenida 12 con Calle 32,7.877221,-72.479791,estimated
 e-avenida-12-con-calle-4-1,Avenida 12 con Calle 4,7.900180,-72.469374,estimated
 e-avenida-12-con-calle-4a-norte-1,Avenida 12 con Calle 4A Norte,7.904530,-72.468718,estimated
 e-avenida-12-con-calle-5-1,Avenida 12 con Calle 5,7.899311,-72.468992,estimated
 e-avenida-12-con-calle-6-norte-1,Avenida 12 con Calle 6 Norte,7.905729,-72.468607,estimated
 e-avenida-13-con-avenida-16-1,Avenida 13 con Avenida 16,7.889402,-72.475204,estimated
 e-avenida-13-con-calle-17-1,Avenida 13 con Calle 17,7.886840,-72.475983,estimated
+e-avenida-13a-con-calle-19-1,Avenida 13A con Calle 19,7.877866,-72.511229,estimated
+e-avenida-13a-con-calle-22-1,Avenida 13A con Calle 22,7.875756,-72.511161,estimated
+e-avenida-13a-con-calle-22-2,Avenida 13A con Calle 22,7.876023,-72.511248,estimated
+e-avenida-14e-con-calle-7-norte-1,Avenida 14E con Calle 7 Norte,7.906696,-72.488153,estimated
+e-avenida-14e-con-calle-7a-norte-1,Avenida 14E con Calle 7A Norte,7.906982,-72.488133,estimated
+e-avenida-15-con-calle-15-1,Avenida 15 con Calle 15,7.880013,-72.513320,estimated
+e-avenida-15a-e-con-calle-7c-norte-1,Avenida 15A Este con Calle 7C Norte,7.907836,-72.487491,estimated
 e-avenida-17-con-calle-1-1,Avenida 17 con Calle 1,7.907373,-72.517709,estimated
 e-avenida-17-con-calle-1-2,Avenida 17 con Calle 1,7.907873,-72.517646,estimated
-e-avenida-17-con-calle-14b-1,Avenida 17 con Calle 14B,7.942544,-72.516256,estimated
+e-avenida-17-con-calle-15a-1,Avenida 17 con Calle 15A,7.942959,-72.515636,estimated
 e-avenida-17-con-calle-2-2,Avenida 17 con Calle 2,7.906828,-72.517934,estimated
 e-avenida-17-con-calle-5-1,Avenida 17 con Calle 5,7.891360,-72.472011,estimated
+e-avenida-18-con-calle-9-1,Avenida 18 con Calle 9,7.885300,-72.517336,estimated
 e-avenida-1e-con-calle-27-1,Avenida 1E con Calle 27,7.833420,-72.499624,estimated
 e-avenida-1e-con-calle-30-1,Avenida 1E con Calle 30,7.836220,-72.498906,estimated
 e-avenida-1e-con-calle-30-2,Avenida 1E con Calle 30,7.836500,-72.498921,estimated
@@ -220,49 +293,98 @@ e-avenida-1e-con-calle-33-2,Avenida 1E con Calle 33,7.839364,-72.497844,estimate
 e-avenida-1e-con-calle-35-1,Avenida 1E con Calle 35,7.841281,-72.497404,estimated
 e-avenida-1e-con-calle-35-2,Avenida 1E con Calle 35,7.841000,-72.497402,estimated
 e-avenida-2-cerca-de-avenida-2a-1,Avenida 2 - Los Azafranes,7.927646,-72.493046,estimated
+e-avenida-2-cerca-de-calle-1b-10,Avenida 2 - Zona Franca,7.923328,-72.492926,estimated
+e-avenida-2-cerca-de-calle-1b-11,Avenida 2 - Zona Franca,7.923118,-72.493248,estimated
+e-avenida-2-cerca-de-calle-1b-2,Avenida 2 - Zona Franca,7.923739,-72.492787,estimated
 e-avenida-2-cerca-de-calle-1b-3,Avenida 2 con Calle 1B (Central de Abastos),7.925186,-72.492724,estimated
 e-avenida-2-cerca-de-calle-1b-4,Avenida 2 con Calle 1B (Central de Abastos),7.924708,-72.492887,estimated
 e-avenida-2-cerca-de-calle-1b-6,Avenida 2 con Calle 1B (Central de Abastos),7.925469,-72.492965,estimated
 e-avenida-2-cerca-de-calle-1b-8,Avenida 2 - Los Azafranes,7.926961,-72.493121,estimated
+e-avenida-2-cerca-de-calle-1b-9,Avenida 2 - Los Azafranes,7.926166,-72.493037,estimated
 e-avenida-2-cerca-de-calle-8a-2,Avenida 2 - Los Azafranes,7.928313,-72.492770,estimated
 e-avenida-2-cerca-de-calle-8a-3,Avenida 2 - Los Azafranes,7.928139,-72.492684,estimated
+e-avenida-2-cerca-de-calle-8a-4,Avenida 2 - Los Azafranes,7.928981,-72.492539,estimated
+e-avenida-2-con-avenida-aeropuerto-1,Avenida 2 con Avenida Aeropuerto,7.924030,-72.506719,estimated
 e-avenida-2-con-avenida-libertadores-1,Avenida 2 con Avenida Libertadores,7.918709,-72.494008,estimated
+e-avenida-2-con-avenida-libertadores-2,Avenida 2 con Avenida Libertadores,7.918361,-72.493834,estimated
+e-avenida-2-con-calle-0b-1,Avenida 2 con Calle 0B,7.926169,-72.506001,estimated
+e-avenida-2-con-calle-0b-2,Avenida 2 con Calle 0B,7.925891,-72.506041,estimated
 e-avenida-2-con-calle-10-1,Avenida 2 con Calle 10,7.895710,-72.483397,estimated
+e-avenida-2-con-calle-10-2,Avenida 2 con Calle 10,7.887599,-72.500827,estimated
+e-avenida-2-con-calle-10-3,Avenida 2 con Calle 10,7.933610,-72.504404,estimated
 e-avenida-2-con-calle-11-2,Avenida 2 con Calle 11,7.930961,-72.491751,estimated
 e-avenida-2-con-calle-11-3,Avenida 2 con Calle 11,7.930740,-72.491666,estimated
 e-avenida-2-con-calle-11-5,Avenida 2 con Calle 11,7.886598,-72.500668,estimated
 e-avenida-2-con-calle-12-1,Avenida 2 con Calle 12,7.893970,-72.483756,estimated
+e-avenida-2-con-calle-12-2,Avenida 2 con Calle 12,7.885536,-72.500462,estimated
+e-avenida-2-con-calle-12-3,Avenida 2 con Calle 12,7.934511,-72.504214,estimated
+e-avenida-2-con-calle-12-4,Avenida 2 con Calle 12,7.934790,-72.504235,estimated
 e-avenida-2-con-calle-13-1,Avenida 2 con Calle 13,7.893122,-72.483954,estimated
+e-avenida-2-con-calle-13-2,Avenida 2 con Calle 13 (Parque Colón),7.884598,-72.500287,estimated
 e-avenida-2-con-calle-14-1,Avenida 2 con Calle 14,7.883537,-72.500090,estimated
 e-avenida-2-con-calle-15-1,Avenida 2 con Calle 15,7.891170,-72.484366,estimated
+e-avenida-2-con-calle-15-2,Avenida 2 con Calle 15,7.882517,-72.499909,estimated
+e-avenida-2-con-calle-16-3,Avenida 2 con Calle 16,7.881497,-72.499721,estimated
 e-avenida-2-con-calle-17-1,Avenida 2 con Calle 17,7.880497,-72.499542,estimated
+e-avenida-2-con-calle-17-2,Avenida 2 con Calle 17,7.937310,-72.503500,estimated
+e-avenida-2-con-calle-17-3,Avenida 2 con Calle 17,7.937590,-72.503486,estimated
+e-avenida-2-con-calle-17-4,Avenida 2 con Calle 17,7.889631,-72.484773,estimated
 e-avenida-2-con-calle-18-1,Avenida 2 con Calle 18,7.888821,-72.484974,estimated
-e-avenida-2-con-calle-20-1,Avenida 2 con Calle 20,7.877778,-72.499049,estimated
+e-avenida-2-con-calle-18-2,Avenida 2 con Calle 18,7.879486,-72.499354,estimated
+e-avenida-2-con-calle-19-2,Avenida 2 con Calle 19,7.878657,-72.499200,estimated
+e-avenida-2-con-calle-2-1,Avenida 2 con Calle 2,7.928681,-72.505083,estimated
+e-avenida-2-con-calle-2-2,Avenida 2 con Calle 2,7.928960,-72.505112,estimated
+e-avenida-2-con-calle-20e-1,Avenida 2 con Calle 20E,7.887170,-72.485383,estimated
 e-avenida-2-con-calle-21a-1,Avenida 2 con Calle 21A,7.919731,-72.493525,estimated
+e-avenida-2-con-calle-21a-norte-1,Avenida 2 con Calle 21A Norte,7.917539,-72.494279,estimated
+e-avenida-2-con-calle-21b-1,Avenida 2 con Calle 21B,7.920069,-72.493430,estimated
+e-avenida-2-con-calle-21b-2,Avenida 2 con Calle 21B,7.920136,-72.493588,estimated
+e-avenida-2-con-calle-22-1,Avenida 2 con Calle 22,7.939995,-72.502697,estimated
+e-avenida-2-con-calle-22-3,Avenida 2 con Calle 22,7.940265,-72.502642,estimated
+e-avenida-2-con-calle-22-4,Avenida 2 con Calle 22,7.920389,-72.493340,estimated
+e-avenida-2-con-calle-23-1,Avenida 2 con Calle 23,7.921193,-72.493294,estimated
 e-avenida-2-con-calle-23-2,Avenida 2 con Calle 23,7.922419,-72.492748,estimated
-e-avenida-2-con-calle-23-4,Avenida 2 con Calle 23,7.922881,-72.492607,estimated
-e-avenida-2-con-calle-23-5,Avenida 2 con Calle 23,7.922827,-72.493350,estimated
-e-avenida-2-con-calle-23-6,Avenida 2 con Calle 23,7.921050,-72.493147,estimated
+e-avenida-2-con-calle-23-3,Avenida 2 con Calle 23,7.922070,-72.493116,estimated
+e-avenida-2-con-calle-29-1,Avenida 2 con Calle 29,7.836280,-72.501949,estimated
+e-avenida-2-con-calle-32-1,Avenida 2 con Calle 32,7.839220,-72.501125,estimated
 e-avenida-2-con-calle-34-1,Avenida 2 con Calle 34,7.841160,-72.500530,estimated
+e-avenida-2-con-calle-35-1,Avenida 2 con Calle 35,7.842160,-72.500237,estimated
+e-avenida-2-con-calle-4-1,Avenida 2 con Calle 4,7.930099,-72.504928,estimated
+e-avenida-2-con-calle-6-1,Avenida 2 con Calle 6,7.931350,-72.504754,estimated
+e-avenida-2-con-calle-6-2,Avenida 2 con Calle 6,7.891688,-72.501577,estimated
+e-avenida-2-con-calle-7-1,Avenida 2 con Calle 7,7.931690,-72.504626,estimated
+e-avenida-2-con-calle-7-2,Avenida 2 con Calle 7,7.931969,-72.504657,estimated
+e-avenida-2-con-calle-7-3,Avenida 2 con Calle 7,7.890627,-72.501390,estimated
+e-avenida-2-con-calle-8a-1,Avenida 2 con Calle 8A,7.889146,-72.501111,estimated
 e-avenida-2-con-calle-9-1,Avenida 2 con Calle 9,7.896580,-72.483233,estimated
 e-avenida-2-con-calle-9-2,Avenida 2 con Calle 9,7.888624,-72.500996,estimated
 e-avenida-20-con-calle-17-1,Avenida 20 con Calle 17,7.878678,-72.518075,estimated
+e-avenida-20-con-calle-17a-1,Avenida 20 con Calle 17A,7.945565,-72.516415,estimated
 e-avenida-20-con-calle-19-1,Avenida 20 con Calle 19,7.878141,-72.518356,estimated
 e-avenida-20a-con-avenida-20-1,Avenida 20A con Avenida 20,7.875911,-72.519662,estimated
 e-avenida-20a-con-avenida-22-1,Avenida 20A con Avenida 22,7.873869,-72.521593,estimated
 e-avenida-20a-con-calle-22a-1,Avenida 20A con Calle 22A,7.875126,-72.520086,estimated
 e-avenida-21-con-avenida-kennedy-1,Avenida 21 con Avenida Kennedy,7.905321,-72.523239,estimated
+e-avenida-21-con-calle-12-1,Avenida 21 con Calle 12,7.881800,-72.520225,estimated
+e-avenida-21-con-calle-12-2,Avenida 21 con Calle 12,7.880541,-72.520416,estimated
+e-avenida-21-con-calle-12-3,Avenida 21 con Calle 12,7.882080,-72.520255,estimated
+e-avenida-21-con-calle-17-1,Avenida 21 con Calle 17,7.879150,-72.520835,estimated
 e-avenida-21-con-calle-2-1,Avenida 21 con Calle 2,7.900599,-72.523742,estimated
 e-avenida-21-con-calle-3-norte-2,Avenida 21 con Calle 3 Norte,7.903618,-72.523465,estimated
 e-avenida-21-con-calle-6-1,Avenida 21 con Calle 6,7.903036,-72.523399,estimated
 e-avenida-22-con-calle-10-1,Avenida 22 con Calle 10,7.894193,-72.541066,estimated
+e-avenida-22-con-calle-10-2,Avenida 22 con Calle 10,7.894013,-72.540849,estimated
 e-avenida-22-con-calle-9b-1,Avenida 22 con Calle 9B,7.893667,-72.540587,estimated
+e-avenida-22a-con-calle-2-norte-1,Avenida 22A con Calle 2 Norte,7.903254,-72.526037,estimated
+e-avenida-22a-con-calle-4-norte-1,Avenida 22A con Calle 4 Norte,7.904388,-72.526023,estimated
+e-avenida-24-con-calle-4-1,Avenida 24 con Calle 4,7.911481,-72.526046,estimated
 e-avenida-25-con-calle-18-1,Avenida 25 con Calle 18,7.948088,-72.519520,estimated
 e-avenida-25-con-calle-19-1,Avenida 25 con Calle 19,7.948801,-72.519009,estimated
+e-avenida-25a-con-autopista-atalaya-1,Avenida 25A con Autopista Atalaya,7.909280,-72.528551,estimated
 e-avenida-25a-con-calle-23a-1,Avenida 25A con Calle 23A,7.872808,-72.526390,estimated
 e-avenida-25a-con-calle-29-1,Avenida 25A con Calle 29,7.872010,-72.528281,estimated
 e-avenida-25a-con-calle-30-1,Avenida 25A con Calle 30,7.872007,-72.528519,estimated
-e-avenida-25a-con-calle-6b-norte-1,Avenida 25A con Calle 6B Norte,7.910628,-72.528442,estimated
+e-avenida-25a-con-calle-7-norte-1,Avenida 25A con Calle 7 Norte,7.911548,-72.528370,estimated
 e-avenida-25a-con-calle-7a-norte-1,Avenida 25A con Calle 7A Norte,7.911742,-72.528283,estimated
 e-avenida-26-con-avenida-27-1,Avenida 26 con Avenida 27,7.871144,-72.530662,estimated
 e-avenida-26-con-calle-33-1,Avenida 26 con Calle 33,7.871060,-72.530408,estimated
@@ -270,44 +392,58 @@ e-avenida-26-con-calle-8-norte-1,Avenida 26 con Calle 8 Norte,7.912532,-72.53029
 e-avenida-26b-con-calle-5-norte-1,Avenida 26B con Calle 5 Norte,7.905040,-72.531117,estimated
 e-avenida-27a-con-calle-15a-1,Avenida 27A con Calle 15A,7.892900,-72.545807,estimated
 e-avenida-27a-con-calle-17-1,Avenida 27A con Calle 17,7.893120,-72.546073,estimated
+e-avenida-2e-con-calle-11a-1,Avenida 2E con Calle 11A,7.886412,-72.496102,estimated
 e-avenida-3-con-calle-1-1,Avenida 3 con Calle 1 (Clínica Metropolitana),7.896263,-72.503460,estimated
-e-avenida-3-con-calle-10-1,Avenida 3 con Calle 10,7.895230,-72.482409,estimated
-e-avenida-3-con-calle-11-1,Avenida 3 con Calle 11,7.886153,-72.501550,estimated
-e-avenida-3-con-calle-13-1,Avenida 3 con Calle 13,7.892640,-72.483088,estimated
-e-avenida-3-con-calle-14-1,Avenida 3 con Calle 14,7.883102,-72.500962,estimated
+e-avenida-3-con-calle-12-1,Avenida 3 con Calle 12 (Parque Colón),7.885114,-72.501358,estimated
+e-avenida-3-con-calle-15-1,Avenida 3 con Calle 15,7.882073,-72.500790,estimated
 e-avenida-3-con-calle-16-1,Avenida 3 con Calle 16,7.889929,-72.483763,estimated
 e-avenida-3-con-calle-17-1,Avenida 3 con Calle 17,7.880054,-72.500438,estimated
+e-avenida-3-con-calle-18-1,Avenida 3 con Calle 18,7.879068,-72.500230,estimated
 e-avenida-3-con-calle-20-1,Avenida 3 con Calle 20,7.887341,-72.484442,estimated
 e-avenida-3-con-calle-20-2,Avenida 3 con Calle 20,7.877448,-72.499494,estimated
-e-avenida-3-con-calle-23e-1,Avenida 3 con Calle 23E,7.884063,-72.485611,estimated
+e-avenida-3-con-calle-20e-1,Avenida 3 con Calle 20E,7.885829,-72.485153,estimated
+e-avenida-3-con-calle-23e-1,Avenida 3 con Calle 23E,7.884027,-72.485626,estimated
 e-avenida-3-con-calle-23e-2,Avenida 3 con Calle 23E,7.884169,-72.485721,estimated
+e-avenida-3-con-calle-27-1,Avenida 3 con Calle 27,7.834610,-72.503497,estimated
+e-avenida-3-con-calle-28-1,Avenida 3 con Calle 28,7.835340,-72.503215,estimated
+e-avenida-3-con-calle-31-1,Avenida 3 con Calle 31,7.838221,-72.502368,estimated
 e-avenida-3-con-calle-34-1,Avenida 3 con Calle 34,7.841200,-72.501509,estimated
 e-avenida-3-con-calle-37-1,Avenida 3 con Calle 37,7.844100,-72.500609,estimated
 e-avenida-3-con-calle-5-1,Avenida 3 con Calle 5,7.892203,-72.502701,estimated
 e-avenida-3-con-calle-6-1,Avenida 3 con Calle 6,7.891234,-72.502508,estimated
-e-avenida-3-con-calle-7-1,Avenida 3 con Calle 7,7.897701,-72.481834,estimated
-e-avenida-3-con-calle-8-1,Avenida 3 con Calle 8,7.889153,-72.502090,estimated
+e-avenida-3-con-calle-9-1,Avenida 3 con Calle 9,7.888162,-72.501901,estimated
+e-avenida-3-con-puente-san-luis-1,Avenida 3 con Puente San Luis,7.897966,-72.481825,estimated
+e-avenida-3-con-rotonda-san-mateo-1,Avenida 3 con Rotonda San Mateo,7.883205,-72.486804,estimated
+e-avenida-31-con-calle-17-1,Avenida 31 con Calle 17,7.881815,-72.527492,estimated
 e-avenida-33-con-calle-26-2,Avenida 33 con Calle 26,7.877540,-72.532753,estimated
 e-avenida-33-con-calle-26-3,Avenida 33 con Calle 26,7.877261,-72.532782,estimated
+e-avenida-36-con-calle-30-1,Avenida 36 con Calle 30,7.875772,-72.533817,estimated
 e-avenida-36-con-calle-31-1,Avenida 36 con Calle 31,7.875388,-72.534222,estimated
 e-avenida-3a-con-avenida-1-1,Avenida 3A con Avenida 1,7.872593,-72.501235,estimated
 e-avenida-3a-con-calle-19-1,Avenida 3A con Calle 19,7.877536,-72.500398,estimated
 e-avenida-3a-con-calle-23-1,Avenida 3A con Calle 23,7.875031,-72.501136,estimated
+e-avenida-3a-con-calle-23-2,Avenida 3A con Calle 23,7.874750,-72.501145,estimated
+e-avenida-3a-con-calle-25-1,Avenida 3A con Calle 25,7.873500,-72.501564,estimated
 e-avenida-4-con-avenida-libertadores-1,Avenida 4 con Avenida Libertadores,7.919741,-72.496649,estimated
 e-avenida-4-con-calle-10-1,Avenida 4 con Calle 10,7.895400,-72.481706,estimated
 e-avenida-4-con-calle-10-norte-1,Avenida 4 con Calle 10 Norte,7.909560,-72.499656,estimated
 e-avenida-4-con-calle-12-norte-1,Avenida 4 con Calle 12 Norte,7.911260,-72.499239,estimated
 e-avenida-4-con-calle-12a-norte-1,Avenida 4 con Calle 12A Norte,7.912390,-72.498845,estimated
 e-avenida-4-con-calle-13-1,Avenida 4 con Calle 13,7.892600,-72.482282,estimated
+e-avenida-4-con-calle-14-1,Avenida 4 con Calle 14,7.883177,-72.502090,estimated
 e-avenida-4-con-calle-16-norte-1,Avenida 4 con Calle 16 Norte,7.914460,-72.498319,estimated
 e-avenida-4-con-calle-17-1,Avenida 4 con Calle 17,7.880136,-72.501500,estimated
 e-avenida-4-con-calle-17-norte-1,Avenida 4 con Calle 17 Norte,7.915000,-72.498100,estimated
-e-avenida-4-con-calle-21-norte-1,Avenida 4 con Calle 21 Norte,7.917730,-72.497314,estimated
-e-avenida-4-con-calle-27-1,Avenida 4 con Calle 27,7.834910,-72.504478,estimated
-e-avenida-4-con-calle-30-1,Avenida 4 con Calle 30,7.837920,-72.503609,estimated
+e-avenida-4-con-calle-19a-norte-1,Avenida 4 con Calle 19A Norte,7.916520,-72.497663,estimated
+e-avenida-4-con-calle-20-norte-1,Avenida 4 con Calle 20 Norte,7.916880,-72.497568,estimated
+e-avenida-4-con-calle-21-1,Avenida 4 con Calle 21,7.830410,-72.505804,estimated
+e-avenida-4-con-calle-22-1,Avenida 4 con Calle 22,7.830740,-72.505625,estimated
+e-avenida-4-con-calle-24-1,Avenida 4 con Calle 24,7.832970,-72.505056,estimated
+e-avenida-4-con-calle-25-1,Avenida 4 con Calle 25,7.833670,-72.504774,estimated
+e-avenida-4-con-calle-28-1,Avenida 4 con Calle 28,7.835900,-72.504198,estimated
+e-avenida-4-con-calle-31-1,Avenida 4 con Calle 31,7.838820,-72.503339,estimated
 e-avenida-4-con-calle-34-1,Avenida 4 con Calle 34,7.841790,-72.502480,estimated
 e-avenida-4-con-calle-36-1,Avenida 4 con Calle 36,7.843710,-72.501909,estimated
-e-avenida-4-con-calle-37-1,Avenida 4 con Calle 37,7.844701,-72.501610,estimated
 e-avenida-4-con-calle-4-1,Avenida 4 con Calle 4,7.893317,-72.504019,estimated
 e-avenida-4-con-calle-6-1,Avenida 4 con Calle 6,7.891287,-72.503630,estimated
 e-avenida-4-con-calle-7-2,Avenida 4 con Calle 7,7.897730,-72.480985,estimated
@@ -323,14 +459,15 @@ e-avenida-49-con-calle-10-1,Avenida 49 con Calle 10,7.905407,-72.539896,estimate
 e-avenida-4a-con-calle-11-1,Avenida 4A con Calle 11,7.887617,-72.466940,estimated
 e-avenida-4a-con-calle-9-1,Avenida 4A con Calle 9,7.888043,-72.466850,estimated
 e-avenida-4e-con-calle-11-1,Avenida 4E con Calle 11,7.888653,-72.494650,estimated
-e-avenida-5-cerca-de-avenida-6-1,Avenida 5 - La Ínsula,7.924643,-72.499882,estimated
-e-avenida-5-cerca-de-avenida-el-salado-1,Avenida 5 con Avenida El Salado (CAI Redoma Aeropuerto),7.921884,-72.500809,estimated
+e-avenida-4e-con-calle-9-1,Avenida 4E con Calle 9,7.889961,-72.494567,estimated
+e-avenida-5-cerca-de-avenida-el-salado-2,Avenida 5 - Barrio Panamericano,7.922813,-72.500499,estimated
 e-avenida-5-cerca-de-calle-1-1,Avenida 5 - La Ínsula,7.923102,-72.500323,estimated
 e-avenida-5-con-avenida-26-1,Avenida 5 con Avenida 26,7.914316,-72.530035,estimated
 e-avenida-5-con-avenida-26-2,Avenida 5 con Avenida 26,7.915044,-72.529353,estimated
 e-avenida-5-con-avenida-3-1,Avenida 5 con Avenida 3,7.926920,-72.498874,estimated
 e-avenida-5-con-avenida-3-2,Avenida 5 con Avenida 3,7.847995,-72.518523,estimated
 e-avenida-5-con-avenida-3-3,Avenida 5 con Avenida 3,7.848332,-72.517696,estimated
+e-avenida-5-con-avenida-3-4,Avenida 5 con Avenida 3,7.925596,-72.499525,estimated
 e-avenida-5-con-avenida-5a-1,Avenida 5 con Avenida 5A,7.844460,-72.522008,estimated
 e-avenida-5-con-calle-1-1,Avenida 5 con Calle 1,7.916709,-72.527995,estimated
 e-avenida-5-con-calle-1-norte-1,Avenida 5 con Calle 1 Norte,7.898100,-72.504577,estimated
@@ -338,32 +475,53 @@ e-avenida-5-con-calle-10-1,Avenida 5 con Calle 10,7.920858,-72.524501,estimated
 e-avenida-5-con-calle-11-1,Avenida 5 con Calle 11,7.893940,-72.481026,estimated
 e-avenida-5-con-calle-11-2,Avenida 5 con Calle 11,7.846452,-72.521023,estimated
 e-avenida-5-con-calle-12-1,Avenida 5 con Calle 12,7.921746,-72.523758,estimated
-e-avenida-5-con-calle-13-1,Avenida 5 con Calle 13,7.921895,-72.523533,estimated
+e-avenida-5-con-calle-12-2,Avenida 5 con Calle 12,7.921492,-72.523879,estimated
 e-avenida-5-con-calle-13-2,Avenida 5 con Calle 13,7.846867,-72.520675,estimated
-e-avenida-5-con-calle-15-1,Avenida 5 con Calle 15,7.923016,-72.522669,estimated
-e-avenida-5-con-calle-16-1,Avenida 5 con Calle 16,7.880704,-72.502638,estimated
+e-avenida-5-con-calle-13-3,Avenida 5 con Calle 13,7.922149,-72.523412,estimated
+e-avenida-5-con-calle-14-1,Avenida 5 con Calle 14,7.922579,-72.523042,estimated
+e-avenida-5-con-calle-14-2,Avenida 5 con Calle 14,7.882733,-72.503010,estimated
+e-avenida-5-con-calle-16-2,Avenida 5 con Calle 16,7.923468,-72.522282,estimated
 e-avenida-5-con-calle-17-1,Avenida 5 con Calle 17,7.923913,-72.521902,estimated
-e-avenida-5-con-calle-18-1,Avenida 5 con Calle 18,7.924107,-72.521618,estimated
+e-avenida-5-con-calle-17-2,Avenida 5 con Calle 17,7.923662,-72.522028,estimated
+e-avenida-5-con-calle-17-3,Avenida 5 con Calle 17,7.879695,-72.502434,estimated
+e-avenida-5-con-calle-18-2,Avenida 5 con Calle 18,7.924360,-72.521496,estimated
+e-avenida-5-con-calle-19a-1,Avenida 5 con Calle 19A,7.933498,-72.495924,estimated
+e-avenida-5-con-calle-1a-1,Avenida 5 con Calle 1A,7.896039,-72.505109,estimated
 e-avenida-5-con-calle-2-1,Avenida 5 con Calle 2,7.901300,-72.477618,estimated
 e-avenida-5-con-calle-2-2,Avenida 5 con Calle 2,7.917194,-72.527605,estimated
-e-avenida-5-con-calle-2-3,Avenida 5 con Calle 2,7.927338,-72.498775,estimated
+e-avenida-5-con-calle-2-4,Avenida 5 con Calle 2,7.916941,-72.527725,estimated
 e-avenida-5-con-calle-2-norte-1,Avenida 5 con Calle 2 Norte (SENA),7.900259,-72.503968,estimated
 e-avenida-5-con-calle-20-1,Avenida 5 con Calle 20,7.925287,-72.520780,estimated
+e-avenida-5-con-calle-21-1,Avenida 5 con Calle 21,7.925738,-72.520403,estimated
+e-avenida-5-con-calle-21-2,Avenida 5 con Calle 21,7.876432,-72.501843,estimated
 e-avenida-5-con-calle-22-1,Avenida 5 con Calle 22,7.926206,-72.520019,estimated
-e-avenida-5-con-calle-23-1,Avenida 5 con Calle 23,7.926384,-72.519771,estimated
-e-avenida-5-con-calle-3-1,Avenida 5 con Calle 3,7.917326,-72.527385,estimated
+e-avenida-5-con-calle-22-2,Avenida 5 con Calle 22,7.925952,-72.520137,estimated
+e-avenida-5-con-calle-24-1,Avenida 5 con Calle 24,7.927107,-72.519241,estimated
+e-avenida-5-con-calle-26-1,Avenida 5 con Calle 26,7.927790,-72.518604,estimated
+e-avenida-5-con-calle-29-1,Avenida 5 con Calle 29,7.929417,-72.517350,estimated
 e-avenida-5-con-calle-3-2,Avenida 5 con Calle 3,7.928012,-72.498375,estimated
+e-avenida-5-con-calle-3-3,Avenida 5 con Calle 3,7.928289,-72.498332,estimated
+e-avenida-5-con-calle-30-1,Avenida 5 con Calle 30,7.930032,-72.516748,estimated
+e-avenida-5-con-calle-30-2,Avenida 5 con Calle 30,7.837930,-72.504591,estimated
+e-avenida-5-con-calle-30-3,Avenida 5 con Calle 30,7.838220,-72.504600,estimated
+e-avenida-5-con-calle-33-1,Avenida 5 con Calle 33,7.840760,-72.503736,estimated
+e-avenida-5-con-calle-33-2,Avenida 5 con Calle 33,7.841040,-72.503729,estimated
+e-avenida-5-con-calle-36-1,Avenida 5 con Calle 36,7.843710,-72.502882,estimated
+e-avenida-5-con-calle-36-2,Avenida 5 con Calle 36,7.843990,-72.502875,estimated
 e-avenida-5-con-calle-4-1,Avenida 5 con Calle 4,7.840364,-72.521197,estimated
 e-avenida-5-con-calle-5-1,Avenida 5 con Calle 5,7.899073,-72.479348,estimated
 e-avenida-5-con-calle-5-2,Avenida 5 con Calle 5,7.899317,-72.479210,estimated
 e-avenida-5-con-calle-5-3,Avenida 5 con Calle 5,7.918468,-72.526511,estimated
 e-avenida-5-con-calle-5-4,Avenida 5 con Calle 5,7.840907,-72.521253,estimated
 e-avenida-5-con-calle-5-norte-1,Avenida 5 con Calle 5 Norte,7.903299,-72.503159,estimated
-e-avenida-5-con-calle-7-1,Avenida 5 con Calle 7,7.919506,-72.525649,estimated
+e-avenida-5-con-calle-6-1,Avenida 5 con Calle 6,7.918955,-72.526108,estimated
 e-avenida-5-con-calle-7-2,Avenida 5 con Calle 7,7.843031,-72.521841,estimated
+e-avenida-5-con-calle-7-3,Avenida 5 con Calle 7,7.919252,-72.525769,estimated
 e-avenida-5-con-calle-8-1,Avenida 5 con Calle 8,7.896460,-72.480427,estimated
-e-avenida-5-con-calle-8-2,Avenida 5 con Calle 8,7.919704,-72.525381,estimated
 e-avenida-5-con-calle-8-3,Avenida 5 con Calle 8,7.930544,-72.497253,estimated
+e-avenida-5-con-calle-8-4,Avenida 5 con Calle 8,7.930818,-72.497197,estimated
+e-avenida-5-con-calle-8-5,Avenida 5 con Calle 8,7.919958,-72.525262,estimated
+e-avenida-5-con-calle-9-1,Avenida 5 con Calle 9,7.920396,-72.524898,estimated
 e-avenida-5-este-con-calle-1-norte-1,Avenida 5 Este con Calle 1 Norte,7.889222,-72.543058,estimated
 e-avenida-5-este-con-calle-2-norte-1,Avenida 5 Este con Calle 2 Norte,7.890059,-72.543056,estimated
 e-avenida-5-este-con-calle-2-norte-2,Avenida 5 Este con Calle 2 Norte,7.890321,-72.543159,estimated
@@ -379,33 +537,52 @@ e-avenida-5d-este-con-calle-1-norte-1,Avenida 5D Este con Calle 1 Norte,7.889248
 e-avenida-5e-con-calle-28-1,Avenida 5E con Calle 28,7.833240,-72.495698,estimated
 e-avenida-5e-con-calle-32b-1,Avenida 5E con Calle 32B,7.838130,-72.495272,estimated
 e-avenida-5e-con-calle-32b-2,Avenida 5E con Calle 32B,7.837850,-72.495275,estimated
-e-avenida-6-con-calle-0-1,Avenida 6 con Calle 0,7.898051,-72.506132,estimated
+e-avenida-6-con-calle-1-norte-1,Avenida 6 con Calle 1 Norte,7.898711,-72.505953,estimated
+e-avenida-6-con-calle-10-1,Avenida 6 con Calle 10,7.886847,-72.504952,estimated
+e-avenida-6-con-calle-13-1,Avenida 6 con Calle 13,7.883786,-72.504391,estimated
 e-avenida-6-con-calle-14-1,Avenida 6 con Calle 14,7.882796,-72.504194,estimated
-e-avenida-6-con-calle-2-norte-1,Avenida 6 con Calle 2 Norte,7.900931,-72.505351,estimated
+e-avenida-6-con-calle-15-1,Avenida 6 con Calle 15,7.881736,-72.503982,estimated
+e-avenida-6-con-calle-16a-1,Avenida 6 con Calle 16A,7.879877,-72.503659,estimated
+e-avenida-6-con-calle-20a-1,Avenida 6 con Calle 20A,7.877187,-72.503219,estimated
+e-avenida-6-con-calle-2a-norte-1,Avenida 6 con Calle 2A Norte,7.901380,-72.505229,estimated
 e-avenida-6-con-calle-4-1,Avenida 6 con Calle 4,7.892916,-72.506101,estimated
 e-avenida-6-con-calle-4a-norte-1,Avenida 6 con Calle 4A Norte,7.903450,-72.504684,estimated
 e-avenida-6-con-calle-6-1,Avenida 6 con Calle 6,7.890878,-72.505738,estimated
+e-avenida-6a-con-calle-1-norte-1,Avenida 6A con Calle 1 Norte,7.898580,-72.506547,estimated
+e-avenida-6a-con-calle-6-norte-1,Avenida 6A con Calle 6 Norte,7.904549,-72.503849,estimated
 e-avenida-7-con-avenida-8-1,Avenida 7 con Avenida 8,7.936559,-72.519599,estimated
+e-avenida-7-con-avenida-de-las-americas-1,Avenida 7 con Avenida de Las Américas,7.914753,-72.516001,estimated
 e-avenida-7-con-calle-1-1,Avenida 7 con Calle 1,7.931470,-72.519486,estimated
+e-avenida-7-con-calle-1-2,Avenida 7 con Calle 1,7.931749,-72.519522,estimated
 e-avenida-7-con-calle-10-1,Avenida 7 con Calle 10,7.886393,-72.505877,estimated
+e-avenida-7-con-calle-11-1,Avenida 7 con Calle 11,7.885362,-72.505692,estimated
+e-avenida-7-con-calle-12-1,Avenida 7 con Calle 12,7.884354,-72.505517,estimated
 e-avenida-7-con-calle-13-1,Avenida 7 con Calle 13,7.883333,-72.505310,estimated
+e-avenida-7-con-calle-13-2,Avenida 7 con Calle 13,7.936862,-72.507978,estimated
+e-avenida-7-con-calle-14-1,Avenida 7 con Calle 14,7.882352,-72.505133,estimated
+e-avenida-7-con-calle-17-1,Avenida 7 con Calle 17,7.879299,-72.504609,estimated
 e-avenida-7-con-calle-2-1,Avenida 7 con Calle 2,7.932340,-72.519455,estimated
+e-avenida-7-con-calle-2-2,Avenida 7 con Calle 2,7.932061,-72.519418,estimated
+e-avenida-7-con-calle-23-1,Avenida 7 con Calle 23,7.874816,-72.503816,estimated
 e-avenida-7-con-calle-26-1,Avenida 7 con Calle 26,7.929452,-72.520211,estimated
-e-avenida-7-con-calle-29-1,Avenida 7 con Calle 29,7.930940,-72.519644,estimated
 e-avenida-7-con-calle-3-1,Avenida 7 con Calle 3,7.893473,-72.507209,estimated
 e-avenida-7-con-calle-3-norte-1,Avenida 7 con Calle 3 Norte,7.905073,-72.472718,estimated
+e-avenida-7-con-calle-4-1,Avenida 7 con Calle 4,7.892463,-72.507027,estimated
 e-avenida-7-con-calle-5-1,Avenida 7 con Calle 5 (Parque Antonia Santos),7.891421,-72.506844,estimated
 e-avenida-7-con-calle-5-2,Avenida 7 con Calle 5,7.934120,-72.519159,estimated
 e-avenida-7-con-calle-6-1,Avenida 7 con Calle 6,7.934430,-72.519021,estimated
 e-avenida-7-con-calle-7-1,Avenida 7 con Calle 7,7.935298,-72.518974,estimated
 e-avenida-7-con-calle-7-2,Avenida 7 con Calle 7,7.889414,-72.506459,estimated
+e-avenida-7-con-calle-9-1,Avenida 7 con Calle 9,7.887384,-72.506068,estimated
 e-avenida-8-con-avenida-7-1,Avenida 8 con Avenida 7,7.936741,-72.519770,estimated
 e-avenida-8-con-avenida-aeropuerto-1,Avenida 8 con Avenida Aeropuerto,7.896070,-72.508780,estimated
 e-avenida-8-con-avenida-aeropuerto-2,Avenida 8 con Avenida Aeropuerto,7.896841,-72.508927,estimated
 e-avenida-8-con-calle-10-2,Avenida 8 con Calle 10,7.937689,-72.520349,estimated
 e-avenida-8-con-calle-10-3,Avenida 8 con Calle 10 (Catedral de San Antonio),7.886437,-72.507029,estimated
+e-avenida-8-con-calle-11-1,Avenida 8 con Calle 11,7.885417,-72.506838,estimated
 e-avenida-8-con-calle-12-1,Avenida 8 con Calle 12,7.938888,-72.520874,estimated
 e-avenida-8-con-calle-12-2,Avenida 8 con Calle 12,7.938669,-72.520694,estimated
+e-avenida-8-con-calle-12-3,Avenida 8 con Calle 12,7.884417,-72.506651,estimated
 e-avenida-8-con-calle-13-1,Avenida 8 con Calle 13,7.892070,-72.479086,estimated
 e-avenida-8-con-calle-13-2,Avenida 8 con Calle 13,7.891790,-72.479098,estimated
 e-avenida-8-con-calle-13-5,Avenida 8 con Calle 13,7.883385,-72.506444,estimated
@@ -418,51 +595,80 @@ e-avenida-8-con-canal-de-bogota-1,Avenida 8 con Canal de Bogotá,7.891129,-72.50
 e-avenida-9-con-avenida-10a-1,Avenida 9 con Avenida 10A,7.906963,-72.469233,estimated
 e-avenida-9-con-avenida-11-1,Avenida 9 con Avenida 11,7.905666,-72.469994,estimated
 e-avenida-9-con-calle-10-1,Avenida 9 con Calle 10,7.885993,-72.507949,estimated
+e-avenida-9-con-calle-13-s-1,Avenida 9 con Calle 13 Sur,7.803535,-72.517758,estimated
+e-avenida-9-con-calle-13-s-2,Avenida 9 con Calle 13 Sur,7.803767,-72.517917,estimated
+e-avenida-9-con-calle-18-1,Avenida 9 con Calle 18,7.877994,-72.506459,estimated
 e-avenida-9-con-calle-2-norte-1,Avenida 9 con Calle 2 Norte,7.903384,-72.471499,estimated
 e-avenida-9-con-calle-3-1,Avenida 9 con Calle 3,7.896620,-72.530052,estimated
 e-avenida-9-con-calle-3-2,Avenida 9 con Calle 3,7.896802,-72.530266,estimated
 e-avenida-9-con-calle-4-norte-1,Avenida 9 con Calle 4 Norte,7.904387,-72.470766,estimated
+e-avenida-9-con-calle-6-1,Avenida 9 con Calle 6,7.897998,-72.531004,estimated
 e-avenida-9-con-calle-7-1,Avenida 9 con Calle 7,7.889033,-72.508490,estimated
-e-avenida-9-con-calle-8-1,Avenida 9 con Calle 8,7.898918,-72.531634,estimated
+e-avenida-9-con-calle-7-3,Avenida 9 con Calle 7,7.898460,-72.531321,estimated
 e-avenida-9-con-calle-8-2,Avenida 9 con Calle 8,7.899100,-72.531849,estimated
-e-avenida-9c-con-calle-20-sur-1,Avenida 9C con Calle 20 Sur,7.795828,-72.518031,estimated
+e-avenida-9b-con-calle-17a-sur-1,Avenida 9B con Calle 17A Sur,7.799100,-72.520874,estimated
 e-avenida-9e-con-calle-0-1,Avenida 9E con Calle 0,7.898255,-72.492486,estimated
 e-avenida-9e-con-calle-0a-norte-1,Avenida 9E con Calle 0A Norte,7.898714,-72.492417,estimated
 e-avenida-9e-con-calle-2a-norte-1,Avenida 9E con Calle 2A Norte,7.900886,-72.492890,estimated
 e-avenida-9e-con-calle-4-1,Avenida 9E con Calle 4,7.895953,-72.491900,estimated
 e-avenida-9e-con-calle-4-norte-1,Avenida 9E con Calle 4 Norte,7.901524,-72.492738,estimated
 e-avenida-9e-con-calle-6-1,Avenida 9E con Calle 6,7.894857,-72.491840,estimated
+e-avenida-9f-con-avenida-2-1,Avenida 9F con Avenida 2,7.802970,-72.518987,estimated
+e-avenida-9f-con-calle-15b-sur-1,Avenida 9F con Calle 15B Sur,7.801338,-72.519470,estimated
 e-avenida-9f-con-calle-16b-s-1,Avenida 9F con Calle 16B Sur,7.801180,-72.519615,estimated
 e-avenida-aeropuerto-cerca-de-calle-11a-norte-1,Avenida Aeropuerto - Colinas de la Victoria,7.911677,-72.503583,estimated
-e-avenida-aeropuerto-cerca-de-calle-11a-norte-3,Avenida Aeropuerto - Colinas de la Victoria,7.912369,-72.503733,estimated
+e-avenida-aeropuerto-cerca-de-calle-11a-norte-2,Avenida Aeropuerto - Carlos García Lozada,7.912881,-72.503527,estimated
+e-avenida-aeropuerto-cerca-de-calle-11a-norte-3,Avenida Aeropuerto - Colinas de la Victoria,7.911117,-72.503602,estimated
+e-avenida-aeropuerto-cerca-de-calle-11a-norte-4,Avenida Aeropuerto - Colinas de la Victoria,7.912222,-72.503669,estimated
+e-avenida-aeropuerto-cerca-de-calle-11a-norte-5,Avenida Aeropuerto - Colinas de la Victoria,7.911484,-72.503841,estimated
+e-avenida-aeropuerto-con-avenida-1-1,Avenida Aeropuerto con Avenida 1,7.923751,-72.506071,estimated
 e-avenida-aeropuerto-con-avenida-8-2,Avenida Aeropuerto con Avenida 8,7.910805,-72.504009,estimated
 e-avenida-aeropuerto-con-avenida-8-3,Avenida Aeropuerto con Avenida 8,7.909232,-72.504479,estimated
 e-avenida-aeropuerto-con-avenida-de-las-americas-1,Avenida Aeropuerto con Avenida de Las Américas,7.922932,-72.504199,estimated
+e-avenida-aeropuerto-con-avenida-de-las-americas-2,Avenida Aeropuerto con Avenida de Las Américas,7.922868,-72.504470,estimated
 e-avenida-aeropuerto-con-avenida-libertadores-1,Avenida Aeropuerto con Avenida Libertadores,7.922393,-72.503379,estimated
 e-avenida-aeropuerto-con-avenida-sevilla-1,Avenida Aeropuerto con Avenida Sevilla,7.898490,-72.507271,estimated
+e-avenida-aeropuerto-con-avenida-sevilla-2,Avenida Aeropuerto con Avenida Sevilla,7.906431,-72.505404,estimated
 e-avenida-aeropuerto-con-calle-16-norte-1,Avenida Aeropuerto con Calle 16 Norte,7.914488,-72.502911,estimated
 e-avenida-aeropuerto-con-calle-16-norte-2,Avenida Aeropuerto con Calle 16 Norte,7.913719,-72.503340,estimated
 e-avenida-aeropuerto-con-calle-16-norte-3,Avenida Aeropuerto con Calle 16 Norte,7.915683,-72.502902,estimated
 e-avenida-aeropuerto-con-calle-16f-norte-1,Avenida Aeropuerto con Calle 16F Norte,7.915430,-72.503043,estimated
+e-avenida-aeropuerto-con-calle-16f-norte-2,Avenida Aeropuerto con Calle 16F Norte,7.915056,-72.503044,estimated
 e-avenida-aeropuerto-con-calle-18-norte-1,Avenida Aeropuerto con Calle 18 Norte,7.917720,-72.502495,estimated
+e-avenida-aeropuerto-con-calle-18-norte-2,Avenida Aeropuerto con Calle 18 Norte,7.917240,-72.502177,estimated
+e-avenida-aeropuerto-con-calle-18-norte-3,Avenida Aeropuerto con Calle 18 Norte,7.917087,-72.502555,estimated
 e-avenida-aeropuerto-con-calle-1a-norte-1,Avenida Aeropuerto con Calle 1A Norte,7.899510,-72.507844,estimated
-e-avenida-aeropuerto-con-calle-20-norte-1,Avenida Aeropuerto con Calle 20 Norte,7.918210,-72.502036,estimated
-e-avenida-aeropuerto-con-calle-20-norte-2,Avenida Aeropuerto con Calle 20 Norte,7.919541,-72.501966,estimated
-e-avenida-aeropuerto-con-calle-23b-norte-1,Avenida Aeropuerto con Calle 23B Norte,7.920899,-72.501429,estimated
+e-avenida-aeropuerto-con-calle-1b-norte-1,Avenida Aeropuerto con Calle 1B Norte,7.899860,-72.506793,estimated
+e-avenida-aeropuerto-con-calle-2-norte-1,Avenida Aeropuerto con Calle 2 Norte,7.900970,-72.506471,estimated
+e-avenida-aeropuerto-con-calle-20-norte-3,Avenida Aeropuerto con Calle 20 Norte,7.919088,-72.502073,estimated
+e-avenida-aeropuerto-con-calle-22-norte-1,Avenida Aeropuerto con Calle 22 Norte,7.919760,-72.501615,estimated
+e-avenida-aeropuerto-con-calle-22-norte-2,Avenida Aeropuerto con Calle 22 Norte,7.919882,-72.501886,estimated
+e-avenida-aeropuerto-con-calle-23b-norte-2,Avenida Aeropuerto con Calle 23B Norte (CAI Redoma Aeropuerto),7.921255,-72.501586,estimated
 e-avenida-aeropuerto-con-calle-2b-norte-1,Avenida Aeropuerto con Calle 2B Norte,7.901911,-72.507032,estimated
+e-avenida-aeropuerto-con-calle-4-norte-1,Avenida Aeropuerto con Calle 4 Norte,7.902990,-72.505892,estimated
 e-avenida-aeropuerto-con-calle-5-norte-1,Avenida Aeropuerto con Calle 5 Norte,7.903899,-72.506338,estimated
 e-avenida-aeropuerto-con-calle-7-norte-1,Avenida Aeropuerto con Calle 7 Norte,7.906360,-72.505525,estimated
+e-avenida-aeropuerto-con-calle-7-norte-2,Avenida Aeropuerto con Calle 7 Norte,7.906090,-72.505011,estimated
 e-avenida-aeropuerto-con-calle-7a-1,Avenida Aeropuerto con Calle 7A,7.907952,-72.504898,estimated
-e-avenida-aeropuerto-con-calle-8-norte-1,Avenida Aeropuerto con Calle 8 Norte,7.908793,-72.504338,estimated
+e-avenida-aeropuerto-con-calle-8-norte-2,Avenida Aeropuerto con Calle 8 Norte,7.908380,-72.504364,estimated
+e-avenida-calle-13-con-avenida-1e-1,Calle 13 con Avenida 1E,7.884935,-72.497516,estimated
+e-avenida-calle-13-con-avenida-2e-1,Calle 13 con Avenida 2E,7.885392,-72.495833,estimated
 e-avenida-calle-4-norte-con-avenida-14e-1,Calle 4 Norte con Avenida 14E,7.903069,-72.489623,estimated
-e-avenida-calle-4-norte-con-avenida-14e-2,Calle 4 Norte con Avenida 14E,7.903416,-72.488870,estimated
+e-avenida-calle-4-norte-con-avenida-14e-4,Calle 4 Norte con Avenida 14E,7.903611,-72.487793,estimated
+e-avenida-calle-4-norte-con-avenida-guaimaral-1,Calle 4 Norte con Avenida Guaimaral,7.902960,-72.491283,estimated
 e-avenida-calle-4-norte-con-avenida-libertadores-1,Calle 4 Norte con Avenida Libertadores,7.903742,-72.486207,estimated
 e-avenida-calle-5a-norte-con-avenida-10a-e-1,Calle 5A Norte con Avenida 10A Este,7.903344,-72.492339,estimated
 e-avenida-de-la-gran-colombia-con-avenida-12e-1,Avenida de La Gran Colombia con Avenida 12E,7.895465,-72.488167,estimated
 e-avenida-de-la-gran-colombia-con-avenida-4e-1,Avenida de La Gran Colombia con Avenida 4E,7.891331,-72.494228,estimated
 e-avenida-de-la-gran-colombia-con-avenida-4e-2,Avenida de La Gran Colombia con Avenida 4E,7.890947,-72.495020,estimated
+e-avenida-de-la-gran-colombia-con-avenida-4e-3,Avenida de La Gran Colombia con Avenida 4E,7.890674,-72.495141,estimated
+e-avenida-de-la-gran-colombia-con-avenida-5e-1,Avenida de La Gran Colombia con Avenida 5E,7.892138,-72.493380,estimated
+e-avenida-de-la-gran-colombia-con-avenida-5e-2,Avenida de La Gran Colombia con Avenida 5E,7.891842,-72.493549,estimated
 e-avenida-de-la-gran-colombia-con-avenida-7e-1,Avenida de La Gran Colombia con Avenida 7E,7.892658,-72.492650,estimated
 e-avenida-de-la-gran-colombia-con-avenida-9e-1,Avenida de La Gran Colombia con Avenida 9E,7.893214,-72.491612,estimated
+e-avenida-de-la-gran-colombia-con-avenida-9e-2,Avenida de La Gran Colombia con Avenida 9E,7.893550,-72.491372,estimated
+e-avenida-de-la-gran-colombia-con-avenida-guaimaral-1,Avenida de La Gran Colombia con Avenida Guaimaral,7.894566,-72.489787,estimated
+e-avenida-de-la-gran-colombia-con-calle-10-1,Avenida de La Gran Colombia con Calle 10,7.889222,-72.496612,estimated
 e-avenida-de-la-gran-colombia-con-calle-3a-1,Avenida de La Gran Colombia con Calle 3A,7.895958,-72.487240,estimated
 e-avenida-de-la-gran-colombia-con-diagonal-santander-1,Avenida de La Gran Colombia con Diagonal Santander,7.889174,-72.496645,estimated
 e-avenida-de-la-gran-colombia-con-rotonda-arnulfo-briceno-1,Avenida de La Gran Colombia con Rotonda Arnulfo Briceño,7.897843,-72.485609,estimated
@@ -478,24 +684,28 @@ e-avenida-de-las-americas-con-calle-16k-norte-1,Avenida de Las Américas con Cal
 e-avenida-de-las-americas-con-calle-17-norte-2,Avenida de Las Américas con Calle 17 Norte,7.918406,-72.510090,estimated
 e-avenida-de-las-americas-con-calle-18-norte-1,Avenida de Las Américas con Calle 18 Norte,7.921625,-72.505666,estimated
 e-avenida-de-las-americas-con-calle-18-norte-2,Avenida de Las Américas con Calle 18 Norte,7.919212,-72.508590,estimated
-e-avenida-de-las-americas-con-calle-18a-norte-2,Avenida de Las Américas con Calle 18A Norte,7.919864,-72.508002,estimated
+e-avenida-de-las-americas-con-calle-19a-norte-2,Avenida de Las Américas con Calle 19A Norte,7.920170,-72.507551,estimated
 e-avenida-de-las-americas-con-calle-20-norte-1,Avenida de Las Américas con Calle 20 Norte,7.920729,-72.506336,estimated
+e-avenida-de-las-americas-con-calle-5-1,Avenida de Las Américas con Calle 5,7.911339,-72.517646,estimated
 e-avenida-de-las-americas-con-calle-7a-1,Avenida de Las Américas con Calle 7A,7.915744,-72.514668,estimated
-e-avenida-demetrio-mendoza-cerca-de-avenida-4a-2,Avenida Demetrio Mendoza - La Alameda,7.910260,-72.469678,estimated
+e-avenida-de-las-americas-con-calle-7a-2,Avenida de Las Américas con Calle 7A,7.915594,-72.514919,estimated
+e-avenida-demetrio-mendoza-cerca-de-avenida-4a-1,Avenida Demetrio Mendoza - La Alameda,7.910293,-72.469642,estimated
 e-avenida-demetrio-mendoza-cerca-de-calle-7-e-1,Avenida Demetrio Mendoza - Prados del Este,7.909516,-72.470491,estimated
 e-avenida-demetrio-mendoza-con-avenida-3-1,Avenida Demetrio Mendoza con Avenida 3,7.898099,-72.481816,estimated
 e-avenida-demetrio-mendoza-con-calle-0a-norte-1,Avenida Demetrio Mendoza con Calle 0A Norte,7.903580,-72.476513,estimated
-e-avenida-demetrio-mendoza-con-calle-1-1,Avenida Demetrio Mendoza con Calle 1,7.902941,-72.477379,estimated
+e-avenida-demetrio-mendoza-con-calle-0a-norte-2,Avenida Demetrio Mendoza con Calle 0A Norte,7.903952,-72.476350,estimated
 e-avenida-demetrio-mendoza-con-calle-2-1,Avenida Demetrio Mendoza con Calle 2,7.901613,-72.478309,estimated
-e-avenida-demetrio-mendoza-con-calle-3a-1,Avenida Demetrio Mendoza con Calle 3A,7.900743,-72.479237,estimated
-e-avenida-demetrio-mendoza-con-calle-3a-e-1,Avenida Demetrio Mendoza con Calle 3A Este,7.905490,-72.474738,estimated
+e-avenida-demetrio-mendoza-con-calle-2-2,Avenida Demetrio Mendoza con Calle 2,7.901773,-72.478393,estimated
+e-avenida-demetrio-mendoza-con-calle-3a-e-2,Avenida Demetrio Mendoza con Calle 3A Este,7.906020,-72.474197,estimated
 e-avenida-demetrio-mendoza-con-calle-5-1,Avenida Demetrio Mendoza con Calle 5,7.899378,-72.480199,estimated
-e-avenida-demetrio-mendoza-con-calle-5e-1,Avenida Demetrio Mendoza con Calle 5E,7.907401,-72.472748,estimated
-e-avenida-demetrio-mendoza-con-calle-5e-3,Avenida Demetrio Mendoza con Calle 5E,7.908183,-72.471673,estimated
-e-avenida-demetrio-mendoza-con-calle-6-norte-2,Avenida Demetrio Mendoza con Calle 6 Norte,7.906210,-72.473783,estimated
+e-avenida-demetrio-mendoza-con-calle-5-2,Avenida Demetrio Mendoza con Calle 5,7.899480,-72.480299,estimated
+e-avenida-demetrio-mendoza-con-calle-5e-2,Avenida Demetrio Mendoza con Calle 5E,7.908198,-72.471654,estimated
+e-avenida-demetrio-mendoza-con-calle-5e-5,Avenida Demetrio Mendoza con Calle 5E,7.908058,-72.472054,estimated
+e-avenida-demetrio-mendoza-con-calle-6-norte-1,Avenida Demetrio Mendoza con Calle 6 Norte,7.906210,-72.473783,estimated
 e-avenida-demetrio-mendoza-con-glorieta-k8-redoma-el-salado-1,Avenida Demetrio Mendoza con Redoma El Salado,7.911626,-72.468470,estimated
 e-avenida-demetrio-mendoza-con-glorieta-k8-redoma-el-salado-2,Avenida Demetrio Mendoza con Redoma El Salado,7.911913,-72.467811,estimated
 e-avenida-demetrio-mendoza-con-glorieta-k8-redoma-el-salado-3,Avenida Demetrio Mendoza con Redoma El Salado,7.911130,-72.468983,estimated
+e-avenida-el-salado-cerca-de-avenida-5-1,Avenida El Salado con Avenida 5 (CAI Redoma Aeropuerto),7.921704,-72.501060,estimated
 e-avenida-el-salado-cerca-de-avenida-6-1,Avenida El Salado,7.935105,-72.496276,estimated
 e-avenida-el-salado-cerca-de-avenida-6-2,Avenida El Salado - Colinas del Salado,7.936565,-72.495431,estimated
 e-avenida-el-salado-cerca-de-avenida-libertadores-1,Avenida El Salado con Avenida Libertadores (CAI Redoma Aeropuerto),7.921811,-72.501099,estimated
@@ -511,64 +721,104 @@ e-avenida-el-salado-con-calle-2-1,Avenida El Salado con Calle 2,7.927738,-72.500
 e-avenida-el-salado-con-calle-4-1,Avenida El Salado con Calle 4,7.928889,-72.500911,estimated
 e-avenida-el-salado-con-calle-9-1,Avenida El Salado con Calle 9,7.930853,-72.500250,estimated
 e-avenida-guaimaral-con-avenida-calle-4-norte-1,Avenida Guaimaral con Calle 4 Norte,7.902773,-72.491350,estimated
+e-avenida-guaimaral-con-avenida-calle-4-norte-2,Avenida Guaimaral con Calle 4 Norte,7.903006,-72.491553,estimated
 e-avenida-guaimaral-con-avenida-de-la-gran-colombia-1,Avenida Guaimaral con Avenida de La Gran Colombia,7.894686,-72.489962,estimated
 e-avenida-guaimaral-con-calle-0-1,Avenida Guaimaral con Calle 0,7.898372,-72.490502,estimated
 e-avenida-guaimaral-con-calle-1-norte-1,Avenida Guaimaral con Calle 1 Norte,7.899937,-72.490981,estimated
 e-avenida-guaimaral-con-calle-11-norte-1,Avenida Guaimaral con Calle 11 Norte,7.911087,-72.493070,estimated
 e-avenida-guaimaral-con-calle-11-norte-2,Avenida Guaimaral con Calle 11 Norte,7.910854,-72.492877,estimated
+e-avenida-guaimaral-con-calle-14-norte-1,Avenida Guaimaral con Calle 14 Norte,7.913026,-72.493432,estimated
 e-avenida-guaimaral-con-calle-15-norte-1,Avenida Guaimaral con Calle 15 Norte,7.913594,-72.493388,estimated
 e-avenida-guaimaral-con-calle-2-1,Avenida Guaimaral con Calle 2,7.897227,-72.490469,estimated
 e-avenida-guaimaral-con-calle-2-norte-1,Avenida Guaimaral con Calle 2 Norte,7.900455,-72.490894,estimated
 e-avenida-guaimaral-con-calle-5-1,Avenida Guaimaral con Calle 5,7.895593,-72.489991,estimated
-e-avenida-guaimaral-con-calle-5-norte-1,Avenida Guaimaral con Calle 5 Norte,7.902877,-72.491528,estimated
-e-avenida-guaimaral-con-calle-7-norte-1,Avenida Guaimaral con Calle 7 Norte,7.905724,-72.491906,estimated
-e-avenida-guaimaral-con-calle-7a-norte-1,Avenida Guaimaral con Calle 7A Norte,7.905537,-72.492030,estimated
+e-avenida-guaimaral-con-calle-5-2,Avenida Guaimaral con Calle 5,7.893888,-72.489678,estimated
+e-avenida-guaimaral-con-calle-6b-norte-2,Avenida Guaimaral con Calle 6B Norte,7.905123,-72.491790,estimated
+e-avenida-guaimaral-con-calle-7b-norte-1,Avenida Guaimaral con Calle 7B Norte,7.906816,-72.492270,estimated
+e-avenida-guaimaral-con-calle-8b-norte-1,Avenida Guaimaral con Calle 8B Norte,7.908013,-72.492343,estimated
 e-avenida-guaimaral-con-calle-9-norte-1,Avenida Guaimaral con Calle 9 Norte,7.908686,-72.492622,estimated
-e-avenida-guaimaral-con-calle-9-norte-2,Avenida Guaimaral con Calle 9 Norte,7.908443,-72.492423,estimated
+e-avenida-guaimaral-con-canal-de-bogota-1,Avenida Guaimaral con Canal de Bogotá,7.914905,-72.493792,estimated
 e-avenida-kennedy-con-avenida-14-1,Avenida Kennedy con Avenida 14,7.904726,-72.515119,estimated
 e-avenida-kennedy-con-avenida-17-1,Avenida Kennedy con Avenida 17,7.904995,-72.518058,estimated
 e-avenida-kennedy-con-avenida-18-2,Avenida Kennedy con Avenida 18,7.905168,-72.519212,estimated
 e-avenida-kennedy-con-avenida-19-1,Avenida Kennedy con Avenida 19,7.905234,-72.520779,estimated
 e-avenida-kennedy-con-avenida-20-2,Avenida Kennedy con Avenida 20,7.905394,-72.521801,estimated
 e-avenida-kennedy-con-avenida-21-1,Avenida Kennedy con Avenida 21,7.905439,-72.523399,estimated
-e-avenida-libertadores-cerca-de-avenida-5-2,Avenida Libertadores con Avenida 5 (CAI Redoma Aeropuerto),7.921569,-72.501000,estimated
-e-avenida-libertadores-cerca-de-avenida-aeropuerto-1,Avenida Libertadores con Avenida Aeropuerto (CAI Redoma Aeropuerto),7.921326,-72.501019,estimated
+e-avenida-kennedy-con-avenida-21b-1,Avenida Kennedy con Avenida 21B,7.905621,-72.524421,estimated
+e-avenida-kennedy-con-avenida-22-1,Avenida Kennedy con Avenida 22,7.905642,-72.525409,estimated
+e-avenida-libertadores-cerca-de-avenida-5-1,Avenida Libertadores con Avenida 5 (CAI Redoma Aeropuerto),7.921307,-72.500702,estimated
+e-avenida-libertadores-cerca-de-avenida-5-3,Avenida Libertadores con Avenida 5 (CAI Redoma Aeropuerto),7.921430,-72.500603,estimated
+e-avenida-libertadores-cerca-de-avenida-5-norte-1,Avenida Libertadores - Zulima,7.921015,-72.500101,estimated
 e-avenida-libertadores-con-avenida-1-norte-1,Avenida Libertadores con Avenida 1 Norte,7.917716,-72.492656,estimated
 e-avenida-libertadores-con-avenida-17e-1,Avenida Libertadores con Avenida 17E,7.905693,-72.486300,estimated
 e-avenida-libertadores-con-avenida-2-1,Avenida Libertadores con Avenida 2,7.918459,-72.493733,estimated
 e-avenida-libertadores-con-avenida-2-2,Avenida Libertadores con Avenida 2,7.918484,-72.494104,estimated
 e-avenida-libertadores-con-avenida-3-1,Avenida Libertadores con Avenida 3,7.919190,-72.495185,estimated
-e-avenida-libertadores-con-avenida-4a-norte-1,Avenida Libertadores con Avenida 4A Norte,7.920597,-72.498302,estimated
+e-avenida-libertadores-con-avenida-4-1,Avenida Libertadores con Avenida 4,7.919844,-72.496690,estimated
+e-avenida-libertadores-con-avenida-4-2,Avenida Libertadores con Avenida 4,7.919965,-72.497019,estimated
 e-avenida-libertadores-con-avenida-4a-norte-2,Avenida Libertadores con Avenida 4A Norte,7.920491,-72.498470,estimated
+e-avenida-libertadores-con-avenida-4a-norte-3,Avenida Libertadores con Avenida 4A Norte,7.920436,-72.497858,estimated
+e-avenida-libertadores-con-avenida-aeropuerto-1,Avenida Libertadores con Avenida Aeropuerto (CAI Redoma Aeropuerto),7.921684,-72.501885,estimated
+e-avenida-libertadores-con-avenida-aeropuerto-2,Avenida Libertadores con Avenida Aeropuerto (CAI Redoma Aeropuerto),7.922000,-72.501848,estimated
+e-avenida-libertadores-con-avenida-aeropuerto-4,Avenida Libertadores con Avenida Aeropuerto,7.922195,-72.502360,estimated
 e-avenida-libertadores-con-avenida-calle-4-norte-1,Avenida Libertadores con Calle 4 Norte,7.904029,-72.486156,estimated
+e-avenida-libertadores-con-avenida-calle-4-norte-2,Avenida Libertadores con Calle 4 Norte,7.903693,-72.485932,estimated
 e-avenida-libertadores-con-calle-14-norte-1,Avenida Libertadores con Calle 14 Norte,7.913293,-72.487916,estimated
-e-avenida-libertadores-con-calle-15-norte-1,Avenida Libertadores con Calle 15 Norte,7.914286,-72.488065,estimated
+e-avenida-libertadores-con-calle-14-norte-2,Avenida Libertadores con Calle 14 Norte,7.912797,-72.487649,estimated
 e-avenida-libertadores-con-calle-15-norte-2,Avenida Libertadores con Calle 15 Norte,7.915271,-72.489320,estimated
-e-avenida-libertadores-con-calle-18-norte-1,Avenida Libertadores con Calle 18 Norte,7.916095,-72.490227,estimated
+e-avenida-libertadores-con-calle-15-norte-3,Avenida Libertadores con Calle 15 Norte,7.915273,-72.488987,estimated
+e-avenida-libertadores-con-calle-16e-1,Avenida Libertadores con Calle 16E,7.900383,-72.485302,estimated
 e-avenida-libertadores-con-calle-1b-1,Avenida Libertadores con Calle 1B,7.919540,-72.495492,estimated
+e-avenida-libertadores-con-calle-1b-2,Avenida Libertadores con Calle 1B,7.919353,-72.495144,estimated
+e-avenida-libertadores-con-calle-2-norte-1,Avenida Libertadores con Calle 2 Norte,7.901637,-72.485697,estimated
 e-avenida-libertadores-con-calle-24-1,Avenida Libertadores con Calle 24,7.873122,-72.499662,estimated
 e-avenida-libertadores-con-calle-25-1,Avenida Libertadores con Calle 25,7.871298,-72.500516,estimated
-e-avenida-libertadores-con-calle-7-norte-1,Avenida Libertadores con Calle 7 Norte,7.906987,-72.486709,estimated
 e-avenida-libertadores-con-calle-8-norte-1,Avenida Libertadores con Calle 8 Norte,7.908245,-72.486786,estimated
+e-avenida-libertadores-con-calle-8-norte-2,Avenida Libertadores con Calle 8 Norte,7.908355,-72.487000,estimated
 e-avenida-libertadores-con-calle-9a-norte-1,Avenida Libertadores con Calle 9A Norte,7.910266,-72.487361,estimated
 e-avenida-libertadores-con-calle-9b-norte-1,Avenida Libertadores con Calle 9B Norte,7.910392,-72.487192,estimated
 e-avenida-libertadores-con-canal-de-bogota-2,Avenida Libertadores con Canal de Bogotá,7.917119,-72.492071,estimated
-e-avenida-sevilla-cerca-de-avenida-aeropuerto-1,Avenida Sevilla - Pescadero,7.901219,-72.506493,estimated
-e-avenida-sevilla-cerca-de-avenida-aeropuerto-2,Avenida Sevilla - Pescadero,7.902280,-72.506803,estimated
+e-avenida-los-faroles-con-avenida-0-1,Avenida Los Faroles con Avenida 0,7.897078,-72.499895,estimated
+e-avenida-los-faroles-con-avenida-10e-1,Avenida Los Faroles con Avenida 10E,7.897700,-72.491473,estimated
+e-avenida-los-faroles-con-avenida-1e-1,Avenida Los Faroles con Avenida 1E,7.896951,-72.499296,estimated
+e-avenida-los-faroles-con-avenida-3e-1,Avenida Los Faroles con Avenida 3E,7.897106,-72.496894,estimated
+e-avenida-los-faroles-con-avenida-4e-1,Avenida Los Faroles con Avenida 4E,7.896969,-72.496096,estimated
+e-avenida-los-faroles-con-avenida-7e-1,Avenida Los Faroles con Avenida 7E,7.897140,-72.494433,estimated
+e-avenida-los-faroles-con-avenida-8e-1,Avenida Los Faroles con Avenida 8E,7.897262,-72.493057,estimated
+e-avenida-los-faroles-con-avenida-guaimaral-1,Avenida Los Faroles con Avenida Guaimaral,7.897739,-72.490509,estimated
+e-avenida-sevilla-cerca-de-avenida-aeropuerto-2,Avenida Sevilla - Sevilla,7.901374,-72.507124,estimated
 e-avenida-sevilla-con-avenida-aeropuerto-1,Avenida Sevilla con Avenida Aeropuerto,7.898280,-72.508149,estimated
-e-avenida-sevilla-con-calle-5-norte-1,Avenida Sevilla con Calle 5 Norte,7.904000,-72.505700,estimated
-e-avenida-sevilla-con-calle-5-norte-2,Avenida Sevilla con Calle 5 Norte,7.905111,-72.505837,estimated
+e-avenida-sevilla-con-avenida-aeropuerto-2,Avenida Sevilla con Avenida Aeropuerto,7.905361,-72.505755,estimated
+e-avenida-sevilla-con-avenida-aeropuerto-3,Avenida Sevilla con Avenida Aeropuerto,7.899976,-72.507598,estimated
+e-avenida-sevilla-con-calle-5-norte-3,Avenida Sevilla con Calle 5 Norte,7.903898,-72.506250,estimated
+e-avenida-sevilla-con-calle-5-norte-4,Avenida Sevilla con Calle 5 Norte,7.902667,-72.506671,estimated
 e-avenida-sevilla-con-calle-7-norte-1,Avenida Sevilla con Calle 7 Norte,7.906100,-72.505104,estimated
+e-barrio-la-concordia-1,Barrio La Concordia,7.947417,-72.502885,estimated
+e-barrio-simon-bolivar-1,Barrio Simón Bolívar,7.950540,-72.521190,estimated
+e-belen-1,Belén,7.891009,-72.546479,estimated
+e-bellavista-1,Bellavista,7.876306,-72.481996,estimated
 e-calle-0a-norte-cerca-de-calle-1-1,Calle 0A Norte - Altos Pamplonita,7.902851,-72.473926,estimated
 e-calle-0a-norte-con-calle-0-1,Calle 0A Norte con Calle 0,7.901810,-72.471814,estimated
+e-calle-0c-con-avenida-1a-norte-1,Calle 0C con Avenida 1A Norte,7.946499,-72.504230,estimated
+e-calle-1-con-avenida-0a-norte-1,Calle 1 con Avenida 0A Norte,7.946839,-72.505015,estimated
+e-calle-1-con-avenida-10-1,Calle 1 con Avenida 10,7.895103,-72.510564,estimated
 e-calle-1-con-avenida-46a-1,Calle 1 con Avenida 46A,7.901173,-72.543135,estimated
+e-calle-1-con-avenida-6-2,Calle 1 con Avenida 6,7.931386,-72.517269,estimated
+e-calle-1-con-avenida-6-3,Calle 1 con Avenida 6,7.931491,-72.517649,estimated
 e-calle-1-con-avenida-9-1,Calle 1 con Avenida 9,7.895311,-72.509543,estimated
 e-calle-1-con-calle-5-1,Calle 1 con Calle 5,7.856625,-72.473340,estimated
 e-calle-1-norte-con-avenida-5d-este-1,Calle 1 Norte con Avenida 5D Este,7.889371,-72.544163,estimated
+e-calle-1-norte-con-avenida-5d-este-2,Calle 1 Norte con Avenida 5D Este,7.889393,-72.544440,estimated
 e-calle-1-norte-con-avenida-9-1,Calle 1 Norte con Avenida 9,7.903052,-72.472703,estimated
 e-calle-10-con-autopista-internacional-1,Calle 10 con Autopista Internacional,7.860405,-72.479126,estimated
+e-calle-10-con-avenida-0-1,Calle 10 con Avenida 0,7.887958,-72.498293,estimated
 e-calle-10-con-avenida-11-1,Calle 10 con Avenida 11,7.885798,-72.509912,estimated
 e-calle-10-con-avenida-14-1,Calle 10 con Avenida 14,7.884446,-72.512974,estimated
+e-calle-10-con-avenida-2-1,Calle 10 con Avenida 2,7.887530,-72.500643,estimated
+e-calle-10-con-avenida-20-1,Calle 10 con Avenida 20,7.884155,-72.518971,estimated
+e-calle-10-con-avenida-6-1,Calle 10 con Avenida 6 (Parque Santander),7.886776,-72.504773,estimated
+e-calle-10-con-avenida-8-1,Calle 10 con Avenida 8,7.886373,-72.506844,estimated
+e-calle-10-con-avenida-9-1,Calle 10 con Avenida 9,7.886180,-72.507883,estimated
 e-calle-10-con-avenida-el-salado-1,Calle 10 con Avenida El Salado,7.933065,-72.498067,estimated
 e-calle-10-con-calle-13-1,Calle 10 con Calle 13,7.881912,-72.514712,estimated
 e-calle-10-con-carrera-14-1,Calle 10 con Carrera 14,7.828977,-72.477574,estimated
@@ -576,92 +826,180 @@ e-calle-10-con-carrera-15-1,Calle 10 con Carrera 15,7.829023,-72.478136,estimate
 e-calle-10-con-carrera-2a-1,Calle 10 con Carrera 2A,7.862052,-72.476613,estimated
 e-calle-10-con-carrera-2a-2,Calle 10 con Carrera 2A,7.862469,-72.475823,estimated
 e-calle-11-con-avenida-11-1,Calle 11 con Avenida 11,7.884658,-72.509966,estimated
+e-calle-11-con-avenida-20-1,Calle 11 con Avenida 20,7.883037,-72.519127,estimated
+e-calle-11-con-avenida-3e-1,Calle 11 con Avenida 3E,7.887370,-72.495077,estimated
 e-calle-11-con-avenida-49-1,Calle 11 con Avenida 49,7.905863,-72.539326,estimated
+e-calle-11-con-avenida-8-1,Calle 11 con Avenida 8,7.885230,-72.506907,estimated
+e-calle-11-con-avenida-las-americas-1,Calle 11 con Avenida de Las Américas,7.915255,-72.517383,estimated
 e-calle-11-con-calle-10-1,Calle 11 con Calle 10,7.884012,-72.513298,estimated
 e-calle-11-con-calle-11-norte-1,Calle 11 con Calle 11 Norte,7.846531,-72.472592,estimated
 e-calle-11-con-calle-5-norte-1,Calle 11 con Calle 5 Norte,7.841417,-72.473375,estimated
 e-calle-11-con-calle-7-norte-1,Calle 11 con Calle 7 Norte,7.842930,-72.473027,estimated
 e-calle-11-con-calle-8-norte-1,Calle 11 con Calle 8 Norte,7.844278,-72.472815,estimated
+e-calle-11-con-transversal-17-1,Calle 11 con Transversal 17,7.883540,-72.516117,estimated
 e-calle-12-con-avenida-16-1,Calle 12 con Avenida 16,7.882697,-72.515060,estimated
+e-calle-12-con-calle-13-1,Calle 12 con Calle 13,7.891506,-72.477815,estimated
+e-calle-12-con-calle-14-1,Calle 12 con Calle 14,7.890934,-72.477525,estimated
 e-calle-12-norte-con-autopista-internacional-1,Calle 12 Norte con Autopista Internacional,7.847878,-72.471117,estimated
 e-calle-12-norte-con-avenida-12-1,Calle 12 Norte con Avenida 12,7.908373,-72.467599,estimated
+e-calle-13-con-avenida-11-1,Calle 13 con Avenida 11,7.937815,-72.510681,estimated
+e-calle-13-con-avenida-6-1,Calle 13 con Avenida 6,7.883597,-72.504456,estimated
+e-calle-13-con-avenida-7-1,Calle 13 con Avenida 7,7.883398,-72.505496,estimated
+e-calle-13-con-avenida-7b-1,Calle 13 con Avenida 7B,7.937086,-72.509270,estimated
 e-calle-13a-con-avenida-19-1,Calle 13A con Avenida 19,7.942944,-72.517701,estimated
 e-calle-13a-con-avenida-21-1,Calle 13A con Avenida 21,7.945420,-72.518641,estimated
+e-calle-13b-con-avenida-21-1,Calle 13B con Avenida 21,7.945820,-72.518288,estimated
+e-calle-14-con-avenida-10-1,Calle 14 con Avenida 10,7.881977,-72.508192,estimated
+e-calle-14-con-avenida-13-1,Calle 14 con Avenida 13,7.881409,-72.511202,estimated
+e-calle-14-con-avenida-15a-1,Calle 14 con Avenida 15A,7.880958,-72.513741,estimated
 e-calle-14-con-avenida-18-1,Calle 14 con Avenida 18,7.880402,-72.516528,estimated
 e-calle-14-con-avenida-18-2,Calle 14 con Avenida 18,7.880586,-72.516281,estimated
+e-calle-14-con-avenida-2-1,Calle 14 con Avenida 2,7.935719,-72.504099,estimated
 e-calle-14-con-avenida-22-1,Calle 14 con Avenida 22,7.895389,-72.542219,estimated
 e-calle-14-con-avenida-23-1,Calle 14 con Avenida 23,7.895091,-72.542521,estimated
+e-calle-14-con-avenida-3-1,Calle 14 con Avenida 3,7.883293,-72.500893,estimated
 e-calle-14-con-avenida-4-1,Calle 14 con Avenida 4,7.891792,-72.482601,estimated
+e-calle-14-con-avenida-4-3,Calle 14 con Avenida 4,7.936317,-72.505430,estimated
+e-calle-14-con-avenida-4-4,Calle 14 con Avenida 4,7.883110,-72.501903,estimated
 e-calle-14-con-avenida-5-1,Calle 14 con Avenida 5,7.882921,-72.502943,estimated
+e-calle-14-con-avenida-5-2,Calle 14 con Avenida 5,7.936808,-72.507011,estimated
 e-calle-14-con-avenida-6-1,Calle 14 con Avenida 6,7.882730,-72.504003,estimated
+e-calle-14-con-avenida-7-1,Calle 14 con Avenida 7,7.882541,-72.505063,estimated
+e-calle-14-norte-con-avenida-guaimaral-1,Calle 14 Norte con Avenida Guaimaral,7.912842,-72.493498,estimated
 e-calle-14a-con-avenida-10-1,Calle 14A con Avenida 10,7.890092,-72.477931,estimated
 e-calle-14a-con-avenida-10-2,Calle 14A con Avenida 10,7.890085,-72.477649,estimated
+e-calle-14a-con-avenida-13-1,Calle 14A con Avenida 13,7.939757,-72.512686,estimated
+e-calle-14a-con-avenida-13-2,Calle 14A con Avenida 13,7.939681,-72.512415,estimated
+e-calle-14a-con-avenida-14a-1,Calle 14A con Avenida 14A,7.941218,-72.515236,estimated
+e-calle-14a-con-avenida-14a-2,Calle 14A con Avenida 14A,7.941144,-72.514964,estimated
+e-calle-14a-con-avenida-18-1,Calle 14A con Avenida 18,7.942616,-72.516985,estimated
+e-calle-14a-con-avenida-19-1,Calle 14A con Avenida 19,7.943372,-72.517385,estimated
+e-calle-14a-con-avenida-3-1,Calle 14A con Avenida 3,7.934046,-72.493220,estimated
+e-calle-14b-con-avenida-19-1,Calle 14B con Avenida 19,7.943550,-72.516969,estimated
+e-calle-14b-con-avenida-20-1,Calle 14B con Avenida 20,7.944995,-72.517556,estimated
+e-calle-15-con-avenida-11-1,Calle 15 con Avenida 11,7.889245,-72.476979,estimated
+e-calle-15-con-avenida-12a-1,Calle 15 con Avenida 12A,7.880540,-72.511037,estimated
+e-calle-15-con-avenida-2-1,Calle 15 con Avenida 2,7.882329,-72.499977,estimated
 e-calle-15-con-avenida-3-1,Calle 15 con Avenida 3,7.890778,-72.483461,estimated
 e-calle-15-con-avenida-3-2,Calle 15 con Avenida 3,7.885135,-72.466701,estimated
+e-calle-15-con-avenida-3-3,Calle 15 con Avenida 3,7.882142,-72.500978,estimated
 e-calle-15-con-avenida-4-1,Calle 15 con Avenida 4 (Universidad Antonio Nariño),7.881958,-72.501956,estimated
 e-calle-15-con-avenida-4a-1,Calle 15 con Avenida 4A,7.885265,-72.466939,estimated
+e-calle-15-con-avenida-5-1,Calle 15 con Avenida 5,7.881752,-72.503007,estimated
 e-calle-15-norte-con-avenida-guaimaral-1,Calle 15 Norte con Avenida Guaimaral,7.913777,-72.493321,estimated
+e-calle-15-norte-con-calle-18-norte-1,Calle 15 Norte con Calle 18 Norte,7.914305,-72.491385,estimated
 e-calle-15a-con-avenida-27a-1,Calle 15A con Avenida 27A,7.892737,-72.545714,estimated
 e-calle-15a-con-avenida-28-1,Calle 15A con Avenida 28,7.892713,-72.545816,estimated
+e-calle-16-con-avenida-25-1,Calle 16 con Avenida 25,7.947684,-72.520414,estimated
+e-calle-16-con-avenida-25-2,Calle 16 con Avenida 25,7.948216,-72.520606,estimated
 e-calle-16-con-avenida-51-1,Calle 16 con Avenida 51,7.909011,-72.537612,estimated
 e-calle-16-con-carrera-10-1,Calle 16 con Carrera 10,7.823862,-72.474738,estimated
 e-calle-16-con-carrera-12-1,Calle 16 con Carrera 12,7.824028,-72.476302,estimated
+e-calle-16-con-transversal-5-1,Calle 16 con Transversal 5,7.814072,-72.512399,estimated
+e-calle-16-norte-con-avenida-4-1,Calle 16 Norte con Avenida 4,7.914207,-72.497749,estimated
+e-calle-16-norte-con-avenida-4-2,Calle 16 Norte con Avenida 4,7.914338,-72.498180,estimated
+e-calle-16-norte-con-canal-de-bogota-1,Calle 16 Norte con Canal de Bogotá,7.913862,-72.495190,estimated
+e-calle-16-norte-con-canal-de-bogota-2,Calle 16 Norte con Canal de Bogotá,7.914026,-72.495861,estimated
+e-calle-17-con-avenida-3-1,Calle 17 con Avenida 3,7.880122,-72.500628,estimated
+e-calle-17-con-avenida-33-1,Calle 17 con Avenida 33,7.882451,-72.529259,estimated
+e-calle-17-con-avenida-34-1,Calle 17 con Avenida 34,7.882601,-72.529420,estimated
 e-calle-17-con-carrera-12-1,Calle 17 con Carrera 12,7.823229,-72.476669,estimated
-e-calle-18-con-avenida-14a-1,Calle 18 con Avenida 14A,7.942903,-72.513944,estimated
+e-calle-18-con-avenida-19-1,Calle 18 con Avenida 19,7.944288,-72.515394,estimated
+e-calle-18-con-avenida-21-1,Calle 18 con Avenida 21,7.946380,-72.516678,estimated
 e-calle-18-con-avenida-23-1,Calle 18 con Avenida 23,7.947059,-72.517801,estimated
+e-calle-18-con-avenida-23-2,Calle 18 con Avenida 23,7.878481,-72.522031,estimated
+e-calle-18-con-avenida-24-1,Calle 18 con Avenida 24,7.947484,-72.518297,estimated
+e-calle-18-con-avenida-24-2,Calle 18 con Avenida 24,7.878718,-72.523122,estimated
 e-calle-18-con-avenida-28-1,Calle 18 con Avenida 28,7.950280,-72.520483,estimated
+e-calle-18-con-avenida-30-1,Calle 18 con Avenida 30,7.880909,-72.527199,estimated
 e-calle-18-con-avenida-4-1,Calle 18 con Avenida 4,7.879098,-72.501123,estimated
+e-calle-18-con-avenida-9-1,Calle 18 con Avenida 9,7.878176,-72.506391,estimated
 e-calle-18-con-calle-17-1,Calle 18 con Calle 17,7.942587,-72.513546,estimated
 e-calle-18-con-calle-19a-1,Calle 18 con Calle 19A,7.944866,-72.515699,estimated
 e-calle-18-norte-con-avenida-12d-e-1,Calle 18 Norte con Avenida 12D Este,7.915424,-72.491084,estimated
+e-calle-19-con-avenida-11-1,Calle 19 con Avenida 11,7.877620,-72.508595,estimated
+e-calle-19-con-avenida-11-2,Calle 19 con Avenida 11,7.877696,-72.508324,estimated
+e-calle-19-con-avenida-13a-1,Calle 19 con Avenida 13A,7.878031,-72.511133,estimated
+e-calle-19-con-avenida-2-1,Calle 19 con Avenida 2,7.878472,-72.499268,estimated
+e-calle-19-con-avenida-7-1,Calle 19 con Avenida 7,7.828991,-72.508891,estimated
+e-calle-19-con-avenida-8-1,Calle 19 con Avenida 8,7.829215,-72.509270,estimated
+e-calle-19-con-calle-21-1,Calle 19 con Calle 21,7.828388,-72.507170,estimated
 e-calle-19a-s-con-via-a-pamplona-1,Calle 19A Sur con Vía a Pamplona,7.797256,-72.521150,estimated
+e-calle-1a-con-avenida-5-1,Calle 1A con Avenida 5,7.896181,-72.505251,estimated
+e-calle-1a-con-canal-de-bogota-1,Calle 1A con Canal de Bogotá,7.895895,-72.504291,estimated
+e-calle-1b-s-con-avenida-9b-1,Calle 1B Sur con Avenida 9B,7.803088,-72.519600,estimated
 e-calle-2-con-avenida-1-1,Calle 2 con Avenida 1,7.899725,-72.524373,estimated
 e-calle-2-con-avenida-3-1,Calle 2 con Avenida 3,7.899036,-72.525528,estimated
 e-calle-2-con-avenida-4-1,Calle 2 con Avenida 4,7.898362,-72.526420,estimated
 e-calle-2-con-avenida-6-1,Calle 2 con Avenida 6,7.897635,-72.527607,estimated
+e-calle-2-con-avenida-6-2,Calle 2 con Avenida 6,7.894863,-72.506294,estimated
 e-calle-2-con-avenida-7-1,Calle 2 con Avenida 7,7.896973,-72.528502,estimated
+e-calle-2-con-carrera-5-1,Calle 2 con Carrera 5,7.834922,-72.469420,estimated
+e-calle-2-norte-con-avenida-10a-e-1,Calle 2 Norte con Avenida 10A Este,7.900523,-72.491424,estimated
+e-calle-2-norte-con-avenida-1e-1,Calle 2 Norte con Avenida 1E,7.900195,-72.499926,estimated
+e-calle-2-norte-con-avenida-1e-2,Calle 2 Norte con Avenida 1E,7.900356,-72.499674,estimated
+e-calle-2-norte-con-avenida-3e-1,Calle 2 Norte con Avenida 3E,7.900202,-72.497076,estimated
+e-calle-2-norte-con-avenida-3e-2,Calle 2 Norte con Avenida 3E,7.900346,-72.496804,estimated
+e-calle-2-norte-con-avenida-8e-1,Calle 2 Norte con Avenida 8E,7.900176,-72.494126,estimated
+e-calle-2-norte-con-avenida-8e-2,Calle 2 Norte con Avenida 8E,7.900325,-72.493853,estimated
+e-calle-2-norte-con-avenida-guaimaral-1,Calle 2 Norte con Avenida Guaimaral,7.900413,-72.491169,estimated
 e-calle-2-norte-con-carrera-12-1,Calle 2 Norte con Carrera 12,7.838922,-72.474659,estimated
-e-calle-20-con-avenida-12a-1,Calle 20 con Avenida 12A,7.942716,-72.511124,estimated
+e-calle-20-con-avenida-1-1,Calle 20 con Avenida 1,7.877737,-72.498671,estimated
 e-calle-20-con-avenida-13-1,Calle 20 con Avenida 13,7.942649,-72.510965,estimated
-e-calle-20-con-avenida-4-1,Calle 20 con Avenida 4,7.943579,-72.505403,estimated
+e-calle-20-con-avenida-13-2,Calle 20 con Avenida 13,7.942732,-72.510696,estimated
 e-calle-20-con-avenida-4-2,Calle 20 con Avenida 4,7.944117,-72.504075,estimated
+e-calle-20-con-avenida-4-3,Calle 20 con Avenida 4,7.943798,-72.504875,estimated
+e-calle-20-con-avenida-7-1,Calle 20 con Avenida 7,7.943083,-72.507733,estimated
 e-calle-20-con-avenida-8-1,Calle 20 con Avenida 8,7.942945,-72.508055,estimated
-e-calle-20-con-avenida-9-1,Calle 20 con Avenida 9,7.942991,-72.508182,estimated
+e-calle-20-con-calle-17-1,Calle 20 con Calle 17,7.942608,-72.513282,estimated
 e-calle-20-con-carrera-11-1,Calle 20 con Carrera 11,7.820595,-72.475878,estimated
 e-calle-20-con-carrera-14-1,Calle 20 con Carrera 14,7.821009,-72.478945,estimated
 e-calle-20-con-carrera-16-1,Calle 20 con Carrera 16,7.821133,-72.479150,estimated
 e-calle-20-norte-con-avenida-2-1,Calle 20 Norte con Avenida 2,7.915942,-72.494638,estimated
 e-calle-20-norte-con-avenida-4-1,Calle 20 Norte con Avenida 4,7.917090,-72.497399,estimated
+e-calle-20a-norte-con-avenida-3-1,Calle 20A Norte con Avenida 3,7.916766,-72.495588,estimated
 e-calle-20e-con-avenida-3-1,Calle 20E con Avenida 3,7.886841,-72.484950,estimated
 e-calle-21-con-avenida-13-1,Calle 21 con Avenida 13,7.884071,-72.476981,estimated
 e-calle-21-con-carrera-11-1,Calle 21 con Carrera 11,7.819739,-72.475702,estimated
+e-calle-22-con-avenida-13a-1,Calle 22 con Avenida 13A,7.875940,-72.511068,estimated
 e-calle-22-con-avenida-20a-1,Calle 22 con Avenida 20A,7.873409,-72.522257,estimated
 e-calle-22-con-calle-23a-1,Calle 22 con Calle 23A,7.873708,-72.524186,estimated
 e-calle-23a-con-calle-23-1,Calle 23A con Calle 23,7.873537,-72.524683,estimated
 e-calle-23a-con-calle-26a-1,Calle 23A con Calle 26A,7.873049,-72.526271,estimated
+e-calle-25-con-avenida-3a-1,Calle 25 con Avenida 3A,7.873324,-72.501696,estimated
 e-calle-25-con-avenida-5-1,Calle 25 con Avenida 5,7.927472,-72.519066,estimated
-e-calle-25-con-avenida-6-1,Calle 25 con Avenida 6,7.928214,-72.519915,estimated
 e-calle-25-con-avenida-7-1,Calle 25 con Avenida 7,7.928808,-72.520484,estimated
+e-calle-25-con-avenida-7-2,Calle 25 con Avenida 7,7.873991,-72.503675,estimated
+e-calle-25-con-avenida-7-3,Calle 25 con Avenida 7,7.874054,-72.503949,estimated
+e-calle-25-con-calle-22-1,Calle 25 con Calle 22,7.873721,-72.507331,estimated
+e-calle-26-con-avenida-2-1,Calle 26 con Avenida 2,7.925838,-72.516039,estimated
 e-calle-27-con-avenida-1-1,Calle 27 con Avenida 1,7.833873,-72.501679,estimated
 e-calle-27-con-avenida-1e-1,Calle 27 con Avenida 1E,7.833285,-72.499761,estimated
+e-calle-27-con-avenida-25-1,Calle 27 con Avenida 25,7.879445,-72.524431,estimated
+e-calle-27-con-avenida-28-1,Calle 27 con Avenida 28,7.880247,-72.525906,estimated
 e-calle-28-con-avenida-2e-1,Calle 28 con Avenida 2E,7.834051,-72.498149,estimated
 e-calle-28-con-avenida-2e-2,Calle 28 con Avenida 2E,7.834048,-72.498431,estimated
 e-calle-28-con-avenida-5e-1,Calle 28 con Avenida 5E,7.833415,-72.495828,estimated
 e-calle-3-con-avenida-6-1,Calle 3 con Avenida 6,7.893739,-72.506357,estimated
+e-calle-3-con-avenida-6-2,Calle 3 con Avenida 6,7.932704,-72.518181,estimated
+e-calle-3-con-avenida-6-3,Calle 3 con Avenida 6,7.932658,-72.518459,estimated
+e-calle-3-con-avenida-7-1,Calle 3 con Avenida 7,7.932757,-72.519489,estimated
 e-calle-3-con-carrera-11-1,Calle 3 con Carrera 11,7.834670,-72.474261,estimated
+e-calle-3-con-carrera-5-1,Calle 3 con Carrera 5,7.834129,-72.469241,estimated
 e-calle-3-con-carrera-8-1,Calle 3 con Carrera 8,7.834392,-72.471731,estimated
 e-calle-3-norte-con-avenida-5ae-1,Calle 3 Norte con Avenida 5A Este,7.891514,-72.543683,estimated
 e-calle-3-norte-con-calle-13-1,Calle 3 Norte con Calle 13,7.891541,-72.544377,estimated
 e-calle-3-norte-con-calle-6-1,Calle 3 Norte con Calle 6,7.891682,-72.541562,estimated
+e-calle-30-con-avenida-38-2,Calle 30 con Avenida 38,7.876149,-72.535060,estimated
 e-calle-30-con-avenida-40-1,Calle 30 con Avenida 40,7.877197,-72.535638,estimated
-e-calle-30-con-avenida-40-3,Calle 30 con Avenida 40,7.878163,-72.536236,estimated
 e-calle-30-con-avenida-41-2,Calle 30 con Avenida 41,7.877541,-72.535681,estimated
+e-calle-30-con-avenida-41-3,Calle 30 con Avenida 41,7.878558,-72.536639,estimated
 e-calle-30-con-avenida-43-1,Calle 30 con Avenida 43,7.880105,-72.537224,estimated
 e-calle-30-con-calle-29-1,Calle 30 con Calle 29,7.879312,-72.537061,estimated
-e-calle-30-con-calle-31-1,Calle 30 con Calle 31,7.875760,-72.534838,estimated
 e-calle-31-con-calle-30-1,Calle 31 con Calle 30,7.875598,-72.534614,estimated
 e-calle-32-con-avenida-0-1,Calle 32 con Avenida 0,7.838539,-72.499461,estimated
 e-calle-32-con-avenida-2-1,Calle 32 con Avenida 2,7.839076,-72.500989,estimated
+e-calle-32-con-avenida-2-2,Calle 32 con Avenida 2,7.839086,-72.501271,estimated
 e-calle-32-con-avenida-2e-1,Calle 32 con Avenida 2E,7.837943,-72.497399,estimated
 e-calle-32-con-avenida-2e-2,Calle 32 con Avenida 2E,7.837959,-72.497680,estimated
 e-calle-32-con-avenida-30-1,Calle 32 con Avenida 30,7.872896,-72.532712,estimated
@@ -673,11 +1011,21 @@ e-calle-34-con-avenida-3e-1,Calle 34 con Avenida 3E,7.839834,-72.496331,estimate
 e-calle-34-con-avenida-3e-2,Calle 34 con Avenida 3E,7.839831,-72.496049,estimated
 e-calle-35-con-avenida-0-2,Calle 35 con Avenida 0,7.841404,-72.498371,estimated
 e-calle-36-con-variante-la-floresta-1,Calle 36 con Variante La Floresta,7.842025,-72.496402,estimated
+e-calle-37-con-avenida-2-1,Calle 37 con Avenida 2,7.843957,-72.499821,estimated
+e-calle-37-con-avenida-3-1,Calle 37 con Avenida 3,7.844247,-72.500740,estimated
+e-calle-37-con-avenida-4-1,Calle 37 con Avenida 4,7.844563,-72.501751,estimated
 e-calle-37-con-avenida-6-1,Calle 37 con Avenida 6,7.845141,-72.503681,estimated
+e-calle-37-con-avenida-7-1,Calle 37 con Avenida 7,7.845432,-72.504701,estimated
+e-calle-38-con-avenida-10-1,Calle 38 con Avenida 10,7.847019,-72.505498,estimated
 e-calle-38-con-avenida-4-1,Calle 38 con Avenida 4,7.845549,-72.501189,estimated
+e-calle-38-con-avenida-4-2,Calle 38 con Avenida 4,7.845552,-72.501471,estimated
 e-calle-38-con-avenida-6-1,Calle 38 con Avenida 6,7.846112,-72.503411,estimated
-e-calle-38-con-avenida-7-1,Calle 38 con Avenida 7,7.846398,-72.504159,estimated
+e-calle-38-con-avenida-6-2,Calle 38 con Avenida 6,7.846104,-72.503129,estimated
+e-calle-38-con-avenida-7-2,Calle 38 con Avenida 7,7.846408,-72.504441,estimated
+e-calle-4-con-avenida-10-1,Calle 4 con Avenida 10,7.896835,-72.531107,estimated
+e-calle-4-con-avenida-5-1,Calle 4 con Avenida 5,7.893052,-72.504884,estimated
 e-calle-4-con-avenida-7-1,Calle 4 con Avenida 7,7.893119,-72.468027,estimated
+e-calle-4-con-avenida-7-2,Calle 4 con Avenida 7,7.892650,-72.506963,estimated
 e-calle-4-con-canal-de-bogota-1,Calle 4 con Canal de Bogotá,7.892949,-72.505403,estimated
 e-calle-4-norte-con-avenida-22a-1,Calle 4 Norte con Avenida 22A,7.905487,-72.526019,estimated
 e-calle-4-norte-con-avenida-25a-1,Calle 4 Norte con Avenida 25A,7.905756,-72.529209,estimated
@@ -686,74 +1034,115 @@ e-calle-5-con-avenida-2-1,Calle 5 con Avenida 2,7.892469,-72.501817,estimated
 e-calle-5-con-avenida-3-1,Calle 5 con Avenida 3,7.892001,-72.466108,estimated
 e-calle-5-con-avenida-5-1,Calle 5 con Avenida 5,7.891888,-72.504947,estimated
 e-calle-5-con-calle-1-1,Calle 5 con Calle 1,7.856531,-72.473605,estimated
+e-calle-5-con-calle-7-1,Calle 5 con Calle 7,7.896873,-72.475354,estimated
 e-calle-5-norte-cerca-de-calle-4-norte-1,Calle 5 Norte - Ciudadela El Progreso,7.905325,-72.535580,estimated
-e-calle-5-norte-con-avenida-10a-e-1,Calle 5 Norte con Avenida 10A Este,7.902776,-72.491854,estimated
 e-calle-6-con-avenida-1-1,Calle 6 con Avenida 1,7.890851,-72.464338,estimated
+e-calle-6-con-avenida-1-2,Calle 6 con Avenida 1,7.932155,-72.600649,estimated
+e-calle-6-con-avenida-10-1,Calle 6 con Avenida 10,7.890059,-72.509642,estimated
+e-calle-6-con-avenida-11-1,Calle 6 con Avenida 11,7.895128,-72.475223,estimated
 e-calle-6-con-avenida-2-1,Calle 6 con Avenida 2,7.891622,-72.501394,estimated
-e-calle-6-con-avenida-24-1,Calle 6 con Avenida 24,7.909412,-72.526608,estimated
+e-calle-6-con-avenida-25-1,Calle 6 con Avenida 25,7.909512,-72.527590,estimated
 e-calle-6-con-avenida-26-1,Calle 6 con Avenida 26,7.909902,-72.530431,estimated
 e-calle-6-con-avenida-5-1,Calle 6 con Avenida 5,7.891021,-72.504483,estimated
 e-calle-6-con-avenida-5-2,Calle 6 con Avenida 5,7.891170,-72.467091,estimated
+e-calle-6-con-avenida-7-1,Calle 6 con Avenida 7 (Parque Antonia Santos),7.890612,-72.506593,estimated
+e-calle-6-con-avenida-7-norte-1,Calle 6 con Avenida 7 Norte,7.948187,-72.509771,estimated
+e-calle-6-con-avenida-7-norte-2,Calle 6 con Avenida 7 Norte,7.948189,-72.509490,estimated
+e-calle-6-con-avenida-8-1,Calle 6 con Avenida 8,7.890421,-72.507593,estimated
 e-calle-6-con-calle-12-1,Calle 6 con Calle 12,7.891666,-72.470320,estimated
 e-calle-6-norte-cerca-de-avenida-8-1,Calle 6 Norte - Ciudadela El Progreso,7.904303,-72.533659,estimated
 e-calle-6-norte-con-avenida-6-1,Calle 6 Norte con Avenida 6,7.907168,-72.471319,estimated
 e-calle-6-norte-con-avenida-demetrio-mendoza-1,Calle 6 Norte con Avenida Demetrio Mendoza,7.906606,-72.473280,estimated
 e-calle-6-norte-con-calle-13-1,Calle 6 Norte con Calle 13,7.842810,-72.475030,estimated
-e-calle-7-cerca-de-carrera-10-1,Calle 7 - Santa María del Rosario,7.820597,-72.459595,estimated
+e-calle-6a-con-avenida-13-1,Calle 6A con Avenida 13,7.889100,-72.513030,estimated
+e-calle-6a-con-avenida-13a-1,Calle 6A con Avenida 13A,7.889564,-72.514811,estimated
+e-calle-6a-con-avenida-16a-1,Calle 6A con Avenida 16A,7.889808,-72.516071,estimated
+e-calle-6a-con-calle-7-1,Calle 6A con Calle 7,7.888584,-72.511830,estimated
+e-calle-6b-norte-con-avenida-12e-1,Calle 6B Norte con Avenida 12E,7.905491,-72.490733,estimated
+e-calle-6b-norte-con-avenida-13e-1,Calle 6B Norte con Avenida 13E,7.905681,-72.489258,estimated
 e-calle-7-cerca-de-carrera-16-1,Calle 7 - Santa María del Rosario,7.820880,-72.459882,estimated
+e-calle-7-cerca-de-carrera-16-2,Calle 7 - Santa María del Rosario,7.820778,-72.459870,estimated
 e-calle-7-con-avenida-1-1,Calle 7 con Avenida 1,7.890622,-72.500438,estimated
 e-calle-7-con-avenida-2-1,Calle 7 con Avenida 2,7.890441,-72.501458,estimated
 e-calle-7-con-avenida-3-1,Calle 7 con Avenida 3,7.890258,-72.502487,estimated
 e-calle-7-con-avenida-4-1,Calle 7 con Avenida 4,7.890079,-72.503487,estimated
+e-calle-7-con-avenida-5-1,Calle 7 con Avenida 5,7.897364,-72.480351,estimated
 e-calle-7-con-avenida-7-1,Calle 7 con Avenida 7,7.889480,-72.506647,estimated
 e-calle-7-con-avenida-7-2,Calle 7 con Avenida 7,7.896665,-72.478725,estimated
 e-calle-7-con-avenida-7-3,Calle 7 con Avenida 7,7.896560,-72.478469,estimated
+e-calle-7-con-avenida-9-1,Calle 7 con Avenida 9,7.889100,-72.508677,estimated
 e-calle-7-con-calle-10-1,Calle 7 con Calle 10,7.830651,-72.469029,estimated
 e-calle-7-con-calle-5-1,Calle 7 con Calle 5,7.896958,-72.475613,estimated
 e-calle-7-con-carrera-10-1,Calle 7 con Carrera 10,7.819772,-72.457229,estimated
 e-calle-7-con-carrera-10-2,Calle 7 con Carrera 10,7.819785,-72.457511,estimated
 e-calle-7-con-carrera-16-1,Calle 7 con Carrera 16,7.822811,-72.461365,estimated
 e-calle-7-con-carrera-16-2,Calle 7 con Carrera 16,7.823031,-72.461537,estimated
-e-calle-7-con-carrera-2-1,Calle 7 con Carrera 2,7.830612,-72.464000,estimated
 e-calle-7-con-carrera-3-1,Calle 7 con Carrera 3,7.830741,-72.464430,estimated
+e-calle-7-con-carrera-3-2,Calle 7 con Carrera 3,7.830703,-72.464710,estimated
 e-calle-7-con-carrera-3d-1,Calle 7 con Carrera 3D,7.830564,-72.467036,estimated
-e-calle-7-con-carrera-3e-1,Calle 7 con Carrera 3E,7.830636,-72.467164,estimated
+e-calle-7-con-carrera-3d-2,Calle 7 con Carrera 3D,7.830645,-72.466767,estimated
+e-calle-7-con-carrera-3e-2,Calle 7 con Carrera 3E,7.830560,-72.467435,estimated
 e-calle-7-con-carrera-5-1,Calle 7 con Carrera 5,7.830789,-72.469561,estimated
 e-calle-7-con-carrera-8-1,Calle 7 con Carrera 8,7.819192,-72.455389,estimated
 e-calle-7-con-carrera-8-2,Calle 7 con Carrera 8,7.819206,-72.455671,estimated
 e-calle-7-con-diagonal-santander-1,Calle 7 con Diagonal Santander,7.890811,-72.499378,estimated
+e-calle-7-norte-con-avenida-13e-1,Calle 7 Norte con Avenida 13E,7.906393,-72.489134,estimated
 e-calle-7-norte-con-avenida-4a-1,Calle 7 Norte con Avenida 4A,7.905384,-72.502101,estimated
 e-calle-7-norte-con-avenida-6-1,Calle 7 Norte con Avenida 6,7.905900,-72.503669,estimated
 e-calle-7a-con-avenida-3-1,Calle 7A con Avenida 3,7.889923,-72.502143,estimated
+e-calle-7a-con-avenida-4-1,Calle 7A con Avenida 4,7.912597,-72.516342,estimated
+e-calle-8-con-avenida-11-1,Calle 8 con Avenida 11,7.887832,-72.510274,estimated
 e-calle-8-con-avenida-2-1,Calle 8 con Avenida 2,7.889552,-72.501014,estimated
+e-calle-8-con-avenida-2-norte-1,Calle 8 con Avenida 2 Norte,7.946003,-72.508313,estimated
+e-calle-8-con-avenida-3-norte-1,Calle 8 con Avenida 3 Norte,7.946508,-72.508625,estimated
 e-calle-8-con-avenida-4-1,Calle 8 con Avenida 4,7.896809,-72.481090,estimated
 e-calle-8-con-avenida-5-1,Calle 8 con Avenida 5,7.888980,-72.504103,estimated
 e-calle-8-con-avenida-8-1,Calle 8 con Avenida 8 (Parque Mercedes Ábrego),7.888413,-72.507213,estimated
 e-calle-8-con-carrera-1,Calle 8,7.829999,-72.470759,estimated
 e-calle-8-con-carrera-10-1,Calle 8 con Carrera 10,7.830353,-72.474118,estimated
 e-calle-8-con-carrera-10-2,Calle 8 con Carrera 10,7.830397,-72.473840,estimated
+e-calle-8-con-carrera-3-1,Calle 8 con Carrera 3,7.830005,-72.464512,estimated
 e-calle-8-con-carrera-7-1,Calle 8 con Carrera 7,7.830085,-72.471599,estimated
 e-calle-8-con-carrera-9-1,Calle 8 con Carrera 9,7.830243,-72.473250,estimated
 e-calle-8-con-diagonal-santander-1,Calle 8 con Diagonal Santander,7.890143,-72.497774,estimated
 e-calle-8-norte-con-avenida-26-1,Calle 8 Norte con Avenida 26,7.912694,-72.530181,estimated
 e-calle-8-norte-con-avenida-4-1,Calle 8 Norte con Avenida 4,7.912555,-72.529399,estimated
+e-calle-8-norte-con-avenida-libertadores-1,Calle 8 Norte con Avenida Libertadores,7.908298,-72.486956,estimated
+e-calle-8a-con-avenida-3-1,Calle 8A con Avenida 3,7.930153,-72.494740,estimated
+e-calle-8a-con-avenida-3-2,Calle 8A con Avenida 3,7.930114,-72.495050,estimated
 e-calle-9-con-avenida-0-1,Calle 9 con Avenida 0,7.888891,-72.498648,estimated
 e-calle-9-con-avenida-1-1,Calle 9 con Avenida 1,7.887941,-72.464558,estimated
+e-calle-9-con-avenida-1-2,Calle 9 con Avenida 1,7.888638,-72.500056,estimated
+e-calle-9-con-avenida-10-1,Calle 9 con Avenida 10,7.899125,-72.532679,estimated
 e-calle-9-con-avenida-11a-1,Calle 9 con Avenida 11A,7.889621,-72.471151,estimated
-e-calle-9-con-avenida-12-1,Calle 9 con Avenida 12,7.898166,-72.534027,estimated
 e-calle-9-con-avenida-12-2,Calle 9 con Avenida 12,7.897950,-72.534207,estimated
+e-calle-9-con-avenida-12-3,Calle 9 con Avenida 12,7.886489,-72.511427,estimated
+e-calle-9-con-avenida-13-1,Calle 9 con Avenida 13,7.897640,-72.534743,estimated
+e-calle-9-con-avenida-14-1,Calle 9 con Avenida 14,7.896815,-72.535743,estimated
 e-calle-9-con-avenida-15-1,Calle 9 con Avenida 15,7.896565,-72.536247,estimated
 e-calle-9-con-avenida-15-2,Calle 9 con Avenida 15,7.896353,-72.536431,estimated
-e-calle-9-con-avenida-19-1,Calle 9 con Avenida 19,7.894445,-72.538499,estimated
+e-calle-9-con-avenida-15-3,Calle 9 con Avenida 15,7.885926,-72.514476,estimated
 e-calle-9-con-avenida-2-1,Calle 9 con Avenida 2,7.888436,-72.501056,estimated
+e-calle-9-con-avenida-2-2,Calle 9 con Avenida 2,7.902157,-72.527137,estimated
 e-calle-9-con-avenida-20-1,Calle 9 con Avenida 20,7.893936,-72.539022,estimated
+e-calle-9-con-avenida-21-1,Calle 9 con Avenida 21,7.893684,-72.539438,estimated
 e-calle-9-con-avenida-24-1,Calle 9 con Avenida 24,7.892119,-72.541392,estimated
 e-calle-9-con-avenida-4-1,Calle 9 con Avenida 4,7.888041,-72.503097,estimated
+e-calle-9-con-avenida-4-2,Calle 9 con Avenida 4,7.901669,-72.528190,estimated
 e-calle-9-con-avenida-47-1,Calle 9 con Avenida 47,7.904143,-72.539576,estimated
+e-calle-9-con-avenida-6-1,Calle 9 con Avenida 6,7.900904,-72.529815,estimated
 e-calle-9-con-avenida-7-1,Calle 9 con Avenida 7,7.887447,-72.506256,estimated
+e-calle-9-con-avenida-7-2,Calle 9 con Avenida 7,7.900246,-72.530744,estimated
+e-calle-9-con-avenida-8-1,Calle 9 con Avenida 8 (Catedral de San Antonio),7.887242,-72.507288,estimated
+e-calle-9-con-avenida-8a-1,Calle 9 con Avenida 8A (Catedral de San Antonio),7.887155,-72.507829,estimated
+e-calle-9-con-avenida-9-1,Calle 9 con Avenida 9,7.887079,-72.508307,estimated
+e-calle-9-con-diagonal-santander-1,Calle 9 con Diagonal Santander,7.889199,-72.497017,estimated
+e-calle-9-norte-con-avenida-guaimaral-1,Calle 9 Norte con Avenida Guaimaral,7.908616,-72.492433,estimated
 e-camilo-daza-1,Camilo Daza,7.940735,-72.523442,estimated
 e-camilo-daza-2,Camilo Daza,7.940907,-72.523995,estimated
+e-camilo-daza-3,Camilo Daza,7.939595,-72.521107,estimated
 e-campo-verde-1,Campo Verde,7.854195,-72.474781,estimated
+e-canal-de-bogota-con-avenida-5-1,Canal de Bogotá con Avenida 5,7.893970,-72.505010,estimated
 e-canal-de-bogota-con-avenida-libertadores-1,Canal de Bogotá con Avenida Libertadores,7.916700,-72.491642,estimated
 e-canal-de-bogota-con-calle-11-1,Canal de Bogotá con Calle 11,7.883665,-72.514720,estimated
 e-carcel-modelo-1,Cárcel Modelo,7.946314,-72.487315,estimated
@@ -797,6 +1186,8 @@ e-carrera-15-con-calle-13-1,Carrera 15 con Calle 13,7.826695,-72.478476,estimate
 e-carrera-15-con-calle-14-1,Carrera 15 con Calle 14,7.826126,-72.478443,estimated
 e-carrera-16-con-calle-16-1,Carrera 16 con Calle 16,7.824010,-72.478868,estimated
 e-carrera-16-con-calle-17-1,Carrera 16 con Calle 17,7.823630,-72.479072,estimated
+e-carrera-4-con-calle-5-1,Carrera 4 con Calle 5,7.832486,-72.468745,estimated
+e-carrera-4-con-calle-6-1,Carrera 4 con Calle 6,7.831382,-72.468803,estimated
 e-carrera-5a-con-calle-3-norte-1,Carrera 5A con Calle 3 Norte,7.839024,-72.469084,estimated
 e-carrera-5a-con-calle-3-norte-2,Carrera 5A con Calle 3 Norte,7.839295,-72.469159,estimated
 e-carrera-5a-con-calle-4-norte-1,Carrera 5A con Calle 4 Norte,7.839884,-72.469087,estimated
@@ -841,7 +1232,14 @@ e-carrera-9-cerca-de-carrera-10-1,Carrera 9 - Gran Colombia,7.813397,-72.474373,
 e-carrera-9-con-calle-4-1,Carrera 9 con Calle 4,7.833758,-72.472834,estimated
 e-carrera-9-con-calle-7-1,Carrera 9 con Calle 7,7.831248,-72.473060,estimated
 e-central-de-abastos-1,Central de Abastos,7.929372,-72.492436,estimated
-e-central-de-abastos-2,Central de Abastos,7.929196,-72.494487,estimated
+e-central-de-abastos-4,Central de Abastos,7.924974,-72.493526,estimated
+e-central-de-abastos-5,Central de Abastos,7.918251,-72.493924,estimated
+e-central-de-abastos-6,Central de Abastos,7.926325,-72.492874,estimated
+e-central-de-abastos-7,Central de Abastos,7.922999,-72.492645,estimated
+e-central-de-abastos-8,Central de Abastos,7.926914,-72.492944,estimated
+e-centro-1,Centro,7.881605,-72.503782,estimated
+e-centro-2,Centro,7.889315,-72.502157,estimated
+e-centro-3,Centro,7.879363,-72.503566,estimated
 e-cerca-de-anillo-vial-occidental-1,Sector Sabana Verde,7.898976,-72.546671,estimated
 e-cerca-de-anillo-vial-occidental-2,Anillo Vial Occidental,7.892577,-72.550525,estimated
 e-cerca-de-anillo-vial-occidental-3,Sector Juana Rangel,7.891726,-72.548085,estimated
@@ -852,15 +1250,16 @@ e-cerca-de-anillo-vial-oriental-3,Sector García Herreros,7.933663,-72.490427,es
 e-cerca-de-anillo-vial-oriental-4,Sector La Carolina,7.877263,-72.468164,estimated
 e-cerca-de-autopista-internacional-1,Sector Samanes de Alquería,7.843926,-72.468603,estimated
 e-cerca-de-avenida-11-1,Sector Escalabrini,7.941365,-72.526116,estimated
-e-cerca-de-avenida-11-2,Sector Escalabrini,7.939653,-72.525049,estimated
+e-cerca-de-avenida-11a-1,Sector Cuberos Niño,7.875751,-72.508670,estimated
 e-cerca-de-avenida-2-1,Sector Los Azafranes,7.927471,-72.493772,estimated
-e-cerca-de-avenida-2-2,Sector García Herreros,7.933231,-72.490616,estimated
-e-cerca-de-avenida-2-3,Sector Los Azafranes,7.928644,-72.492859,estimated
+e-cerca-de-avenida-2-2,Central de Abastos - García Herreros,7.933231,-72.490616,estimated
 e-cerca-de-avenida-28-1,Sector Villas de Belén,7.871627,-72.532062,estimated
+e-cerca-de-avenida-2a-1,Sector Virgilio Barco,7.942021,-72.502263,estimated
+e-cerca-de-avenida-2a-2,Sector Virgilio Barco,7.942168,-72.502315,estimated
 e-cerca-de-avenida-3-1,Sector La Ínsula,7.928038,-72.496680,estimated
 e-cerca-de-avenida-44-1,Sector Gerónimo Uribe,7.880712,-72.537479,estimated
 e-cerca-de-avenida-46-1,Sector Nuevo Horizonte,7.898404,-72.543905,estimated
-e-cerca-de-avenida-5-1,Sector La Ínsula,7.928309,-72.497099,estimated
+e-cerca-de-avenida-5-1,Sector La Ínsula,7.928513,-72.497961,estimated
 e-cerca-de-avenida-5-este-1,Sector María Eugenia Riascos,7.885712,-72.542608,estimated
 e-cerca-de-avenida-5-este-2,Sector María Eugenia Riascos,7.886283,-72.543370,estimated
 e-cerca-de-avenida-5-este-3,Sector María Eugenia Riascos,7.886597,-72.543769,estimated
@@ -870,9 +1269,15 @@ e-cerca-de-calle-1-1,Sector La Concordia,7.945456,-72.503571,estimated
 e-cerca-de-calle-11-1,Sector Ciudadela El Progreso,7.903649,-72.537647,estimated
 e-cerca-de-calle-15-1,Sector La Pradera,7.861586,-72.474308,estimated
 e-cerca-de-calle-15-2,Sector La Pradera,7.861614,-72.474386,estimated
-e-cerca-de-calle-1b-1,Sector Los Azafranes,7.928161,-72.494978,estimated
+e-cerca-de-calle-18-1,Calle 18,7.920196,-72.605936,estimated
+e-cerca-de-calle-1b-4,Sector Los Azafranes,7.927973,-72.495566,estimated
 e-cerca-de-calle-2-1,Sector Los Estoraques,7.899739,-72.541411,estimated
-e-cerca-de-calle-28-1,Calle 28,7.811369,-72.474722,estimated
+e-cerca-de-calle-2-2,Sector Barrio Buenos Aires,7.932186,-72.516916,estimated
+e-cerca-de-calle-22-1,Sector Cuberos Niño,7.874232,-72.507333,estimated
+e-cerca-de-calle-23-1,Sector Cuberos Niño,7.875475,-72.508177,estimated
+e-cerca-de-calle-25-2,Sector Santo Domingo,7.872866,-72.503194,estimated
+e-cerca-de-calle-3-1,Sector La Concordia,7.944909,-72.503206,estimated
+e-cerca-de-calle-30-1,Calle 30,7.811369,-72.474722,estimated
 e-cerca-de-calle-30c-1,Sector Gerónimo Uribe,7.881830,-72.538546,estimated
 e-cerca-de-calle-30c-2,Sector Gerónimo Uribe,7.882446,-72.538991,estimated
 e-cerca-de-calle-30c-3,Sector Gerónimo Uribe,7.882863,-72.539288,estimated
@@ -881,6 +1286,8 @@ e-cerca-de-calle-31-2,Sector María Eugenia Riascos,7.884397,-72.541088,estimate
 e-cerca-de-calle-33-1,Sector Las Delicias,7.872050,-72.532528,estimated
 e-cerca-de-calle-33-2,Sector Las Delicias,7.872101,-72.532589,estimated
 e-cerca-de-calle-34b-1,Sector La Concordia,7.946699,-72.502965,estimated
+e-cerca-de-calle-4-1,Sector La Concordia,7.944648,-72.503221,estimated
+e-cerca-de-calle-47a-1,Sector Escalabrini,7.939653,-72.525049,estimated
 e-cerca-de-calle-52-1,Sector Escalabrini,7.939736,-72.527921,estimated
 e-cerca-de-calle-52-2,Calle 52 (Colegio Scalabrini),7.938910,-72.528692,estimated
 e-cerca-de-calle-52-3,Sector Escalabrini,7.940738,-72.526927,estimated
@@ -891,17 +1298,22 @@ e-cerca-de-calle-7-1,Sector Los Estoraques,7.901169,-72.538898,estimated
 e-cerca-de-calle-7-2,Sector Campo Verde,7.858732,-72.473779,estimated
 e-cerca-de-calle-7-3,Calle 7,7.897211,-72.479374,estimated
 e-cerca-de-calle-8-1,Sector Los Azafranes,7.929174,-72.494527,estimated
+e-cerca-de-calle-8-3,Central de Abastos - Los Azafranes,7.929231,-72.494471,estimated
 e-cerca-de-carrera-10-1,Sector Gran Colombia,7.813710,-72.474863,estimated
 e-cerca-de-carrera-6-1,Sector La Playita,7.817666,-72.450082,estimated
 e-cerca-de-carrera-6-2,San Antonio del Táchira - Centro,7.819044,-72.441931,estimated
 e-cerca-de-carrera-6-3,San Antonio del Táchira - Centro,7.819936,-72.441834,estimated
 e-cerca-de-carrera-6-4,Sector La Playita,7.817726,-72.450024,estimated
 e-cerca-de-carrera-8-1,San Antonio del Táchira - Centro,7.811694,-72.444774,estimated
+e-cerca-de-carrera-8-2,Sector Samanes de Alquería,7.844634,-72.470460,estimated
 e-cerca-de-via-a-san-faustino-1,Vía a San Faustino,7.942111,-72.490685,estimated
 e-cerca-de-via-a-san-faustino-2,Vía a San Faustino,7.943143,-72.490066,estimated
 e-cerca-de-via-a-san-rafael-1,Sector Santa Clara,7.868071,-72.502019,estimated
 e-cerca-de-via-a-urena-1,Vía a Ureña - Puente Internacional,7.916947,-72.462280,estimated
 e-cerca-de-via-bocono-1,Sector Samanes de Alquería,7.844986,-72.468356,estimated
+e-cerro-pico-1,Cerro Pico,7.921307,-72.546176,estimated
+e-cerro-pico-2,Cerro Pico,7.922293,-72.545514,estimated
+e-daniel-jordan-1,Daniel Jordán,7.818093,-72.511185,estimated
 e-diagonal-7-con-calle-0-1,Diagonal 7 con Calle 0,7.836819,-72.469874,estimated
 e-diagonal-7-con-calle-1-norte-1,Diagonal 7 con Calle 1 Norte,7.837331,-72.469542,estimated
 e-diagonal-7-con-calle-3-1,Diagonal 7 con Calle 3,7.834420,-72.471059,estimated
@@ -909,8 +1321,8 @@ e-diagonal-7-con-carrera-5a-1,Diagonal 7 con Carrera 5A,7.838157,-72.469151,esti
 e-diagonal-santander-cerca-de-avenida-libertadores-2,Diagonal Santander - Ecoparque Pamplonita,7.884853,-72.490458,estimated
 e-diagonal-santander-cerca-de-avenida-libertadores-3,Diagonal Santander - Ecoparque Pamplonita,7.884709,-72.489930,estimated
 e-diagonal-santander-cerca-de-avenida-libertadores-5,Diagonal Santander - Ecoparque Pamplonita,7.885779,-72.491546,estimated
+e-diagonal-santander-cerca-de-calle-1a-norte-3,Diagonal Santander - 6 de Enero,7.899798,-72.511186,estimated
 e-diagonal-santander-cerca-de-calle-1b-norte-1,Diagonal Santander - 6 de Enero,7.900620,-72.511760,estimated
-e-diagonal-santander-cerca-de-calle-1b-norte-5,Diagonal Santander - 6 de Enero,7.899798,-72.511186,estimated
 e-diagonal-santander-cerca-de-calle-23e-1,Diagonal Santander - Rivers Country,7.884234,-72.489234,estimated
 e-diagonal-santander-cerca-de-calle-8-2,Diagonal Santander - 6 de Enero,7.902405,-72.512658,estimated
 e-diagonal-santander-cerca-de-calle-8-3,Diagonal Santander - 6 de Enero,7.902385,-72.512484,estimated
@@ -918,12 +1330,11 @@ e-diagonal-santander-cerca-de-rotonda-san-mateo-1,Diagonal Santander - San Mateo
 e-diagonal-santander-cerca-de-rotonda-san-mateo-2,Diagonal Santander - Rivers Country,7.883245,-72.488053,estimated
 e-diagonal-santander-cerca-de-rotonda-san-mateo-3,Diagonal Santander - Rivers Country,7.883461,-72.487951,estimated
 e-diagonal-santander-con-autopista-atalaya-1,Diagonal Santander con Autopista Atalaya,7.908196,-72.517270,estimated
-e-diagonal-santander-con-autopista-atalaya-2,Diagonal Santander con Autopista Atalaya,7.907888,-72.517592,estimated
 e-diagonal-santander-con-autopista-atalaya-3,Diagonal Santander con Autopista Atalaya,7.908214,-72.518020,estimated
 e-diagonal-santander-con-autopista-internacional-1,Diagonal Santander con Autopista Internacional,7.881287,-72.487102,estimated
 e-diagonal-santander-con-avenida-0-1,Diagonal Santander con Avenida 0,7.890746,-72.498795,estimated
 e-diagonal-santander-con-avenida-0-2,Diagonal Santander con Avenida 0,7.907527,-72.515639,estimated
-e-diagonal-santander-con-avenida-0-3,Diagonal Santander con Avenida 0,7.906713,-72.514994,estimated
+e-diagonal-santander-con-avenida-0-4,Diagonal Santander con Avenida 0,7.890643,-72.498964,estimated
 e-diagonal-santander-con-avenida-15-1,Diagonal Santander con Avenida 15,7.907146,-72.515604,estimated
 e-diagonal-santander-con-avenida-16-1,Diagonal Santander con Avenida 16,7.907494,-72.515899,estimated
 e-diagonal-santander-con-avenida-4-1,Diagonal Santander con Avenida 4,7.894206,-72.504263,estimated
@@ -934,6 +1345,7 @@ e-diagonal-santander-con-avenida-aeropuerto-1,Diagonal Santander con Avenida Aer
 e-diagonal-santander-con-avenida-aeropuerto-3,Diagonal Santander con Avenida Aeropuerto,7.897765,-72.509187,estimated
 e-diagonal-santander-con-avenida-de-la-gran-colombia-1,Diagonal Santander con Avenida de La Gran Colombia,7.889149,-72.496454,estimated
 e-diagonal-santander-con-avenida-de-la-gran-colombia-2,Diagonal Santander con Avenida de La Gran Colombia,7.889107,-72.496744,estimated
+e-diagonal-santander-con-avenida-de-la-gran-colombia-3,Diagonal Santander con Avenida de La Gran Colombia,7.888435,-72.495937,estimated
 e-diagonal-santander-con-avenida-kennedy-1,Diagonal Santander con Avenida Kennedy,7.904733,-72.513847,estimated
 e-diagonal-santander-con-calle-0-norte-1,Diagonal Santander con Calle 0 Norte,7.904436,-72.513516,estimated
 e-diagonal-santander-con-calle-1-2,Diagonal Santander con Calle 1,7.895850,-72.506631,estimated
@@ -941,28 +1353,54 @@ e-diagonal-santander-con-calle-2-1,Diagonal Santander con Calle 2,7.895067,-72.5
 e-diagonal-santander-con-calle-3-1,Diagonal Santander con Calle 3,7.894157,-72.503896,estimated
 e-diagonal-santander-con-calle-4-1,Diagonal Santander con Calle 4,7.893426,-72.503103,estimated
 e-diagonal-santander-con-calle-5-1,Diagonal Santander con Calle 5,7.903234,-72.513068,estimated
+e-diagonal-santander-con-calle-5-3,Diagonal Santander con Calle 5,7.892516,-72.501416,estimated
+e-diagonal-santander-con-calle-6-1,Diagonal Santander con Calle 6,7.891797,-72.500683,estimated
 e-diagonal-santander-con-calle-7-1,Diagonal Santander con Calle 7,7.890917,-72.499383,estimated
 e-diagonal-santander-con-calle-8-1,Diagonal Santander con Calle 8,7.890108,-72.498192,estimated
 e-diagonal-santander-con-calle-9-1,Diagonal Santander con Calle 9,7.889307,-72.497023,estimated
+e-dona-nidia-1,Doña Nidia,7.892181,-72.530271,estimated
+e-el-porvenir-1,El Porvenir,7.948180,-72.519470,estimated
 e-escalabrini-1,Escalabrini,7.940550,-72.522977,estimated
 e-escalabrini-2,Escalabrini,7.938756,-72.530074,estimated
+e-gaitan-1,Gaitán,7.879004,-72.520784,estimated
+e-garcia-herreros-1,García Herreros,7.931666,-72.495657,estimated
 e-jardin-plaza-1,Jardín Plaza,7.922153,-72.478934,estimated
 e-juan-frio-1,Juan Frío,7.782936,-72.473094,estimated
 e-la-palmita-1,La Palmita,7.809195,-72.475733,estimated
 e-la-parada-1,La Parada,7.818506,-72.453774,estimated
 e-la-parada-2,La Parada,7.819261,-72.454329,estimated
+e-la-sabana-1,La Sabana,7.828092,-72.506394,estimated
+e-la-sabana-2,La Sabana,7.827558,-72.506073,estimated
+e-la-sabana-3,La Sabana,7.835795,-72.504189,estimated
+e-la-sabana-4,La Sabana,7.836070,-72.505195,estimated
 e-los-estoraques-1,Los Estoraques,7.924074,-72.548294,estimated
+e-montebello-1,Montebello,7.812405,-72.519913,estimated
+e-montebello-2,Montebello,7.795271,-72.518004,estimated
+e-montebello-3,Montebello,7.791404,-72.521192,estimated
+e-montebello-4,Montebello - Betania,7.795946,-72.518204,estimated
+e-montebello-5,Montebello,7.796395,-72.518867,estimated
+e-montebello-6,Montebello,7.801709,-72.520376,estimated
+e-motilones-1,Motilones,7.933023,-72.522514,estimated
+e-motilones-2,Motilones,7.927948,-72.518527,estimated
 e-nuevo-horizonte-1,Nuevo Horizonte,7.896595,-72.541446,estimated
+e-nuevo-horizonte-2,Nuevo Horizonte,7.895324,-72.537657,estimated
+e-parque-de-el-zulia-1,Parque de El Zulia,7.931116,-72.601490,estimated
 e-peaje-los-acacios-1,Peaje Los Acacios,7.722023,-72.570346,estimated
 e-puente-san-luis-con-avenida-2-1,Puente San Luis con Avenida 2,7.898004,-72.482557,estimated
 e-puente-san-rafael-con-avenida-2-1,Puente San Rafael con Avenida 2,7.867607,-72.499451,estimated
+e-puente-san-rafael-con-avenida-2-2,Puente San Rafael con Avenida 2,7.868048,-72.500192,estimated
 e-puente-san-rafael-con-via-cuarteles-san-pedro-1,Puente San Rafael con Vía Cuarteles - San Pedro,7.869939,-72.501541,estimated
 e-redoma-aeropuerto-1,Redoma Aeropuerto,7.921882,-72.501556,estimated
 e-rincon-del-rodeo-1,Rincón del Rodeo,7.893162,-72.554911,estimated
 e-rotonda-arnulfo-briceno-con-avenida-de-la-gran-colombia-1,Rotonda Arnulfo Briceño con Avenida de La Gran Colombia,7.898351,-72.485480,estimated
 e-rotonda-san-mateo-con-avenida-3-1,Rotonda San Mateo con Avenida 3,7.883151,-72.486781,estimated
 e-rotonda-san-mateo-con-avenida-pinar-del-rio-1,Rotonda San Mateo con Avenida Pinar del Río,7.882239,-72.487360,estimated
+e-rudesindo-soto-1,Rudesindo Soto,7.883985,-72.531817,estimated
 e-san-antonio-del-tachira-1,San Antonio del Táchira,7.825375,-72.436727,estimated
+e-san-cayetano-1,San Cayetano,7.877457,-72.624682,estimated
+e-santo-domingo-1,Santo Domingo,7.871773,-72.503035,estimated
+e-sena-1,SENA,7.915324,-72.493734,estimated
+e-sena-2,SENA,7.916421,-72.495558,estimated
 e-subida-san-juanito-con-calle-14-1,Subida San Juanito con Calle 14,7.885141,-72.464974,estimated
 e-subida-san-juanito-con-via-bocono-1,Subida San Juanito con Vía Boconó,7.884502,-72.463907,estimated
 e-terminal-chaparral-1,Terminal Chaparral,7.831645,-72.496671,estimated
@@ -970,10 +1408,20 @@ e-terminal-chaparral-2,Terminal Chaparral,7.831514,-72.496052,estimated
 e-terminal-de-transportes-2,Terminal de Transportes,7.895608,-72.507645,estimated
 e-terminal-de-transportes-7,Terminal de Transportes,7.897021,-72.508736,estimated
 e-terminal-de-transportes-8,Terminal de Transportes,7.897929,-72.507365,estimated
+e-terminal-de-transportes-9,Terminal de Transportes,7.895476,-72.508656,estimated
 e-terminal-de-urena-1,Terminal de Ureña,7.917971,-72.426663,estimated
 e-terminal-sabana-verde-1,Terminal Sabana Verde,7.900094,-72.545535,estimated
 e-terminal-sabana-verde-2,Terminal Sabana Verde,7.899670,-72.544979,estimated
+e-tierra-linda-1,Tierra Linda,7.813456,-72.512114,estimated
+e-tierra-linda-2,Tierra Linda,7.818191,-72.511495,estimated
+e-toledo-plata-1,Toledo Plata,7.945067,-72.517636,estimated
+e-transversal-17-con-calle-10-1,Transversal 17 con Calle 10,7.884736,-72.516252,estimated
 e-transversal-17-con-calle-12-1,Transversal 17 con Calle 12,7.882513,-72.515739,estimated
+e-transversal-17-con-calle-6b-1,Transversal 17 con Calle 6B,7.889303,-72.517081,estimated
+e-transversal-17-con-calle-7b-1,Transversal 17 con Calle 7B,7.887927,-72.516888,estimated
+e-transversal-17-con-calle-8-1,Transversal 17 con Calle 8,7.886504,-72.516518,estimated
+e-transversal-2-con-via-a-pamplona-1,Transversal 2 con Vía a Pamplona,7.804757,-72.519393,estimated
+e-trigal-del-norte-1,Trigal del Norte - Molinos del Norte,7.948895,-72.512341,estimated
 e-variante-la-floresta-con-avenida-7e-1,Variante La Floresta con Avenida 7E,7.839338,-72.493353,estimated
 e-variante-la-floresta-con-calle-36-1,Variante La Floresta con Calle 36,7.841794,-72.495776,estimated
 e-variante-la-floresta-con-calle-38-1,Variante La Floresta con Calle 38,7.844867,-72.498551,estimated
@@ -987,6 +1435,9 @@ e-via-a-juan-frio-cerca-de-carrera-7-1,Juan Frío,7.799376,-72.472946,estimated
 e-via-a-juan-frio-cerca-de-carrera-7-2,Juan Frío,7.798408,-72.472425,estimated
 e-via-a-ocana-con-autopista-atalaya-1,Vía a Ocaña con Autopista Atalaya,7.914013,-72.534302,estimated
 e-via-a-ocana-con-avenida-52-1,Vía a Ocaña con Avenida 52,7.912874,-72.533785,estimated
+e-via-a-ocana-con-avenida-70-1,Vía a Ocaña con Avenida 70,7.921651,-72.548193,estimated
+e-via-a-ocana-con-avenida-70-2,Vía a Ocaña con Avenida 70,7.920330,-72.549292,estimated
+e-via-a-ocana-con-via-ocana-cucuta-1,Vía a Ocaña con Vía a Ocaña,7.919418,-72.549963,estimated
 e-via-a-pamplona-1,Vía a Pamplona,7.788601,-72.521211,estimated
 e-via-a-pamplona-10,Vía a Pamplona - San Carlos,7.731396,-72.556733,estimated
 e-via-a-pamplona-11,Vía a Pamplona - El Trapiche,7.736701,-72.551137,estimated
@@ -1008,19 +1459,35 @@ e-via-a-pamplona-6,Vía a Pamplona - San Carlos,7.738208,-72.554353,estimated
 e-via-a-pamplona-7,Vía a Pamplona - San Carlos,7.732151,-72.559450,estimated
 e-via-a-pamplona-8,Vía a Pamplona - San Carlos,7.726383,-72.564781,estimated
 e-via-a-pamplona-9,Vía a Pamplona - San Carlos,7.726734,-72.563559,estimated
+e-via-a-pamplona-cerca-de-calle-17a-sur-1,Vía a Pamplona - Barrio Portal de Betania,7.799141,-72.521140,estimated
 e-via-a-pamplona-cerca-de-carrera-2-1,Vía a Pamplona - Los Vados,7.765973,-72.525874,estimated
 e-via-a-pamplona-cerca-de-carrera-4-1,Vía a Pamplona - La Garita,7.745703,-72.543446,estimated
+e-via-a-pamplona-con-calle-10-sur-1,Vía a Pamplona con Calle 10 Sur,7.806931,-72.517463,estimated
+e-via-a-pamplona-con-calle-10-sur-2,Vía a Pamplona con Calle 10 Sur,7.805872,-72.517953,estimated
+e-via-a-pamplona-con-calle-11a-s-1,Vía a Pamplona con Calle 11A Sur,7.805081,-72.518558,estimated
 e-via-a-pamplona-con-calle-13-1,Vía a Pamplona con Calle 13,7.804286,-72.519423,estimated
+e-via-a-pamplona-con-calle-13-2,Vía a Pamplona con Calle 13,7.810520,-72.516934,estimated
+e-via-a-pamplona-con-calle-15-1,Vía a Pamplona con Calle 15,7.813450,-72.516488,estimated
+e-via-a-pamplona-con-calle-15b-1,Vía a Pamplona con Calle 15B,7.814091,-72.516359,estimated
+e-via-a-pamplona-con-calle-16-1,Vía a Pamplona con Calle 16,7.814410,-72.516289,estimated
+e-via-a-pamplona-con-calle-17-1,Vía a Pamplona con Calle 17,7.815760,-72.515894,estimated
+e-via-a-pamplona-con-calle-17a-1,Vía a Pamplona con Calle 17A,7.816229,-72.515746,estimated
 e-via-a-pamplona-con-calle-19a-s-1,Vía a Pamplona con Calle 19A Sur,7.796842,-72.521420,estimated
 e-via-a-pamplona-con-calle-19a-s-2,Vía a Pamplona con Calle 19A Sur,7.797102,-72.521264,estimated
 e-via-a-pamplona-con-calle-2-1,Vía a Pamplona con Calle 2,7.769421,-72.524097,estimated
 e-via-a-pamplona-con-calle-2-2,Vía a Pamplona con Calle 2,7.768452,-72.524149,estimated
-e-via-a-pamplona-con-calle-35-1,Vía a Pamplona con Calle 35,7.812160,-72.516843,estimated
+e-via-a-pamplona-con-calle-2-3,Vía a Pamplona con Calle 2,7.815121,-72.516246,estimated
+e-via-a-pamplona-con-calle-2c-s-1,Vía a Pamplona con Calle 2C Sur,7.813020,-72.516694,estimated
 e-via-a-pamplona-con-calle-3a-1,Vía a Pamplona con Calle 3A,7.804698,-72.519333,estimated
 e-via-a-pamplona-con-calle-5-sur-1,Vía a Pamplona con Calle 5 Sur,7.812030,-72.516713,estimated
+e-via-a-pamplona-con-calle-5b-1,Vía a Pamplona con Calle 5B,7.818409,-72.515025,estimated
 e-via-a-pamplona-con-calle-6-1,Vía a Pamplona con Calle 6,7.773377,-72.523184,estimated
+e-via-a-pamplona-con-calle-6-sur-1,Vía a Pamplona con Calle 6 Sur,7.809400,-72.517104,estimated
 e-via-a-pamplona-con-calle-6b-1,Vía a Pamplona con Calle 6B,7.820001,-72.514632,estimated
 e-via-a-pamplona-con-calle-7a-1,Vía a Pamplona con Calle 7A,7.819869,-72.514520,estimated
+e-via-a-pamplona-con-calle-8-sur-1,Vía a Pamplona con Calle 8 Sur,7.808020,-72.517314,estimated
+e-via-a-pamplona-con-calle-8a-s-1,Vía a Pamplona con Calle 8A Sur,7.808050,-72.517470,estimated
+e-via-a-pamplona-con-calle-9b-sur-1,Vía a Pamplona con Calle 9B Sur,7.805786,-72.517823,estimated
 e-via-a-pamplona-con-carrera-3-1,Vía a Pamplona con Carrera 3,7.775420,-72.523023,estimated
 e-via-a-pamplona-con-carrera-3-2,Vía a Pamplona con Carrera 3,7.776548,-72.522602,estimated
 e-via-a-pamplona-con-carrera-4-1,Vía a Pamplona con Carrera 4,7.742597,-72.546496,estimated
@@ -1045,12 +1512,13 @@ e-via-bocono-cerca-de-anillo-vial-oriental-1,Vía Boconó - Los Trapiches,7.8732
 e-via-bocono-cerca-de-autopista-internacional-1,Vía Boconó - Lomita Nueva,7.848340,-72.468079,estimated
 e-via-bocono-cerca-de-autopista-internacional-2,Vía Boconó - Lomita Nueva,7.849265,-72.467902,estimated
 e-via-bocono-cerca-de-avenida-1-2,Vía Boconó - Santa Ana,7.890186,-72.462389,estimated
-e-via-bocono-cerca-de-avenida-27-1,Vía Boconó - Santa Ana,7.890161,-72.462312,estimated
 e-via-bocono-cerca-de-avenida-28-1,Vía Boconó - La Carolina,7.880297,-72.463960,estimated
 e-via-bocono-cerca-de-calle-1-1,Vía Boconó - Lomita Nueva,7.852466,-72.466916,estimated
 e-via-bocono-cerca-de-calle-1-2,Vía Boconó - Lomita Nueva,7.853110,-72.466813,estimated
+e-via-bocono-cerca-de-calle-12-norte-1,Vía Boconó - Lomita Nueva,7.850272,-72.467513,estimated
 e-via-bocono-cerca-de-calle-3-1,Vía Boconó - San Javier,7.860803,-72.464570,estimated
 e-via-bocono-cerca-de-calle-3-2,Vía Boconó - San Javier,7.860610,-72.464703,estimated
+e-via-bocono-cerca-de-calle-8-2,Vía Boconó - Santa Ana,7.890161,-72.462312,estimated
 e-via-bocono-con-anillo-vial-oriental-1,Vía Boconó con Anillo Vial Oriental,7.893624,-72.462073,estimated
 e-via-bocono-con-anillo-vial-oriental-3,Vía Boconó con Anillo Vial Oriental,7.874163,-72.463979,estimated
 e-via-bocono-con-avenida-2-1,Vía Boconó con Avenida 2,7.864700,-72.463194,estimated
@@ -1064,10 +1532,48 @@ e-via-bocono-con-calle-18-1,Vía Boconó con Calle 18,7.882183,-72.464061,estima
 e-via-bocono-con-calle-18-2,Vía Boconó con Calle 18,7.882441,-72.464170,estimated
 e-via-bocono-con-calle-2-1,Vía Boconó con Calle 2,7.869003,-72.462980,estimated
 e-via-bocono-con-carrera-5a-1,Vía Boconó con Carrera 5A,7.844792,-72.468882,estimated
+e-via-bocono-con-carrera-5a-2,Vía Boconó con Carrera 5A,7.846104,-72.468051,estimated
 e-via-bocono-con-subida-san-juanito-1,Vía Boconó con Subida San Juanito,7.884608,-72.463743,estimated
+e-via-ocana-cucuta-1,Vía a Ocaña - El Talento,7.916289,-72.556445,estimated
+e-via-ocana-cucuta-10,Vía a Ocaña,7.926243,-72.570616,estimated
+e-via-ocana-cucuta-15,Vía a Ocaña,7.928939,-72.576866,estimated
+e-via-ocana-cucuta-16,Vía a Ocaña - Las Lajitas,7.929674,-72.585451,estimated
+e-via-ocana-cucuta-17,Vía a Ocaña - El Zulia,7.932180,-72.593734,estimated
+e-via-ocana-cucuta-18,Vía a Ocaña - El Zulia,7.932328,-72.594641,estimated
+e-via-ocana-cucuta-19,Vía a Ocaña - Las Lajitas,7.929849,-72.587205,estimated
+e-via-ocana-cucuta-2,Vía a Ocaña,7.918878,-72.563581,estimated
+e-via-ocana-cucuta-20,Vía a Ocaña,7.928825,-72.579616,estimated
+e-via-ocana-cucuta-21,Vía a Ocaña,7.928809,-72.571853,estimated
+e-via-ocana-cucuta-22,Vía a Ocaña,7.922364,-72.567468,estimated
+e-via-ocana-cucuta-23,Vía a Ocaña,7.917210,-72.561509,estimated
+e-via-ocana-cucuta-28,Vía a Ocaña,7.920846,-72.566121,estimated
+e-via-ocana-cucuta-29,Vía a Ocaña - El Talento,7.915943,-72.559435,estimated
+e-via-ocana-cucuta-3,Vía a Ocaña,7.924632,-72.569310,estimated
+e-via-ocana-cucuta-4,Vía a Ocaña,7.928935,-72.574910,estimated
+e-via-ocana-cucuta-5,Vía a Ocaña,7.929943,-72.582865,estimated
+e-via-ocana-cucuta-6,Vía a Ocaña - Las Lajitas,7.931361,-72.590573,estimated
+e-via-ocana-cucuta-7,Vía a Ocaña - Las Lajitas,7.931828,-72.592634,estimated
+e-via-ocana-cucuta-8,Vía a Ocaña - Las Lajitas,7.929691,-72.584933,estimated
+e-via-ocana-cucuta-9,Vía a Ocaña,7.928874,-72.576998,estimated
+e-via-ocana-cucuta-con-calle-6-1,Vía a Ocaña con Calle 6,7.932196,-72.600370,estimated
+e-via-ocana-cucuta-con-via-a-ocana-1,Vía a Ocaña con Vía a Ocaña,7.918033,-72.552432,estimated
+e-via-ocana-cucuta-con-via-a-ocana-2,Vía a Ocaña con Vía a Ocaña,7.918377,-72.551353,estimated
 e-via-rural-1,Sector Juana Rangel,7.892623,-72.553022,estimated
 e-via-rural-10,Ureña - Vía al terminal,7.920543,-72.451968,estimated
+e-via-rural-11,Sector Piedras,7.919133,-72.606926,estimated
+e-via-rural-12,Sector Las Piedras,7.913055,-72.611921,estimated
+e-via-rural-13,Sector Garrocha,7.907103,-72.616992,estimated
+e-via-rural-14,Sector La Quinta,7.906331,-72.624818,estimated
+e-via-rural-15,Sector La Quinta,7.900258,-72.627577,estimated
+e-via-rural-16,Sector Caseteja,7.892648,-72.625811,estimated
+e-via-rural-17,Sector Caseteja,7.884927,-72.624349,estimated
+e-via-rural-18,Sector Caseteja,7.885144,-72.624316,estimated
+e-via-rural-19,Sector Caseteja,7.893064,-72.625847,estimated
 e-via-rural-2,Sector Juana Rangel,7.892656,-72.552820,estimated
+e-via-rural-20,Sector La Quinta,7.900876,-72.627486,estimated
+e-via-rural-21,Sector La Quinta,7.906333,-72.623985,estimated
+e-via-rural-22,Sector Garrocha,7.907715,-72.616182,estimated
+e-via-rural-23,Sector Las Piedras,7.913961,-72.611066,estimated
 e-via-rural-3,Sector Juana Rangel,7.893189,-72.552937,estimated
 e-via-rural-4,Vía a Ureña - Puente Internacional,7.918300,-72.459820,estimated
 e-via-rural-5,Ureña - Vía al terminal,7.918514,-72.456865,estimated
@@ -1079,6 +1585,7 @@ e-villa-la-paz-1,Villa la Paz,7.879337,-72.532644,estimated
 e-villa-silvania-1,Villa Silvania,7.876952,-72.464136,estimated
 e-vista-hermosa-1,Vista Hermosa,7.853765,-72.484754,estimated
 i-terminal-de-transportes-1,Terminal de Transportes,7.896513,-72.507814,inventory
+i-terminal-de-transportes-10,Terminal de Transportes,7.896016,-72.506666,inventory
 i-terminal-de-transportes-3,Terminal de Transportes,7.896556,-72.507702,inventory
 i-terminal-de-transportes-4,Terminal de Transportes,7.895313,-72.506556,inventory
 i-terminal-de-transportes-5,Terminal de Transportes,7.896238,-72.506901,inventory
@@ -1086,5 +1593,6 @@ i-terminal-de-transportes-6,Terminal de Transportes,7.895641,-72.507888,inventor
 osm-10800481762,Parada Bus Universitario UniPamplona,7.836966,-72.464221,osm
 osm-3231727090,Diagonal Santander con Calle 1,7.895696,-72.506179,osm
 osm-4401467292,Avenida 7 con Calle 2,7.895100,-72.507467,osm
+osm-5648654724,Parque Mercedes Ábrego,7.887857,-72.507260,osm
 osm-587571224,Avenida 8 con Calle 3,7.893713,-72.508454,osm
 osm-587590787,Calle 8 con Diagonal Santander,7.890049,-72.498379,osm
