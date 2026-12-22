@@ -12,7 +12,7 @@ import build_gtfs as b
 def dist(a, c):
     return math.hypot((a[0] - c[0]) * 110590, (a[1] - c[1]) * 110270)
 
-LINES, PATTERNS = 28, 45
+LINES, PATTERNS = 67, 123
 
 
 class FeedTests(unittest.TestCase):
@@ -95,6 +95,20 @@ class FeedTests(unittest.TestCase):
                 right += cross < 0
                 total += 1
         self.assertGreater(right / total, 0.9)
+
+    def test_routes_from_the_old_catalogue_carry_a_warning(self):
+        old = [r for r in self.t["routes"] if "2021" in r["route_desc"]]
+        self.assertEqual(len(old), 39)
+        self.assertEqual({r["agency_id"] for r in old}, b.OLD_SOURCE)
+
+    def test_buses_avoid_the_church_of_san_luis(self):
+        # Since June 2023 buses to Avenida Demetrio Mendoza use Calle 14 and Avenida 5, not Avenida 3.
+        church = (7.89506, -72.48249)
+        for pid, line in self.lines.items():
+            for p, q in zip(line, line[1:]):
+                steps = max(1, int((q[0] - p[0]) / 10))
+                near = min(dist((p[1] + (q[1] - p[1]) * i / steps, p[2] + (q[2] - p[2]) * i / steps), church) for i in range(steps + 1))
+                self.assertFalse(near < 20 and q[1] - p[1] > 0.00005, pid)
 
     def test_public_names(self):
         for s in self.t["stops"]:

@@ -21,8 +21,17 @@ AGENCIES = {
     "corta-distancia": ("Corta Distancia", "https://cortadistancia.com.co/"),
     "coomicro": ("Coomicro", "https://coomicroltda.com.co/nuestras-rutas/"),
     "trans-oriental": ("Trans Oriental", "https://www.transoriental.com.co/Acercade.html"),
+    # These companies have no website for passengers, so the link goes to the transport authority.
+    "trasan": ("Trasan", "https://amc.gov.co/amc/"),
+    "guasimales": ("Trans Guasimales", "https://amc.gov.co/amc/"),
+    "tonchala": ("Trans Tonchalá", "https://amc.gov.co/amc/"),
+    "ontiveros": ("Transontiveros", "https://amc.gov.co/amc/"),
+    "transpetrolea": ("Transpetrolea", "https://amc.gov.co/amc/"),
+    "cootransfronorte": ("Cootransfronorte", "https://amc.gov.co/amc/"),
 }
+OLD_SOURCE = {"trasan", "guasimales", "tonchala", "ontiveros", "transpetrolea", "cootransfronorte"}
 NOTE = "Paraderos, frecuencia y horas de paso aproximados."
+OLD_NOTE = "Ruta según un catálogo de 2021. Puede haber cambiado o ya no prestar servicio. " + NOTE
 DAY_NAMES = ("monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday")
 SERVICES = {"weekday": (1, 1, 1, 1, 1, 0, 0), "saturday": (0, 0, 0, 0, 0, 1, 0), "sunday": (0, 0, 0, 0, 0, 0, 1)}
 
@@ -66,7 +75,7 @@ def build(start):
         t["agency"].append(dict(agency_id=aid, agency_name=name, agency_url=url, agency_timezone="America/Bogota", agency_lang="es"))
     for rid, r in routes.items():
         t["routes"].append(dict(route_id=rid, agency_id=r["agency_id"], route_short_name=r["short_name"], route_long_name=r["name"],
-                                route_desc=NOTE, route_type=3, route_color=r["color"], route_text_color=text_color(r["color"])))
+                                route_desc=OLD_NOTE if r["agency_id"] in OLD_SOURCE else NOTE, route_type=3, route_color=r["color"], route_text_color=text_color(r["color"])))
     for r in read("stops"):
         t["stops"].append(dict(stop_id=r["stop_id"], stop_name=r["stop_name"], stop_lat=r["lat"], stop_lon=r["lon"]))
     for r in read("shapes"):
