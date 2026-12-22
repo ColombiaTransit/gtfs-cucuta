@@ -1,0 +1,40 @@
+page,operator,code,route,length_km,run_minutes,round_trip_minutes,headway_minutes
+32,Cootransfronorte,CF-U2,Simón Bolívar / Centro,34,90,120,10
+33,Cootransfronorte,CF-U3,Simón Bolívar / Guaimaral / Centro,34,90,120,10
+34,Cootransfronorte,CF-U4,Santo Domingo / Centro / La Concordia,36,100,130,10
+35,Cootransfronorte,CF-U5,Por Venir / Guaimaral / Centro,36,90,120,10
+40,Transguasimales,GS-M1,Toledo Plata / Km 5 / La Sabana-Pt,33,115,150,8
+41,Transguasimales,GS-M2,La Sabana-Pt / Camilo Daza,39,102,133,10
+42,Transguasimales,GS-M3,La Sabana-Pt / Nidia,50,120,160,10
+43,Transguasimales,GS-M4,Montebello-Pt / Nogal / Motilones Cll 34,57,105,150,6
+44,Transguasimales,GS-M5,García Herrero / Tierra Linda-Pt,36,80,102,5
+45,Transguasimales,GS-M7,La Sabana-Pt / Sena,33,90,115,6
+46,Transguasimales,GS-M8,Tierra Linda-Pt / Terminal,24,50,66,5
+47,Transguasimales,GS-M9,La Sabana-Pt / Terminal,20,70,90,6
+48,Transguasimales,GS-U16,Cll. 30 / Motilones / Gaitán,53,150,,20
+49,Transguasimales,GS-M11,Montebello-Pt / Terminal,29,60,77,8
+54,Transpetrolea,TP-M1,Rudesindo Soto / Cenabastos,24,70,90,20
+55,Transpetrolea,TP-M2,Cenabastos / Zulia / San Cayetano,60,165,,15
+56,Transpetrolea,TP-M3,Los Patios / El Zulia,55,150,180,15
+60,Trasan,TS-M1,Tierra Linda-Pt / Terminal,24,70,96,12
+61,Trasan,TS-M2,Tierra Linda-Pt / Cerro Pico,37.1,90,124,4
+62,Trasan,TS-M3,Montebello-Pt / Villa Silvania,48.1,90,124,12
+63,Trasan,TS-M4,Belen / V. Rosario / La Parada,50,110,150,20
+64,Trasan,TS-M5,Montebello-Pt / Americas / Motilones,52.8,110,152,12
+65,Trasan,TS-M6,Montebello-Pt / Sena,36.6,90,120,12
+66,Trasan,TS-M7,Betania-Pt / Trigal Del Norte,34,120,163,24
+67,Trasan,TS-M8,Cerro Pico / La Parada,41,130,176,10
+68,Trasan,TS-M9,Cerro Pico / Aeropuerto / Av. Libertadores / La Parada,43,130,176,14
+69,Trasan,TS-M10,Camilo Daza / La Parada,47,147,196,20
+74,Tonchala,TC-M1,Molinos / Montebello-Pt,43,120,165,8
+75,Tonchala,TC-M2,Montebello-Pt / Nv. Horizonte,37,120,154,8
+76,Tonchala,TC-M3,Montebello-Pt / Cenabastos,39,90,124,5
+77,Tonchala,TC-M4,Escobal / Montebello-Pt,36,90,124,5
+78,Tonchala,TC-M5,Montebello-Pt / Zulima / Cenabastos,38,100,114,8
+79,Tonchala,TC-M6,Montebello-Pt / Terminal,26,70,96,15
+80,Tonchala,TC-M8,Zulima / Bella Vista,55,140,200,15
+84,Ontiveros,OT-M1,Montebello-Pt / Cenabastos,35,85,113,10
+85,Ontiveros,OT-M2,Montebello-Pt / Sevilla / Cenabastos,35,85,113,10
+86,Ontiveros,OT-M3,Sabana-Pt / Cenabastos,27,75,100,10
+87,Ontiveros,OT-M6,Tierra Linda-Pt / Terminal,22,60,80,8
+88,Ontiveros,OT-M7,Daniel Jordan-Pt / Terminal,21,60,80,8

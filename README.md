@@ -23,6 +23,7 @@ This writes `build/gtfs-cucuta.zip` from the tables in `data/`. The calendar cov
 
 The notes and data in [`research/`](research/) are the starting point for the other companies:
 
+- [Route booklet of 2021](research/route-booklet-2021.md): maps, lengths and headways of 39 routes
 - [Operators](research/remaining-operators.md), and [older route descriptions](research/additional-historical-route-sources.md) of Trasan and Transontiveros
 - [Headways](research/data/pmss_2022_intervals.csv) and [speeds](research/data/pmss_2022_operator_speeds.csv) in the mobility study of 2022
 - [Draft request for information](research/solicitud-informacion-amc.md) to the Área Metropolitana de Cúcuta, not sent yet
@@ -31,6 +32,6 @@ The notes mention scripts, workflows and data that are no longer in the reposito
 
 ## Next steps
 
-- Get route lines for Trasan, Trans Guasimales, Trans Tonchalá, Transontiveros and Transpetrolea.
+- Trace the 39 routes in the booklet of 2021, and find out which of them still run.
 - Ask Coomicro and Trans Oriental for their last departures and weekend service.
 - Ask Corta Distancia for the way back from San Antonio through Boconó.
