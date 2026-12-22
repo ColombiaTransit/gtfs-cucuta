@@ -797,7 +797,6 @@ e-barrio-la-concordia-1,Barrio La Concordia,7.947417,-72.502885,estimated
 e-barrio-simon-bolivar-1,Barrio Simón Bolívar,7.950540,-72.521190,estimated
 e-belen-1,Belén,7.891009,-72.546479,estimated
 e-bellavista-1,Bellavista,7.876306,-72.481996,estimated
-e-betania-1,Betania,7.795946,-72.518204,estimated
 e-calle-0a-norte-cerca-de-calle-1-1,Calle 0A Norte - Altos Pamplonita,7.902851,-72.473926,estimated
 e-calle-0a-norte-con-calle-0-1,Calle 0A Norte con Calle 0,7.901810,-72.471814,estimated
 e-calle-0c-con-avenida-1a-norte-1,Calle 0C con Avenida 1A Norte,7.946499,-72.504230,estimated
@@ -1233,8 +1232,6 @@ e-carrera-9-cerca-de-carrera-10-1,Carrera 9 - Gran Colombia,7.813397,-72.474373,
 e-carrera-9-con-calle-4-1,Carrera 9 con Calle 4,7.833758,-72.472834,estimated
 e-carrera-9-con-calle-7-1,Carrera 9 con Calle 7,7.831248,-72.473060,estimated
 e-central-de-abastos-1,Central de Abastos,7.929372,-72.492436,estimated
-e-central-de-abastos-2,Central de Abastos,7.929196,-72.494487,estimated
-e-central-de-abastos-3,Central de Abastos,7.933217,-72.490584,estimated
 e-central-de-abastos-4,Central de Abastos,7.924974,-72.493526,estimated
 e-central-de-abastos-5,Central de Abastos,7.918251,-72.493924,estimated
 e-central-de-abastos-6,Central de Abastos,7.926325,-72.492874,estimated
@@ -1255,7 +1252,7 @@ e-cerca-de-autopista-internacional-1,Sector Samanes de Alquería,7.843926,-72.46
 e-cerca-de-avenida-11-1,Sector Escalabrini,7.941365,-72.526116,estimated
 e-cerca-de-avenida-11a-1,Sector Cuberos Niño,7.875751,-72.508670,estimated
 e-cerca-de-avenida-2-1,Sector Los Azafranes,7.927471,-72.493772,estimated
-e-cerca-de-avenida-2-2,Sector García Herreros,7.933231,-72.490616,estimated
+e-cerca-de-avenida-2-2,Central de Abastos - García Herreros,7.933231,-72.490616,estimated
 e-cerca-de-avenida-28-1,Sector Villas de Belén,7.871627,-72.532062,estimated
 e-cerca-de-avenida-2a-1,Sector Virgilio Barco,7.942021,-72.502263,estimated
 e-cerca-de-avenida-2a-2,Sector Virgilio Barco,7.942168,-72.502315,estimated
@@ -1301,7 +1298,7 @@ e-cerca-de-calle-7-1,Sector Los Estoraques,7.901169,-72.538898,estimated
 e-cerca-de-calle-7-2,Sector Campo Verde,7.858732,-72.473779,estimated
 e-cerca-de-calle-7-3,Calle 7,7.897211,-72.479374,estimated
 e-cerca-de-calle-8-1,Sector Los Azafranes,7.929174,-72.494527,estimated
-e-cerca-de-calle-8-3,Sector Los Azafranes,7.929231,-72.494471,estimated
+e-cerca-de-calle-8-3,Central de Abastos - Los Azafranes,7.929231,-72.494471,estimated
 e-cerca-de-carrera-10-1,Sector Gran Colombia,7.813710,-72.474863,estimated
 e-cerca-de-carrera-6-1,Sector La Playita,7.817666,-72.450082,estimated
 e-cerca-de-carrera-6-2,San Antonio del Táchira - Centro,7.819044,-72.441931,estimated
@@ -1377,11 +1374,10 @@ e-la-sabana-2,La Sabana,7.827558,-72.506073,estimated
 e-la-sabana-3,La Sabana,7.835795,-72.504189,estimated
 e-la-sabana-4,La Sabana,7.836070,-72.505195,estimated
 e-los-estoraques-1,Los Estoraques,7.924074,-72.548294,estimated
-e-molinos-del-norte-1,Molinos del Norte,7.948895,-72.512341,estimated
 e-montebello-1,Montebello,7.812405,-72.519913,estimated
 e-montebello-2,Montebello,7.795271,-72.518004,estimated
 e-montebello-3,Montebello,7.791404,-72.521192,estimated
-e-montebello-4,Montebello,7.795946,-72.518204,estimated
+e-montebello-4,Montebello - Betania,7.795946,-72.518204,estimated
 e-montebello-5,Montebello,7.796395,-72.518867,estimated
 e-montebello-6,Montebello,7.801709,-72.520376,estimated
 e-motilones-1,Motilones,7.933023,-72.522514,estimated
@@ -1425,7 +1421,7 @@ e-transversal-17-con-calle-6b-1,Transversal 17 con Calle 6B,7.889303,-72.517081,
 e-transversal-17-con-calle-7b-1,Transversal 17 con Calle 7B,7.887927,-72.516888,estimated
 e-transversal-17-con-calle-8-1,Transversal 17 con Calle 8,7.886504,-72.516518,estimated
 e-transversal-2-con-via-a-pamplona-1,Transversal 2 con Vía a Pamplona,7.804757,-72.519393,estimated
-e-trigal-del-norte-1,Trigal del Norte,7.948895,-72.512341,estimated
+e-trigal-del-norte-1,Trigal del Norte - Molinos del Norte,7.948895,-72.512341,estimated
 e-variante-la-floresta-con-avenida-7e-1,Variante La Floresta con Avenida 7E,7.839338,-72.493353,estimated
 e-variante-la-floresta-con-calle-36-1,Variante La Floresta con Calle 36,7.841794,-72.495776,estimated
 e-variante-la-floresta-con-calle-38-1,Variante La Floresta con Calle 38,7.844867,-72.498551,estimated

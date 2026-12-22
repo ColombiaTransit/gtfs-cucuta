@@ -308,8 +308,8 @@ cd-turbay-0,cd-turbay,0,58,e-avenida-2-con-calle-21a-1,18691.0,4101,Cenabastos p
 cd-turbay-0,cd-turbay,0,59,e-avenida-2-con-calle-23-2,19000.5,4177,Cenabastos por Turbay
 cd-turbay-0,cd-turbay,0,60,e-avenida-2-cerca-de-calle-1b-3,19310.0,4254,Cenabastos por Turbay
 cd-turbay-0,cd-turbay,0,61,e-cerca-de-avenida-2-1,19619.5,4331,Cenabastos por Turbay
-cd-turbay-0,cd-turbay,0,62,e-central-de-abastos-2,19929.0,4408,Cenabastos por Turbay
-cd-turbay-1,cd-turbay,1,1,e-central-de-abastos-2,0.0,0,La Palmita por Turbay
+cd-turbay-0,cd-turbay,0,62,e-cerca-de-calle-8-3,19929.0,4408,Cenabastos por Turbay
+cd-turbay-1,cd-turbay,1,1,e-cerca-de-calle-8-3,0.0,0,La Palmita por Turbay
 cd-turbay-1,cd-turbay,1,2,e-avenida-2-cerca-de-calle-8a-2,246.7,61,La Palmita por Turbay
 cd-turbay-1,cd-turbay,1,3,e-avenida-2-cerca-de-calle-1b-9,490.4,122,La Palmita por Turbay
 cd-turbay-1,cd-turbay,1,4,e-avenida-2-cerca-de-calle-1b-2,760.1,189,La Palmita por Turbay
@@ -4559,8 +4559,8 @@ tp-m1-0,tp-m1,0,35,e-avenida-2-con-calle-23-2,10771.0,2534,Central de Abastos
 tp-m1-0,tp-m1,0,36,e-avenida-2-cerca-de-calle-1b-3,11080.5,2607,Central de Abastos
 tp-m1-0,tp-m1,0,37,e-avenida-2-cerca-de-calle-8a-3,11415.8,2685,Central de Abastos
 tp-m1-0,tp-m1,0,38,e-avenida-2-con-calle-11-3,11733.9,2760,Central de Abastos
-tp-m1-0,tp-m1,0,39,e-central-de-abastos-3,12055.8,2837,Central de Abastos
-tp-m1-1,tp-m1,1,1,e-central-de-abastos-3,0.0,0,Rudesindo Soto
+tp-m1-0,tp-m1,0,39,e-cerca-de-avenida-2-2,12055.8,2837,Central de Abastos
+tp-m1-1,tp-m1,1,1,e-cerca-de-avenida-2-2,0.0,0,Rudesindo Soto
 tp-m1-1,tp-m1,1,2,e-avenida-2-con-calle-11-2,386.8,91,Rudesindo Soto
 tp-m1-1,tp-m1,1,3,e-avenida-2-cerca-de-calle-8a-4,628.7,148,Rudesindo Soto
 tp-m1-1,tp-m1,1,4,e-avenida-2-cerca-de-calle-1b-8,863.0,203,Rudesindo Soto
@@ -5616,7 +5616,7 @@ ts-m6-1,ts-m6,1,56,e-via-a-pamplona-con-calle-13-1,16526.9,3547,Montebello
 ts-m6-1,ts-m6,1,57,e-avenida-9f-con-avenida-2-1,16753.2,3599,Montebello
 ts-m6-1,ts-m6,1,58,e-avenida-9f-con-calle-16b-s-1,16963.1,3647,Montebello
 ts-m6-1,ts-m6,1,59,e-montebello-5,17625.1,3802,Montebello
-ts-m7-0,ts-m7,0,1,e-betania-1,0.0,0,Trigal del Norte
+ts-m7-0,ts-m7,0,1,e-montebello-4,0.0,0,Trigal del Norte
 ts-m7-0,ts-m7,0,2,e-avenida-9-con-calle-13-s-1,866.9,198,Trigal del Norte
 ts-m7-0,ts-m7,0,3,e-via-a-pamplona-con-calle-9b-sur-1,1133.9,255,Trigal del Norte
 ts-m7-0,ts-m7,0,4,e-via-a-pamplona-con-calle-8-sur-1,1387.6,289,Trigal del Norte
@@ -5750,7 +5750,7 @@ ts-m7-1,ts-m7,1,67,e-via-a-pamplona-con-calle-10-sur-2,19330.6,4189,Betania
 ts-m7-1,ts-m7,1,68,e-via-a-pamplona-con-calle-3a-1,19532.8,4217,Betania
 ts-m7-1,ts-m7,1,69,e-via-a-pamplona-con-calle-13-1,19996.6,4284,Betania
 ts-m7-1,ts-m7,1,70,e-avenida-9-con-calle-13-s-2,20335.4,4348,Betania
-ts-m7-1,ts-m7,1,71,e-betania-1,21232.3,4553,Betania
+ts-m7-1,ts-m7,1,71,e-montebello-4,21232.3,4553,Betania
 ts-m8-0,ts-m8,0,1,e-cerro-pico-2,0.0,0,La Parada
 ts-m8-0,ts-m8,0,2,e-autopista-atalaya-con-avenida-64-1,291.3,52,La Parada
 ts-m8-0,ts-m8,0,3,e-autopista-atalaya-con-avenida-64-2,495.2,87,La Parada
@@ -6204,8 +6204,8 @@ tc-m1-0,tc-m1,0,62,e-calle-1-con-avenida-0a-norte-1,18138.4,4244,Molinos del Nor
 tc-m1-0,tc-m1,0,63,e-avenida-1-norte-con-calle-7-1,18425.0,4316,Molinos del Norte
 tc-m1-0,tc-m1,0,64,e-calle-8-con-avenida-3-norte-1,18698.0,4385,Molinos del Norte
 tc-m1-0,tc-m1,0,65,e-calle-6-con-avenida-7-norte-2,19002.4,4461,Molinos del Norte
-tc-m1-0,tc-m1,0,66,e-molinos-del-norte-1,19326.4,4543,Molinos del Norte
-tc-m1-1,tc-m1,1,1,e-molinos-del-norte-1,0.0,0,Montebello
+tc-m1-0,tc-m1,0,66,e-trigal-del-norte-1,19326.4,4543,Molinos del Norte
+tc-m1-1,tc-m1,1,1,e-trigal-del-norte-1,0.0,0,Montebello
 tc-m1-1,tc-m1,1,2,e-calle-6-con-avenida-7-norte-1,294.0,74,Montebello
 tc-m1-1,tc-m1,1,3,e-calle-8-con-avenida-2-norte-1,693.5,174,Montebello
 tc-m1-1,tc-m1,1,4,e-avenida-1-norte-con-calle-4-1,994.4,249,Montebello
