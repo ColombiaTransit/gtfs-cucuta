@@ -1,0 +1,48 @@
+{
+  "sha256": "c90eb3ddf16b9524da55f0947440d3ef05465ec131269968f1db565f66b8ac27",
+  "counts": {
+    "agency": 9,
+    "routes": 67,
+    "trips": 369,
+    "stops": 1597,
+    "stop_times": 22383,
+    "shapes": 48559,
+    "frequencies": 369,
+    "calendar": 3,
+    "calendar_dates": 6
+  },
+  "route_types": {
+    "3": 67
+  },
+  "routes_by_agency": {
+    "coomicro": 7,
+    "cootransfronorte": 4,
+    "corta-distancia": 15,
+    "guasimales": 10,
+    "ontiveros": 5,
+    "tonchala": 7,
+    "trans-oriental": 6,
+    "transpetrolea": 3,
+    "trasan": 10
+  },
+  "routes_without_short_name": 67,
+  "agency_timezones": [
+    "America/Bogota"
+  ],
+  "frequency_exact_times": {
+    "0": 369
+  },
+  "unmatched_trip_route_ids": [],
+  "unmatched_frequency_trip_ids": [],
+  "feed_info": [
+    {
+      "feed_publisher_name": "ColombiaTransit",
+      "feed_publisher_url": "https://colombiatransit.co",
+      "feed_lang": "es",
+      "feed_start_date": "20261222",
+      "feed_end_date": "20270321",
+      "feed_version": "20261222",
+      "feed_contact_url": "https://github.com/ColombiaTransit/gtfs-cucuta/issues"
+    }
+  ]
+}

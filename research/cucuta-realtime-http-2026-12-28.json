@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-28",
+  "requests": [
+    {
+      "url": "https://cortadistancia.com.co/",
+      "http_status": 200,
+      "bytes": 254231,
+      "sha256": "9b688062a5bee07316c024791a298b4c51876d774bc1569ebe6a05f0ae77c087",
+      "observations": {
+        "public_navigation": "Despacho Buses",
+        "fleet_portal_host": "tusatelital.xyz",
+        "app_package": "com.autocab.cortadistancia",
+        "fleet_tracking_claim": true
+      }
+    },
+    {
+      "url": "https://cortadistancia.com.co/?page_id=674",
+      "http_status": 200,
+      "bytes": 126785,
+      "sha256": "69b6434ea75da3778e19618e0a0bca215b6e320eb8e4522d02d3f87d615d2358",
+      "observations": {
+        "public_navigation": "Despacho Buses",
+        "fleet_portal_host": "tusatelital.xyz"
+      }
+    },
+    {
+      "url": "https://coomicroltda.com.co/nuestras-rutas/",
+      "http_status": 200,
+      "bytes": 164293,
+      "sha256": "3c299ccfd07bc2d9692e503f2b0db5cacabac2d8b15fe2b1944f6f5d02c0f623",
+      "observations": {
+        "kml_embeds": 7
+      }
+    },
+    {
+      "url": "https://www.transoriental.com.co/Acercade.html",
+      "http_status": 200,
+      "bytes": 14980,
+      "sha256": "718de6c68c5c63543e8b6ba63bff1a0ff3e2b5ee64418f803831d7d19deb9408",
+      "observations": {
+        "public_navigation": "Rastreo satelital",
+        "fleet_portal_host": "www.tusatelital.xyz",
+        "fleet_tracking_claim": true
+      }
+    },
+    {
+      "url": "https://coomicroltda.com.co/wp-content/uploads/2026/11/RINCON-DEL-RODEO-VILLASILVANIA-.kml",
+      "http_status": 200,
+      "bytes": 20208,
+      "sha256": "c09de5755f7d294bd5f07759c07b9de638704f491243573b28bc4d54bf989186",
+      "observations": {
+        "Placemark": 1,
+        "LineString": 1,
+        "Point": 0,
+        "Track": 0,
+        "TimeStamp": 0,
+        "NetworkLink": 0
+      }
+    },
+    {
+      "url": "https://www.transoriental.com.co/assets/js/rutas-map.js",
+      "http_status": 200,
+      "bytes": 50444,
+      "sha256": "694b9bd27313b11f689e53cc42900e7478f24ae43a6f868f50c9c0249fdac72d",
+      "observations": {
+        "route_groups": 4,
+        "variants": 8,
+        "source_update": "2026-09-17",
+        "fetch_calls": 0,
+        "websocket_mentions": 0,
+        "setInterval_calls": 0
+      }
+    }
+  ],
+  "fleet_portal_requested": false,
+  "reason": "Operational/dispatch links, no public passenger authorization established; query parameters deliberately omitted."
+}
