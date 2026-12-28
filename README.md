@@ -37,3 +37,7 @@ The notes mention scripts, workflows and data that are no longer in the reposito
 - Find the routes that are missing, such as Cooptransoriente to El Zulia and Expreso Barí to Puerto Santander.
 - Ask Coomicro and Trans Oriental for their last departures and weekend service.
 - Ask Corta Distancia for the way back from San Antonio through Boconó.
+
+## Realtime research
+
+[GTFS-Realtime research (2026-12-28)](research/cucuta-realtime-2026-12-28.md) documents the shared TuSatelital fleet-management platform, local GPS evidence, public static maps and the pinned release audit. No public live passenger feed is verified and no realtime publishing is configured.
